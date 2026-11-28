@@ -1,5 +1,7 @@
 # S016：独立 D 候选的平台验证上传清单
 
+> **2026-11-28 结果：失败，停止使用本清单上传。** 用户反馈公开点1 WA / 83.33%，点2–5 Skipped。恢复入口：`SUBMIT_LINKS_S008.md`；正式 workdir 一直是 S008，只有 kernel header 与 D 不同。下文保留为试验前的历史冻结记录，不代表当前建议。
+
 2026-11-28：用户已确认以 D 副本做一次独立平台验证。正式 workdir 继续保留 S008 `140dbdf`。
 
 固定源码提交：`20cf7d7cffe7659d1406c4048938692cc5e7ec9d`。本次七文件全部取自 `people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW`，不依赖 main 后续变化。

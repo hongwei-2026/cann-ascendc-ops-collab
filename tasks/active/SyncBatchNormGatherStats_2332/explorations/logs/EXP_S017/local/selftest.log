@@ -1,0 +1,5 @@
+Sample data generated.
+Sample data generated.
+SELF-TEST: simulated saved-file audit follows; NO DEVICE CALLS.
+EXISTING S_single_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+SELF-TEST PASS: reference mirror, real sample, deliberate mismatch, half midpoints, saved-file tamper rejection; NO DEVICE CALLS
