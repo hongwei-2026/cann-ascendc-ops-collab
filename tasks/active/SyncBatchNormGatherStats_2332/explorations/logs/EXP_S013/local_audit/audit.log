@@ -1,0 +1,45 @@
+{
+  "status": "LOCAL_AUDIT_ONLY",
+  "device_executed": false,
+  "platform_root_cause": "unknown",
+  "previous_cases": 546,
+  "previous_groups": {
+    "A": 372,
+    "B": 156,
+    "C": 14,
+    "D": 4
+  },
+  "new_cases": 72,
+  "groups": {
+    "S": 12,
+    "R": 16,
+    "Q": 3,
+    "E": 25,
+    "L": 10,
+    "T": 6
+  },
+  "quant_trap": {
+    "previous_sum": 10.0,
+    "previous_square_sum": 100.0009994506836,
+    "previous_quantized_variance": 0.9900000095367432,
+    "corrected_sum": 100,
+    "corrected_count": 100,
+    "corrected_eps": 1e-08,
+    "corrected_reference_invstd": 10000.0
+  },
+  "coverage_gaps": [
+    "system count tensor in S010 runner was hardcoded to {1}",
+    "B_ compared custom output with CPU candidates; no independent golden",
+    "S012 quant_trap does not reach zero-after-quantization variance",
+    "count lengths >8, 16-lane reductions and 4096-entry chunks",
+    "finite fp16 exponent range, subnormals and f32 cast overflow thresholds",
+    "strided/transposed views, scalar count and rank >2",
+    "output sentinel/guard checks and multi-world plus multi-tile repeats"
+  ],
+  "cautions": [
+    "Legacy count model is from the provided installed TIK source, not actual dispatch evidence.",
+    "An observed 1-ulp difference has not been proved or excluded as the platform WA cause.",
+    "Nonfinite inputs, extra count entries and unusual ranks are exploratory API probes."
+  ]
+}
+CPU witnesses and seven-file baseline hashes saved to audit.json; NO DEVICE EXECUTED

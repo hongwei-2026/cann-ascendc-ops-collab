@@ -1,0 +1,4 @@
+HOST SYNTAX ONLY: declaration stubs; not a CANN build or device validation.
+custom exit=0
+
+system exit=0

@@ -2,16 +2,16 @@
 
 | 项 | 内容 |
 |----|------|
-| 状态 | **`实现中`（S012 云测结案；平台 WA 待系统/判题裁决）** |
+| 状态 | **`实现中`（S013 漏测审计完成；72 例独立系统对照待云测）** |
 | Owner / 座位 | yuhongming-2026 |
 | 更新日期 | 2026-11-28 |
 | tip | Kernel **`140dbdf`**（正式提交未改） |
-| 云测 | B_=world/count **sum**；A_=368/4；C_=4/10；FAIL 均为 ~1 ulp |
-| 平台 | 仍 **WA**；结构假说（count/world/大片写零）已否 |
+| 云测 | S012 自定义核 B_=sum/sum，A_=368/4、C_=4/10；S013 真实设备尚未运行 |
+| 平台 | 仍 **WA**；B_ 仅验证自定义核自身，系统/平台语义尚未独立裁决 |
 | 提交 | 仍 `deliverables/SUBMIT_LINKS_S008.md` |
-| 下一闸 | ACLNN/平台 golden；交接见 `AI-HANDOFF.md` + `HANDOFF-S013-PLATFORM-WA-PROMPT.md` |
-| 交接 | **S012 无突破点**；勿为 ulp 改核 |
+| 下一闸 | 执行 `CLOUD-S013.md` 的一键命令：同输入 custom/ACLNN、count 前 W 元/整数归约、范围/stride/写回 |
+| 交接 | 先读 `explorations/EXP_S013.md`；S012 量化陷阱未触发零方差已在新探测更正；勿据此擅改正式核 |
 
 ## 一句话
 
-设备语义正确；相对 reference 的余差是 fp16 ulp。平台 WA 只能靠系统接口/下载工程对齐，不能再靠扩矩阵抠数。接手 AI 先读 `AI-HANDOFF.md`。
+S013 找到实际漏测：旧系统 runner count 长度固定 1、未比较 count[:W]、未覆盖整数归约/数值全范围/非连续输入；72 例工具本地自检通过，等待 910B 真对照。平台工程不可获取，走系统接口取证；正式核仍为 S008。

@@ -1,0 +1,12 @@
+{
+  "kind": "LOCAL_AUDIT_AND_HARNESS_TESTS",
+  "device_executed": false,
+  "base_commit": "51e3f696f9747dc1ee72bc251b2d23f2e7a7af56",
+  "scripts_sha256": {
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_cases.py": "af79b9d9ad5365da059c6f071dc94cb67b5437e5e0f4a27705637678d0b527ef",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_cloud.sh": "df2da75aabc2e3aefd2375571dc734fe42de286684da4bf8968f1476abc437e8",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_probe.py": "9a5f90ae03ae251107015ee7cc82ddd78ea41f147e782cc1f7718cc1b3112f01",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_runner.cpp": "301f6e26afff6ef935236bc49cc5ff52e2a8d82f9611d6e10bf197572a8cdbf0"
+  },
+  "caveat": "C++ syntax checked with declaration stubs; real CANN build and device runs pending."
+}
