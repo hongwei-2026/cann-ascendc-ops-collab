@@ -1,0 +1,20 @@
+{
+  "kind": "ISOLATED_DIAGNOSTIC_REVIEW_ONLY",
+  "baseline": "140dbdf",
+  "recipe": "S015 D_nativein_nativeout",
+  "observed_run": "20261128T043923Z-1743",
+  "production_modified": false,
+  "platform_submitted": false,
+  "changed_sources": [
+    "op_kernel/sync_batch_norm_gather_stats.h"
+  ],
+  "files": {
+    "op_host/sync_batch_norm_gather_stats_def.cpp": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+    "op_host/sync_batch_norm_gather_stats_infershape.cpp": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+    "op_host/sync_batch_norm_gather_stats_tiling.cpp": "c750b59f6f3f9f417847f84bfe60e9149190e93f1f7f54b15d333c6c27c9f156",
+    "op_kernel/sync_batch_norm_gather_stats.cpp": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+    "op_kernel/sync_batch_norm_gather_stats.h": "c7e19f30c336c03aef5b6e921bdb1c4c19d8e71d9e64671c833b87c54fa1cda4",
+    "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": "51ef03a2247f7e51e41a5cc1ebf6e7eb1685cb0df8b360f71627ec264626e9ae",
+    "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216"
+  }
+}

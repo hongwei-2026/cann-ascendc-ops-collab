@@ -1,0 +1,621 @@
+{
+  "status": "EXPERIMENT_FINISHED",
+  "platform_result": "UNKNOWN",
+  "production": "140dbdf unchanged",
+  "cases": 26,
+  "variants": {
+    "A_qin_qout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 18,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 5,
+          "new_variance": 12
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 1,
+          "new_mean": 4,
+          "new_variance": 12
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 6,
+          "new_variance": 11
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 11,
+          "batch_invstd": 0,
+          "new_mean": 69,
+          "new_variance": 170
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 25095,
+          "batch_invstd": 1,
+          "new_mean": 126020,
+          "new_variance": 345627
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 35,
+          "new_mean": 0,
+          "new_variance": 22
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    },
+    "B_nativein_qout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 14,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 12
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 3,
+          "new_variance": 12
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 4,
+          "new_variance": 11
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 48,
+          "new_variance": 169
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 1052,
+          "batch_invstd": 0,
+          "new_mean": 70757,
+          "new_variance": 343869
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 4,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 2,
+          "batch_invstd": 1,
+          "new_mean": 4,
+          "new_variance": 5
+        },
+        "S_single_f32": {
+          "batch_mean": 1,
+          "batch_invstd": 2,
+          "new_mean": 1,
+          "new_variance": 5
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 3
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 36,
+          "batch_invstd": 13,
+          "new_mean": 51,
+          "new_variance": 41
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 65148,
+          "batch_invstd": 40276,
+          "new_mean": 104816,
+          "new_variance": 68076
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    },
+    "C_qin_nativeout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 4,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 4,
+          "new_variance": 9
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 1,
+          "new_variance": 7
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 5
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 1,
+          "batch_invstd": 0,
+          "new_mean": 21,
+          "new_variance": 75
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 5960,
+          "batch_invstd": 0,
+          "new_mean": 62112,
+          "new_variance": 159502
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 14,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 6,
+          "new_variance": 10
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 3,
+          "new_variance": 11
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 12
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 30,
+          "new_variance": 173
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 1071,
+          "batch_invstd": 0,
+          "new_mean": 70800,
+          "new_variance": 344114
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    },
+    "D_nativein_nativeout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 18,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 5,
+          "new_variance": 12
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 1,
+          "new_mean": 4,
+          "new_variance": 12
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 6,
+          "new_variance": 11
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 11,
+          "batch_invstd": 0,
+          "new_mean": 69,
+          "new_variance": 170
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 25089,
+          "batch_invstd": 1,
+          "new_mean": 126028,
+          "new_variance": 345613
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    }
+  },
+  "f16_invariance_failures": [],
+  "incomplete_f16_checks": [],
+  "execution_errors": [],
+  "output_initialization_dependent": [],
+  "memory_changes": [],
+  "system_errors": [],
+  "axis_calibration": {
+    "Q_zero_after_q_eps1e-08/A_qin_qout_vs_B_nativein_qout": true,
+    "Q_zero_after_q_eps1e-08/C_qin_nativeout_vs_D_nativein_nativeout": true,
+    "O_output_axis_f32/A_qin_qout_vs_C_qin_nativeout": true,
+    "O_output_axis_f32/B_nativein_qout_vs_D_nativein_nativeout": true
+  },
+  "axis_calibration_confirmed": true
+}

@@ -1,0 +1,28 @@
+--- S008/op_kernel/sync_batch_norm_gather_stats.h
++++ S015_D/op_kernel/sync_batch_norm_gather_stats.h
+@@ -199,7 +199,7 @@
+         SetFlag<HardEvent::MTE2_V>(eventId);
+         WaitFlag<HardEvent::MTE2_V>(eventId);
+         // fp32 输入先落到 fp16 网格（判题 / reference 语义）
+-        QuantFp16Vec(dst, len);
++        // S015: retain native float32 input values.
+     } else {
+         LocalTensor<half> raw = rawBuf_.Get<half>();
+         DataCopyExtParams copyParams = {1, static_cast<uint32_t>(len * sizeof(half)), 0, 0, 0};
+@@ -293,10 +293,12 @@
+     Add(var, var, load, calcCount);
+ 
+     // 四个输出都落到 fp16 网格（fp32 用例以 float 写出 fp16 值；fp16 用例 Cast 写出）
+-    QuantFp16Vec(accSum, len);
+-    QuantFp16Vec(tmp, len);
+-    QuantFp16Vec(mean, len);
+-    QuantFp16Vec(var, len);
++    if constexpr (!std::is_same<T, float>::value) {
++        QuantFp16Vec(accSum, len);
++        QuantFp16Vec(tmp, len);
++        QuantFp16Vec(mean, len);
++        QuantFp16Vec(var, len);
++    }
+ 
+     // CPU 模拟：Sqrt(负)→0，且 Quant Cast 会吞掉 NaN，必须在量化之后按 batch_var 回写
+     event_t eventVS = static_cast<event_t>(GetTPipePtr()->FetchEventID(HardEvent::V_S));

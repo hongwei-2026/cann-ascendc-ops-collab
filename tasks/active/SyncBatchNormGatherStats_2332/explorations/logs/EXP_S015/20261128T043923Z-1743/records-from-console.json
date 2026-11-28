@@ -1,0 +1,1494 @@
+[
+  {
+    "position": 1,
+    "variant": "A_qin_qout",
+    "case": "S_single_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 1,
+    "variant": "B_nativein_qout",
+    "case": "S_single_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 1,
+    "variant": "C_qin_nativeout",
+    "case": "S_single_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 1,
+    "variant": "D_nativein_nativeout",
+    "case": "S_single_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 2,
+    "variant": "A_qin_qout",
+    "case": "E_tiny_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 2,
+    "variant": "B_nativein_qout",
+    "case": "E_tiny_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 2,
+    "variant": "C_qin_nativeout",
+    "case": "E_tiny_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 2,
+    "variant": "D_nativein_nativeout",
+    "case": "E_tiny_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 3,
+    "variant": "A_qin_qout",
+    "case": "E_tiny_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 18,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 3,
+    "variant": "B_nativein_qout",
+    "case": "E_tiny_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 14,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 3,
+    "variant": "C_qin_nativeout",
+    "case": "E_tiny_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 4,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 3,
+    "variant": "D_nativein_nativeout",
+    "case": "E_tiny_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 4,
+    "variant": "A_qin_qout",
+    "case": "I_large_finite_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 17,
+      "batch_invstd": 17,
+      "new_mean": 17,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 4,
+    "variant": "B_nativein_qout",
+    "case": "I_large_finite_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 17,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 4,
+    "variant": "C_qin_nativeout",
+    "case": "I_large_finite_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 17,
+      "batch_invstd": 17,
+      "new_mean": 17,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 4,
+    "variant": "D_nativein_nativeout",
+    "case": "I_large_finite_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 5,
+    "variant": "A_qin_qout",
+    "case": "L_strided_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 2,
+      "batch_invstd": 0,
+      "new_mean": 6,
+      "new_variance": 12
+    }
+  },
+  {
+    "position": 5,
+    "variant": "B_nativein_qout",
+    "case": "L_strided_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 4,
+      "new_variance": 12
+    }
+  },
+  {
+    "position": 5,
+    "variant": "C_qin_nativeout",
+    "case": "L_strided_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 2,
+      "new_variance": 6
+    }
+  },
+  {
+    "position": 5,
+    "variant": "D_nativein_nativeout",
+    "case": "L_strided_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 6,
+    "variant": "A_qin_qout",
+    "case": "L_transpose_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 3,
+      "new_variance": 10
+    }
+  },
+  {
+    "position": 6,
+    "variant": "B_nativein_qout",
+    "case": "L_transpose_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 3,
+      "new_variance": 10
+    }
+  },
+  {
+    "position": 6,
+    "variant": "C_qin_nativeout",
+    "case": "L_transpose_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 2,
+      "new_variance": 5
+    }
+  },
+  {
+    "position": 6,
+    "variant": "D_nativein_nativeout",
+    "case": "L_transpose_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 7,
+    "variant": "A_qin_qout",
+    "case": "O_output_axis_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 17,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 7,
+    "variant": "B_nativein_qout",
+    "case": "O_output_axis_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 17,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 7,
+    "variant": "C_qin_nativeout",
+    "case": "O_output_axis_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 7,
+    "variant": "D_nativein_nativeout",
+    "case": "O_output_axis_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 8,
+    "variant": "A_qin_qout",
+    "case": "O_output_overflow_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 8,
+    "variant": "B_nativein_qout",
+    "case": "O_output_overflow_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 17
+    }
+  },
+  {
+    "position": 8,
+    "variant": "C_qin_nativeout",
+    "case": "O_output_overflow_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 8,
+    "variant": "D_nativein_nativeout",
+    "case": "O_output_overflow_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 9,
+    "variant": "A_qin_qout",
+    "case": "Q_half_input_eps0",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 9,
+    "variant": "B_nativein_qout",
+    "case": "Q_half_input_eps0",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 9,
+    "variant": "C_qin_nativeout",
+    "case": "Q_half_input_eps0",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 9,
+    "variant": "D_nativein_nativeout",
+    "case": "Q_half_input_eps0",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 10,
+    "variant": "A_qin_qout",
+    "case": "Q_half_input_eps1e-08",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 10,
+    "variant": "B_nativein_qout",
+    "case": "Q_half_input_eps1e-08",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 10,
+    "variant": "C_qin_nativeout",
+    "case": "Q_half_input_eps1e-08",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 10,
+    "variant": "D_nativein_nativeout",
+    "case": "Q_half_input_eps1e-08",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 11,
+    "variant": "A_qin_qout",
+    "case": "Q_zero_after_q_eps0",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 11,
+    "variant": "B_nativein_qout",
+    "case": "Q_zero_after_q_eps0",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 11,
+    "variant": "C_qin_nativeout",
+    "case": "Q_zero_after_q_eps0",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 11,
+    "variant": "D_nativein_nativeout",
+    "case": "Q_zero_after_q_eps0",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 12,
+    "variant": "A_qin_qout",
+    "case": "Q_zero_after_q_eps1e-05",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 12,
+    "variant": "B_nativein_qout",
+    "case": "Q_zero_after_q_eps1e-05",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 12,
+    "variant": "C_qin_nativeout",
+    "case": "Q_zero_after_q_eps1e-05",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 12,
+    "variant": "D_nativein_nativeout",
+    "case": "Q_zero_after_q_eps1e-05",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 13,
+    "variant": "A_qin_qout",
+    "case": "Q_zero_after_q_eps1e-08",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 13,
+    "variant": "B_nativein_qout",
+    "case": "Q_zero_after_q_eps1e-08",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 13,
+    "variant": "C_qin_nativeout",
+    "case": "Q_zero_after_q_eps1e-08",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 17,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 13,
+    "variant": "D_nativein_nativeout",
+    "case": "Q_zero_after_q_eps1e-08",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 14,
+    "variant": "A_qin_qout",
+    "case": "S_equal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 14,
+    "variant": "B_nativein_qout",
+    "case": "S_equal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 14,
+    "variant": "C_qin_nativeout",
+    "case": "S_equal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 14,
+    "variant": "D_nativein_nativeout",
+    "case": "S_equal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 15,
+    "variant": "A_qin_qout",
+    "case": "S_equal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 5,
+      "new_variance": 12
+    }
+  },
+  {
+    "position": 15,
+    "variant": "B_nativein_qout",
+    "case": "S_equal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 2,
+      "new_variance": 12
+    }
+  },
+  {
+    "position": 15,
+    "variant": "C_qin_nativeout",
+    "case": "S_equal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 4,
+      "new_variance": 9
+    }
+  },
+  {
+    "position": 15,
+    "variant": "D_nativein_nativeout",
+    "case": "S_equal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 16,
+    "variant": "A_qin_qout",
+    "case": "S_single_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 1,
+      "new_mean": 4,
+      "new_variance": 12
+    }
+  },
+  {
+    "position": 16,
+    "variant": "B_nativein_qout",
+    "case": "S_single_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 3,
+      "new_variance": 12
+    }
+  },
+  {
+    "position": 16,
+    "variant": "C_qin_nativeout",
+    "case": "S_single_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 1,
+      "new_variance": 7
+    }
+  },
+  {
+    "position": 16,
+    "variant": "D_nativein_nativeout",
+    "case": "S_single_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 17,
+    "variant": "A_qin_qout",
+    "case": "S_unequal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 17,
+    "variant": "B_nativein_qout",
+    "case": "S_unequal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 17,
+    "variant": "C_qin_nativeout",
+    "case": "S_unequal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 17,
+    "variant": "D_nativein_nativeout",
+    "case": "S_unequal_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 18,
+    "variant": "A_qin_qout",
+    "case": "S_unequal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 6,
+      "new_variance": 11
+    }
+  },
+  {
+    "position": 18,
+    "variant": "B_nativein_qout",
+    "case": "S_unequal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 4,
+      "new_variance": 11
+    }
+  },
+  {
+    "position": 18,
+    "variant": "C_qin_nativeout",
+    "case": "S_unequal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 2,
+      "new_variance": 5
+    }
+  },
+  {
+    "position": 18,
+    "variant": "D_nativein_nativeout",
+    "case": "S_unequal_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 19,
+    "variant": "A_qin_qout",
+    "case": "T_w3_c257_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 19,
+    "variant": "B_nativein_qout",
+    "case": "T_w3_c257_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 19,
+    "variant": "C_qin_nativeout",
+    "case": "T_w3_c257_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 19,
+    "variant": "D_nativein_nativeout",
+    "case": "T_w3_c257_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 20,
+    "variant": "A_qin_qout",
+    "case": "T_w3_c257_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 11,
+      "batch_invstd": 0,
+      "new_mean": 69,
+      "new_variance": 170
+    }
+  },
+  {
+    "position": 20,
+    "variant": "B_nativein_qout",
+    "case": "T_w3_c257_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 48,
+      "new_variance": 169
+    }
+  },
+  {
+    "position": 20,
+    "variant": "C_qin_nativeout",
+    "case": "T_w3_c257_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 1,
+      "batch_invstd": 0,
+      "new_mean": 21,
+      "new_variance": 75
+    }
+  },
+  {
+    "position": 20,
+    "variant": "D_nativein_nativeout",
+    "case": "T_w3_c257_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 21,
+    "variant": "A_qin_qout",
+    "case": "T_w3_c524289_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 30,
+      "new_mean": 0,
+      "new_variance": 24
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 21,
+    "variant": "B_nativein_qout",
+    "case": "T_w3_c524289_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 30,
+      "new_mean": 0,
+      "new_variance": 24
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 21,
+    "variant": "C_qin_nativeout",
+    "case": "T_w3_c524289_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 30,
+      "new_mean": 0,
+      "new_variance": 24
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 21,
+    "variant": "D_nativein_nativeout",
+    "case": "T_w3_c524289_f16",
+    "dtype": "f16",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 30,
+      "new_mean": 0,
+      "new_variance": 24
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 22,
+    "variant": "A_qin_qout",
+    "case": "T_w3_c524289_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 25095,
+      "batch_invstd": 1,
+      "new_mean": 126020,
+      "new_variance": 345627
+    }
+  },
+  {
+    "position": 22,
+    "variant": "B_nativein_qout",
+    "case": "T_w3_c524289_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 1052,
+      "batch_invstd": 0,
+      "new_mean": 70757,
+      "new_variance": 343869
+    }
+  },
+  {
+    "position": 22,
+    "variant": "C_qin_nativeout",
+    "case": "T_w3_c524289_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 5960,
+      "batch_invstd": 0,
+      "new_mean": 62112,
+      "new_variance": 159502
+    }
+  },
+  {
+    "position": 22,
+    "variant": "D_nativein_nativeout",
+    "case": "T_w3_c524289_f32",
+    "dtype": "f32",
+    "diagnostic_only": false,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 23,
+    "variant": "A_qin_qout",
+    "case": "X_count_one_f16",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 23,
+    "variant": "B_nativein_qout",
+    "case": "X_count_one_f16",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 23,
+    "variant": "C_qin_nativeout",
+    "case": "X_count_one_f16",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 23,
+    "variant": "D_nativein_nativeout",
+    "case": "X_count_one_f16",
+    "dtype": "f16",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "f16_identical_A": true
+  },
+  {
+    "position": 24,
+    "variant": "A_qin_qout",
+    "case": "X_count_one_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 24,
+    "variant": "B_nativein_qout",
+    "case": "X_count_one_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 24,
+    "variant": "C_qin_nativeout",
+    "case": "X_count_one_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 24,
+    "variant": "D_nativein_nativeout",
+    "case": "X_count_one_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 25,
+    "variant": "A_qin_qout",
+    "case": "X_overflow_w17_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 25,
+    "variant": "B_nativein_qout",
+    "case": "X_overflow_w17_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 25,
+    "variant": "C_qin_nativeout",
+    "case": "X_overflow_w17_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 25,
+    "variant": "D_nativein_nativeout",
+    "case": "X_overflow_w17_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 26,
+    "variant": "A_qin_qout",
+    "case": "X_overflow_w32_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 26,
+    "variant": "B_nativein_qout",
+    "case": "X_overflow_w32_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 26,
+    "variant": "C_qin_nativeout",
+    "case": "X_overflow_w32_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  },
+  {
+    "position": 26,
+    "variant": "D_nativein_nativeout",
+    "case": "X_overflow_w32_f32",
+    "dtype": "f32",
+    "diagnostic_only": true,
+    "status": "EXECUTED",
+    "vs_native": {
+      "batch_mean": 0,
+      "batch_invstd": 3,
+      "new_mean": 0,
+      "new_variance": 0
+    }
+  }
+]

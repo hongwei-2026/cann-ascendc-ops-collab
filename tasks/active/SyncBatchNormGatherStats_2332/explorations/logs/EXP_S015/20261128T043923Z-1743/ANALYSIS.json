@@ -1,0 +1,581 @@
+{
+  "kind": "PARSED_USER_CONSOLE_TAIL",
+  "run_id": "20261128T043923Z-1743",
+  "primary_records": 104,
+  "source_log_scope": "Starts during C installation; contains all 104 primary CUSTOM records and final summary, not complete build logs or raw results.json.",
+  "comparison": "np.isclose rtol=1e-4 atol=1e-4 equal_nan=True; zero mismatch does not mean bitwise equality to system",
+  "variants": {
+    "A_qin_qout": {
+      "dtype_stats": {
+        "f16": {
+          "cases": 9,
+          "zero_mismatch_cases": 7,
+          "nonzero_cases": [
+            {
+              "case": "Q_half_input_eps0",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "T_w3_c524289_f16",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 30,
+                "new_mean": 0,
+                "new_variance": 24
+              }
+            }
+          ]
+        },
+        "f32": {
+          "cases": 17,
+          "zero_mismatch_cases": 1,
+          "nonzero_cases": [
+            {
+              "case": "E_tiny_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 18,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "I_large_finite_f32",
+              "counts": {
+                "batch_mean": 17,
+                "batch_invstd": 17,
+                "new_mean": 17,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "L_strided_f32",
+              "counts": {
+                "batch_mean": 2,
+                "batch_invstd": 0,
+                "new_mean": 6,
+                "new_variance": 12
+              }
+            },
+            {
+              "case": "L_transpose_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 3,
+                "new_variance": 10
+              }
+            },
+            {
+              "case": "O_output_axis_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 17,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "O_output_overflow_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 0,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps0",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps1e-05",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps1e-08",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "S_equal_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 5,
+                "new_variance": 12
+              }
+            },
+            {
+              "case": "S_single_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 1,
+                "new_mean": 4,
+                "new_variance": 12
+              }
+            },
+            {
+              "case": "S_unequal_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 6,
+                "new_variance": 11
+              }
+            },
+            {
+              "case": "T_w3_c257_f32",
+              "counts": {
+                "batch_mean": 11,
+                "batch_invstd": 0,
+                "new_mean": 69,
+                "new_variance": 170
+              }
+            },
+            {
+              "case": "T_w3_c524289_f32",
+              "counts": {
+                "batch_mean": 25095,
+                "batch_invstd": 1,
+                "new_mean": 126020,
+                "new_variance": 345627
+              }
+            },
+            {
+              "case": "X_overflow_w17_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "X_overflow_w32_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            }
+          ]
+        }
+      },
+      "required_f32_cases": 11,
+      "required_f32_zero_mismatch_cases": 0
+    },
+    "B_nativein_qout": {
+      "dtype_stats": {
+        "f16": {
+          "cases": 9,
+          "zero_mismatch_cases": 7,
+          "nonzero_cases": [
+            {
+              "case": "Q_half_input_eps0",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "T_w3_c524289_f16",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 30,
+                "new_mean": 0,
+                "new_variance": 24
+              }
+            }
+          ]
+        },
+        "f32": {
+          "cases": 17,
+          "zero_mismatch_cases": 2,
+          "nonzero_cases": [
+            {
+              "case": "E_tiny_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 14,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "I_large_finite_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 17,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "L_strided_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 4,
+                "new_variance": 12
+              }
+            },
+            {
+              "case": "L_transpose_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 3,
+                "new_variance": 10
+              }
+            },
+            {
+              "case": "O_output_axis_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 17,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "O_output_overflow_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 0,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps1e-05",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps1e-08",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "S_equal_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 2,
+                "new_variance": 12
+              }
+            },
+            {
+              "case": "S_single_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 3,
+                "new_variance": 12
+              }
+            },
+            {
+              "case": "S_unequal_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 4,
+                "new_variance": 11
+              }
+            },
+            {
+              "case": "T_w3_c257_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 48,
+                "new_variance": 169
+              }
+            },
+            {
+              "case": "T_w3_c524289_f32",
+              "counts": {
+                "batch_mean": 1052,
+                "batch_invstd": 0,
+                "new_mean": 70757,
+                "new_variance": 343869
+              }
+            },
+            {
+              "case": "X_overflow_w17_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "X_overflow_w32_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            }
+          ]
+        }
+      },
+      "required_f32_cases": 11,
+      "required_f32_zero_mismatch_cases": 0
+    },
+    "C_qin_nativeout": {
+      "dtype_stats": {
+        "f16": {
+          "cases": 9,
+          "zero_mismatch_cases": 7,
+          "nonzero_cases": [
+            {
+              "case": "Q_half_input_eps0",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "T_w3_c524289_f16",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 30,
+                "new_mean": 0,
+                "new_variance": 24
+              }
+            }
+          ]
+        },
+        "f32": {
+          "cases": 17,
+          "zero_mismatch_cases": 3,
+          "nonzero_cases": [
+            {
+              "case": "E_tiny_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 4,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "I_large_finite_f32",
+              "counts": {
+                "batch_mean": 17,
+                "batch_invstd": 17,
+                "new_mean": 17,
+                "new_variance": 17
+              }
+            },
+            {
+              "case": "L_strided_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 2,
+                "new_variance": 6
+              }
+            },
+            {
+              "case": "L_transpose_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 2,
+                "new_variance": 5
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps0",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps1e-05",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "Q_zero_after_q_eps1e-08",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "S_equal_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 4,
+                "new_variance": 9
+              }
+            },
+            {
+              "case": "S_single_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 1,
+                "new_variance": 7
+              }
+            },
+            {
+              "case": "S_unequal_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 0,
+                "new_mean": 2,
+                "new_variance": 5
+              }
+            },
+            {
+              "case": "T_w3_c257_f32",
+              "counts": {
+                "batch_mean": 1,
+                "batch_invstd": 0,
+                "new_mean": 21,
+                "new_variance": 75
+              }
+            },
+            {
+              "case": "T_w3_c524289_f32",
+              "counts": {
+                "batch_mean": 5960,
+                "batch_invstd": 0,
+                "new_mean": 62112,
+                "new_variance": 159502
+              }
+            },
+            {
+              "case": "X_overflow_w17_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "X_overflow_w32_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            }
+          ]
+        }
+      },
+      "required_f32_cases": 11,
+      "required_f32_zero_mismatch_cases": 2
+    },
+    "D_nativein_nativeout": {
+      "dtype_stats": {
+        "f16": {
+          "cases": 9,
+          "zero_mismatch_cases": 7,
+          "nonzero_cases": [
+            {
+              "case": "Q_half_input_eps0",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 17,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "T_w3_c524289_f16",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 30,
+                "new_mean": 0,
+                "new_variance": 24
+              }
+            }
+          ]
+        },
+        "f32": {
+          "cases": 17,
+          "zero_mismatch_cases": 15,
+          "nonzero_cases": [
+            {
+              "case": "X_overflow_w17_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            },
+            {
+              "case": "X_overflow_w32_f32",
+              "counts": {
+                "batch_mean": 0,
+                "batch_invstd": 3,
+                "new_mean": 0,
+                "new_variance": 0
+              }
+            }
+          ]
+        }
+      },
+      "required_f32_cases": 11,
+      "required_f32_zero_mismatch_cases": 11
+    }
+  },
+  "axis_calibration_confirmed": true,
+  "f16_cross_variant_bitwise_invariance": true,
+  "guards_or_initialization_findings": [],
+  "platform_result": "UNKNOWN",
+  "production_kernel": "140dbdf unchanged"
+}

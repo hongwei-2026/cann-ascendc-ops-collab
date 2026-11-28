@@ -1,0 +1,944 @@
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/sync_batch_norm_gather_stats.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/binary_info_config.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+----------------------------------------------------------------
+[INFO] Build completed successfully!
+[INFO] Kernel binary: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/op_kernel/ascendc_kernels/binary/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+[INFO] Package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/C_qin_nativeout/build/custom_opp_ubuntu_aarch64.run
+----------------------------------------------------------------
+[INFO] Configuring project...
+[INFO] CMAKE_ARGS: -DASCEND_COMPUTE_UNIT=ascend910b -DCANNJUDGE_COMPILE_JOBS=8
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- set package config: INSTALL_PATH;/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build
+-- Opbuild generating sources
+-- Opbuild generating sources - done
+INFO target name: cust_optiling
+INFO target name: cust_op_proto
+INFO target name: cust_opapi
+INFO target name: ascendc_kernels
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build
+----------------------------------------------------------------
+[INFO] Building project with 8 threads...
+[  6%] Generating scripts/install.sh, scripts/upgrade.sh, scripts/uninstall.sh
+[ 13%] Building CXX object op_host/CMakeFiles/cust_opapi.dir/__/autogen/aclnn_sync_batch_norm_gather_stats.cpp.o
+[ 20%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_def.cpp.o
+[ 33%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_infershape.cpp.o
+[ 33%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 40%] Generating ../autogen/copy_kernel_src.timestamp
+[ 46%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_def.cpp.o
+[ 46%] Built target gen_version_info
+/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/autogen /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core
+[ 53%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_infershape.cpp.o
+[ 53%] Built target modify_vendor
+[ 60%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_tiling.cpp.o
+[INFO] Succeeded generated /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 60%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 60%] Built target ascendc_kernels_copy_kernel_srcs
+[ 60%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[ 66%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_tiling.cpp.o
+[ 73%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/ascend910b/aic-ascend910b-ops-info.json
+
+
+==============check valid for ops info start==============
+==============check valid for ops info end================
+
+
+Compile op info cfg successfully.
+[ 73%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 80%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o
+[ 80%] Built target cust_opapi
+[ 86%] Linking CXX shared library libcust_opapi.so
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 86%] Built target cust_optiling
+[ 93%] Linking CXX shared library libcust_opmaster_rt2.0.so
+[ 93%] Built target cust_op_proto
+[100%] Linking CXX shared library libcust_opsproto_rt2.0.so
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target optiling_compat
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[ 16%] Built target ascendc_kernels_copy_kernel_srcs
+Consolidate compiler generated dependencies of target cust_optiling
+[ 66%] Built target cust_optiling
+[ 83%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[ascend910b] Generating SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f ...
+[ascend910b] Generating SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f ...
+[ascend910b] Generating SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0 ...
+[ascend910b] Generating SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602 ...
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f Done
+[100%] Built target SyncBatchNormGatherStats_ascend910b
+[100%] Built target ascendc_kernels_ascendc_bin_ascend910b_gen_ops_config
+[100%] Built target binary
+Consolidate compiler generated dependencies of target cust_opapi
+[ 13%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+Consolidate compiler generated dependencies of target cust_op_proto
+[ 20%] Built target modify_vendor
+[ 26%] Built target cust_opapi
+[ 46%] Built target cust_optiling
+[ 46%] Built target gen_version_info
+[ 73%] Built target cust_op_proto
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[100%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[100%] Built target optiling_compat
+Run CPack packaging tool...
+CPack: Create package using External
+CPack: Install projects
+CPack: - Run preinstall target for: sync_batch_norm_gather_stats_op_prj
+CPack: - Install project: sync_batch_norm_gather_stats_op_prj []
+CPack: Create package
+
+About to compress 1652 KB of data...
+Adding files to archive named "custom_opp_ubuntu_aarch64.run"...
+./help.info
+./install.sh
+./packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_api/include/aclnn_sync_batch_norm_gather_stats.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/binary_info_config.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/sync_batch_norm_gather_stats.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.cpp
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.py
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats_tiling_data.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats_tiling_key.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/inc/op_proto.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/version.info
+./uninstall.sh
+./upgrade.sh
+CRC: 345864451
+SHA256: c688d1cade7a52d55d92adb3a76a648a97db2d0c6c965321f711c7e2d984bbd6
+Skipping md5sum at user request
+
+Self-extractable archive "custom_opp_ubuntu_aarch64.run" successfully created.
+Copy /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/_CPack_Packages/Linux/External/custom_opp_ubuntu_aarch64.run/custom_opp_ubuntu_aarch64.run to /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/
+CPack: - package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/custom_opp_ubuntu_aarch64.run.json generated.
+CPack: - package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/custom_opp_ubuntu_aarch64.run generated.
+[  6%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 20%] Built target cust_opapi
+[ 26%] Built target modify_vendor
+[ 46%] Built target cust_optiling
+[ 53%] Built target gen_version_info
+[ 73%] Built target cust_op_proto
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[100%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[100%] Built target optiling_compat
+Install the project...
+-- Install configuration: ""
+-- Up-to-date: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/.
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/./help.info
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/./uninstall.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/./install.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/./upgrade.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/version.info
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/inc/op_proto.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/include/aclnn_sync_batch_norm_gather_stats.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.cpp
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats_tiling_data.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.py
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats_tiling_key.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/sync_batch_norm_gather_stats.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/binary_info_config.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+----------------------------------------------------------------
+[INFO] Build completed successfully!
+[INFO] Kernel binary: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/op_kernel/ascendc_kernels/binary/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+[INFO] Package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743/projects/D_nativein_nativeout/build/custom_opp_ubuntu_aarch64.run
+CUSTOM 1/26 A_qin_qout/S_single_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 1/26 B_nativein_qout/S_single_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 1/26 C_qin_nativeout/S_single_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 1/26 D_nativein_nativeout/S_single_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 2/26 A_qin_qout/E_tiny_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 2/26 B_nativein_qout/E_tiny_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 2/26 C_qin_nativeout/E_tiny_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 2/26 D_nativein_nativeout/E_tiny_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 3/26 A_qin_qout/E_tiny_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 18, "new_mean": 0, "new_variance": 0}}
+CUSTOM 3/26 B_nativein_qout/E_tiny_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 14, "new_mean": 0, "new_variance": 0}}
+CUSTOM 3/26 C_qin_nativeout/E_tiny_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 4, "new_mean": 0, "new_variance": 0}}
+CUSTOM 3/26 D_nativein_nativeout/E_tiny_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 4/26 A_qin_qout/I_large_finite_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 17, "batch_invstd": 17, "new_mean": 17, "new_variance": 17}}
+CUSTOM 4/26 B_nativein_qout/I_large_finite_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 17, "new_variance": 17}}
+CUSTOM 4/26 C_qin_nativeout/I_large_finite_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 17, "batch_invstd": 17, "new_mean": 17, "new_variance": 17}}
+CUSTOM 4/26 D_nativein_nativeout/I_large_finite_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 5/26 A_qin_qout/L_strided_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 2, "batch_invstd": 0, "new_mean": 6, "new_variance": 12}}
+CUSTOM 5/26 B_nativein_qout/L_strided_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 4, "new_variance": 12}}
+CUSTOM 5/26 C_qin_nativeout/L_strided_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 2, "new_variance": 6}}
+CUSTOM 5/26 D_nativein_nativeout/L_strided_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 6/26 A_qin_qout/L_transpose_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 3, "new_variance": 10}}
+CUSTOM 6/26 B_nativein_qout/L_transpose_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 3, "new_variance": 10}}
+CUSTOM 6/26 C_qin_nativeout/L_transpose_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 2, "new_variance": 5}}
+CUSTOM 6/26 D_nativein_nativeout/L_transpose_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 7/26 A_qin_qout/O_output_axis_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 17, "new_variance": 17}}
+CUSTOM 7/26 B_nativein_qout/O_output_axis_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 17, "new_variance": 17}}
+CUSTOM 7/26 C_qin_nativeout/O_output_axis_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 7/26 D_nativein_nativeout/O_output_axis_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 8/26 A_qin_qout/O_output_overflow_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 17}}
+CUSTOM 8/26 B_nativein_qout/O_output_overflow_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 17}}
+CUSTOM 8/26 C_qin_nativeout/O_output_overflow_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 8/26 D_nativein_nativeout/O_output_overflow_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 9/26 A_qin_qout/Q_half_input_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 9/26 B_nativein_qout/Q_half_input_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 9/26 C_qin_nativeout/Q_half_input_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 9/26 D_nativein_nativeout/Q_half_input_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 10/26 A_qin_qout/Q_half_input_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 10/26 B_nativein_qout/Q_half_input_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 10/26 C_qin_nativeout/Q_half_input_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 10/26 D_nativein_nativeout/Q_half_input_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 11/26 A_qin_qout/Q_zero_after_q_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 11/26 B_nativein_qout/Q_zero_after_q_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 11/26 C_qin_nativeout/Q_zero_after_q_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 11/26 D_nativein_nativeout/Q_zero_after_q_eps0: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 12/26 A_qin_qout/Q_zero_after_q_eps1e-05: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 12/26 B_nativein_qout/Q_zero_after_q_eps1e-05: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 12/26 C_qin_nativeout/Q_zero_after_q_eps1e-05: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 12/26 D_nativein_nativeout/Q_zero_after_q_eps1e-05: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 13/26 A_qin_qout/Q_zero_after_q_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 13/26 B_nativein_qout/Q_zero_after_q_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 13/26 C_qin_nativeout/Q_zero_after_q_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 17, "new_mean": 0, "new_variance": 0}}
+CUSTOM 13/26 D_nativein_nativeout/Q_zero_after_q_eps1e-08: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 14/26 A_qin_qout/S_equal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 14/26 B_nativein_qout/S_equal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 14/26 C_qin_nativeout/S_equal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 14/26 D_nativein_nativeout/S_equal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 15/26 A_qin_qout/S_equal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 5, "new_variance": 12}}
+CUSTOM 15/26 B_nativein_qout/S_equal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 2, "new_variance": 12}}
+CUSTOM 15/26 C_qin_nativeout/S_equal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 4, "new_variance": 9}}
+CUSTOM 15/26 D_nativein_nativeout/S_equal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 16/26 A_qin_qout/S_single_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 1, "new_mean": 4, "new_variance": 12}}
+CUSTOM 16/26 B_nativein_qout/S_single_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 3, "new_variance": 12}}
+CUSTOM 16/26 C_qin_nativeout/S_single_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 1, "new_variance": 7}}
+CUSTOM 16/26 D_nativein_nativeout/S_single_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 17/26 A_qin_qout/S_unequal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 17/26 B_nativein_qout/S_unequal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 17/26 C_qin_nativeout/S_unequal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 17/26 D_nativein_nativeout/S_unequal_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 18/26 A_qin_qout/S_unequal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 6, "new_variance": 11}}
+CUSTOM 18/26 B_nativein_qout/S_unequal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 4, "new_variance": 11}}
+CUSTOM 18/26 C_qin_nativeout/S_unequal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 2, "new_variance": 5}}
+CUSTOM 18/26 D_nativein_nativeout/S_unequal_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 19/26 A_qin_qout/T_w3_c257_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 19/26 B_nativein_qout/T_w3_c257_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 19/26 C_qin_nativeout/T_w3_c257_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 19/26 D_nativein_nativeout/T_w3_c257_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 20/26 A_qin_qout/T_w3_c257_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 11, "batch_invstd": 0, "new_mean": 69, "new_variance": 170}}
+CUSTOM 20/26 B_nativein_qout/T_w3_c257_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 48, "new_variance": 169}}
+CUSTOM 20/26 C_qin_nativeout/T_w3_c257_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 1, "batch_invstd": 0, "new_mean": 21, "new_variance": 75}}
+CUSTOM 20/26 D_nativein_nativeout/T_w3_c257_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 21/26 A_qin_qout/T_w3_c524289_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 30, "new_mean": 0, "new_variance": 24}, "f16_identical_A": true}
+CUSTOM 21/26 B_nativein_qout/T_w3_c524289_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 30, "new_mean": 0, "new_variance": 24}, "f16_identical_A": true}
+CUSTOM 21/26 C_qin_nativeout/T_w3_c524289_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 30, "new_mean": 0, "new_variance": 24}, "f16_identical_A": true}
+CUSTOM 21/26 D_nativein_nativeout/T_w3_c524289_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 30, "new_mean": 0, "new_variance": 24}, "f16_identical_A": true}
+CUSTOM 22/26 A_qin_qout/T_w3_c524289_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 25095, "batch_invstd": 1, "new_mean": 126020, "new_variance": 345627}}
+CUSTOM 22/26 B_nativein_qout/T_w3_c524289_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 1052, "batch_invstd": 0, "new_mean": 70757, "new_variance": 343869}}
+CUSTOM 22/26 C_qin_nativeout/T_w3_c524289_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 5960, "batch_invstd": 0, "new_mean": 62112, "new_variance": 159502}}
+CUSTOM 22/26 D_nativein_nativeout/T_w3_c524289_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 23/26 A_qin_qout/X_count_one_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 23/26 B_nativein_qout/X_count_one_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 23/26 C_qin_nativeout/X_count_one_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 23/26 D_nativein_nativeout/X_count_one_f16: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "f16_identical_A": true}
+CUSTOM 24/26 A_qin_qout/X_count_one_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 24/26 B_nativein_qout/X_count_one_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 24/26 C_qin_nativeout/X_count_one_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 24/26 D_nativein_nativeout/X_count_one_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+CUSTOM 25/26 A_qin_qout/X_overflow_w17_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 25/26 B_nativein_qout/X_overflow_w17_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 25/26 C_qin_nativeout/X_overflow_w17_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 25/26 D_nativein_nativeout/X_overflow_w17_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 26/26 A_qin_qout/X_overflow_w32_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 26/26 B_nativein_qout/X_overflow_w32_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 26/26 C_qin_nativeout/X_overflow_w32_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+CUSTOM 26/26 D_nativein_nativeout/X_overflow_w32_f32: {"status": "EXECUTED", "vs_native": {"batch_mean": 0, "batch_invstd": 3, "new_mean": 0, "new_variance": 0}}
+{
+  "status": "EXPERIMENT_FINISHED",
+  "platform_result": "UNKNOWN",
+  "production": "140dbdf unchanged",
+  "cases": 26,
+  "variants": {
+    "A_qin_qout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 18,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 5,
+          "new_variance": 12
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 1,
+          "new_mean": 4,
+          "new_variance": 12
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 6,
+          "new_variance": 11
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 11,
+          "batch_invstd": 0,
+          "new_mean": 69,
+          "new_variance": 170
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 25095,
+          "batch_invstd": 1,
+          "new_mean": 126020,
+          "new_variance": 345627
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 35,
+          "new_mean": 0,
+          "new_variance": 22
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    },
+    "B_nativein_qout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 14,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 12
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 3,
+          "new_variance": 12
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 4,
+          "new_variance": 11
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 48,
+          "new_variance": 169
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 1052,
+          "batch_invstd": 0,
+          "new_mean": 70757,
+          "new_variance": 343869
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 4,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 2,
+          "batch_invstd": 1,
+          "new_mean": 4,
+          "new_variance": 5
+        },
+        "S_single_f32": {
+          "batch_mean": 1,
+          "batch_invstd": 2,
+          "new_mean": 1,
+          "new_variance": 5
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 3
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 36,
+          "batch_invstd": 13,
+          "new_mean": 51,
+          "new_variance": 41
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 65148,
+          "batch_invstd": 40276,
+          "new_mean": 104816,
+          "new_variance": 68076
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    },
+    "C_qin_nativeout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 4,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 4,
+          "new_variance": 9
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 1,
+          "new_variance": 7
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 5
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 1,
+          "batch_invstd": 0,
+          "new_mean": 21,
+          "new_variance": 75
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 5960,
+          "batch_invstd": 0,
+          "new_mean": 62112,
+          "new_variance": 159502
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 14,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 6,
+          "new_variance": 10
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 3,
+          "new_variance": 11
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 2,
+          "new_variance": 12
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 30,
+          "new_variance": 173
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 1071,
+          "batch_invstd": 0,
+          "new_mean": 70800,
+          "new_variance": 344114
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    },
+    "D_nativein_nativeout": {
+      "native_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 0
+        }
+      },
+      "fp16_system_required": {
+        "E_tiny_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 18,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "I_large_finite_f32": {
+          "batch_mean": 17,
+          "batch_invstd": 17,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_axis_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 17,
+          "new_variance": 17
+        },
+        "O_output_overflow_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 0,
+          "new_variance": 17
+        },
+        "Q_zero_after_q_eps1e-05": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "Q_zero_after_q_eps1e-08": {
+          "batch_mean": 0,
+          "batch_invstd": 17,
+          "new_mean": 0,
+          "new_variance": 0
+        },
+        "S_equal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 5,
+          "new_variance": 12
+        },
+        "S_single_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 1,
+          "new_mean": 4,
+          "new_variance": 12
+        },
+        "S_unequal_f32": {
+          "batch_mean": 0,
+          "batch_invstd": 0,
+          "new_mean": 6,
+          "new_variance": 11
+        },
+        "T_w3_c257_f32": {
+          "batch_mean": 11,
+          "batch_invstd": 0,
+          "new_mean": 69,
+          "new_variance": 170
+        },
+        "T_w3_c524289_f32": {
+          "batch_mean": 25089,
+          "batch_invstd": 1,
+          "new_mean": 126028,
+          "new_variance": 345613
+        }
+      },
+      "diagnostic_cases": [
+        "L_strided_f32",
+        "L_transpose_f32",
+        "Q_half_input_eps0",
+        "Q_zero_after_q_eps0",
+        "X_count_one_f16",
+        "X_count_one_f32",
+        "X_overflow_w17_f32",
+        "X_overflow_w32_f32"
+      ],
+      "executed": 26,
+      "errors": 0
+    }
+  },
+  "f16_invariance_failures": [],
+  "incomplete_f16_checks": [],
+  "execution_errors": [],
+  "output_initialization_dependent": [],
+  "memory_changes": [],
+  "system_errors": [],
+  "axis_calibration": {
+    "Q_zero_after_q_eps1e-08/A_qin_qout_vs_B_nativein_qout": true,
+    "Q_zero_after_q_eps1e-08/C_qin_nativeout_vs_D_nativein_nativeout": true,
+    "O_output_axis_f32/A_qin_qout_vs_C_qin_nativeout": true,
+    "O_output_axis_f32/B_nativein_qout_vs_D_nativein_nativeout": true
+  },
+  "axis_calibration_confirmed": true
+}
+
+S015 exit=0; numerical disagreements are reported, not platform verdicts.
+Share summary.json, results.json and status.log from /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743
+Archived S015 logs: /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ 
