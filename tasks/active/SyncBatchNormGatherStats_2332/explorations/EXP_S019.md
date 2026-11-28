@@ -47,4 +47,17 @@ Python `0.1` 与 `float(np.float32(0.1))` 分别约为0.1和0.10000000149011612�
 
 原Python属性碰撞例允许对原reference分叉，作为信息损失证据单列；不能把它们静默排除后称所有输入正确。若R严格矩阵通过，也只支持这批参数和该诊断策略，平台仍待独立验证。
 
-当前真实CANN编译/910B结果待跑。入口 `../CLOUD-S019.md`；不把本轮副本当作正式提交版本。
+以上为准备阶段记录。真实云测已完成，结果见下节；入口 `../CLOUD-S019.md` 保留用于复现，不自动覆盖正式提交版本。
+
+## 云测结果（2026-11-28 更新）
+
+跑次 `20261128T063708Z-5103`，云NumPy1.26.4。用户粘贴附件完整，工具一次显示截断不是附件截断。已将原文逐字节复制到 `logs/EXP_S019/20261128T063708Z-5103/console-from-user.log`，解析保存 `parsed-console.json`。30条小例与157条矩阵逐条核对完整，十份R已测源SHA与本地渲染完全相同；未把控制台解析冒充云端完整原始JSON。
+
+云主机121046组×6运算/转换及18606条实际NumPy期望均0失败，混合精度fingerprint一致。两份候选各四组CANN模板编译成功，各15个小例无执行/保护区错误，对各自policy reference零超差。
+
+- F四组compact：batch_mean/invstd/new_mean均0，new_variance对原literal reference各2差；对其API-float policy reference为0。
+- R四组compact：四输出全部0；13个非碰撞小例对原reference全部零超差。
+- 属性碰撞：F在literal例差2而promoted-f32例为0，R反之；同策略内两例输出字节相同。信息损失已在设备对照中重现，局限没有消失。
+- R完整矩阵157条：**145 PASS / 0 FAIL / 0 ERROR / 12 PROBE**。大C524289由原invstd7/new_var13的残留变成严格PASS。四种dtype组合、尾块、count/属性/特殊值与rank1已在这批适用case通过。
+
+采纳为reference精度证据，**不等于平台PASS**。下一步S020不改算法，只内联同一R成为七文件候选，做独立构建和原始输出逐字节等价验证；正式七文件仍S008。

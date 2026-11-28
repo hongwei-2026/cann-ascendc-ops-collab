@@ -1,0 +1,742 @@
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ cd /mnt/workspace/cann-ascendc-ops-collab &&
+> git pull --ff-only origin main &&
+> bash people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s019_cloud.sh
+From https://github.com/hongwei-2026/cann-ascendc-ops-collab
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+S019 diagnostic projects: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects
+Logs: /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S019/20261128T063708Z-5103
+{
+  "numpy_version": "1.26.4",
+  "old_term_dtype": "float32",
+  "fixture_records": 18606,
+  "fixture_sha256": "ddaec16bafb3cbd370777a9023dd06c5f1610b13d18a1e98913df2bb264e219d",
+  "all_double_vs_actual_reference_half": 3,
+  "api_double_vs_literal_reference_half": 2,
+  "same_API_float_bits": "0x3dcccccd",
+  "literal_momentum": 0.1,
+  "promoted_momentum": 0.10000000149011612,
+  "policy_limit": "Original Python momentum is not recoverable from a float32 API attribute; shortest is a diagnostic policy."
+}
+ATTR f32=3dcccccd api=3fb99999a0000000 shortest=3fb999999999999a
+ATTR f32=3e99999a api=3fd3333340000000 shortest=3fd3333333333333
+ATTR f32=3f666666 api=3fecccccc0000000 shortest=3feccccccccccccd
+ATTR f32=3f7fffef api=3feffffde0000000 shortest=3feffffde7210be9
+ATTR f32=3f800008 api=3ff0000100000000 shortest=3ff000010c6f7a0b
+ATTR f32=bdcccccd api=bfb99999a0000000 shortest=bfb999999999999a
+HOST F64 TEST cases=121046 operations_per_case=6 numpy_fixtures=18606 failures=0; NO NPU CALLS
+{
+  "formal_sources": {
+    "op_host/sync_batch_norm_gather_stats_def.cpp": {
+      "sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "git_blob": "39907ffd56d8b1fb6b8ef9e344edadb86f33b7dd",
+      "baseline_blob": "39907ffd56d8b1fb6b8ef9e344edadb86f33b7dd",
+      "matches_s008": true
+    },
+    "op_host/sync_batch_norm_gather_stats_infershape.cpp": {
+      "sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "git_blob": "dace2c1b54127c2e66ad24ae747b4cb0748ea1a9",
+      "baseline_blob": "dace2c1b54127c2e66ad24ae747b4cb0748ea1a9",
+      "matches_s008": true
+    },
+    "op_host/sync_batch_norm_gather_stats_tiling.cpp": {
+      "sha256": "c750b59f6f3f9f417847f84bfe60e9149190e93f1f7f54b15d333c6c27c9f156",
+      "git_blob": "e195a5c4d87fba9e98002a7da82f40079ed4718f",
+      "baseline_blob": "e195a5c4d87fba9e98002a7da82f40079ed4718f",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats.cpp": {
+      "sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "git_blob": "6c23517046ee2ac8e2ce4bae9892dfde97516ae3",
+      "baseline_blob": "6c23517046ee2ac8e2ce4bae9892dfde97516ae3",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats.h": {
+      "sha256": "2c433eff9418208d8142644aba7d39f06ebdef9d94e979afc7b73313563257e9",
+      "git_blob": "570c1b4c94278b1b4d9bc01022cdb8c53c7d1170",
+      "baseline_blob": "570c1b4c94278b1b4d9bc01022cdb8c53c7d1170",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": {
+      "sha256": "51ef03a2247f7e51e41a5cc1ebf6e7eb1685cb0df8b360f71627ec264626e9ae",
+      "git_blob": "8127c8e54e839b0f5cdb7ba39aed7f3d9d164a40",
+      "baseline_blob": "8127c8e54e839b0f5cdb7ba39aed7f3d9d164a40",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": {
+      "sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "git_blob": "fb8683ee2730495bb6c28cd7c7e83a05fc772ec3",
+      "baseline_blob": "fb8683ee2730495bb6c28cd7c7e83a05fc772ec3",
+      "matches_s008": true
+    }
+  },
+  "baseline": "140dbdf",
+  "variants": {
+    "F_api_float": {
+      "project": "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float",
+      "files": {
+        "op_host/sync_batch_norm_gather_stats_def.cpp": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+        "op_host/sync_batch_norm_gather_stats_infershape.cpp": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+        "op_host/sync_batch_norm_gather_stats_tiling.cpp": "595bbe11ea424703c0433d1f933569d0dde12cfcde1c8c52b228e26480e8c6a6",
+        "op_kernel/sync_batch_norm_gather_stats.cpp": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+        "op_kernel/sync_batch_norm_gather_stats.h": "a44a076e15d1153a92b20e04e1376688e86bf79efb0a3c0f5e0d0f2b06a535a8",
+        "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": "5ce2a2527b56072c719bd00f5b741f273806f2424292989cd1fb737d3f5b86e1",
+        "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+        "op_kernel/s018_ieee.h": "8f775e4a50e91bfd0cc974cfc4d8d5318852a98dfa106ce3c3eff32e2f332645",
+        "op_kernel/s019_ieee64.h": "a5c186e8c32742bf1a9379459cf17db711e9d17dc1e102f43790de85d37ffe4d",
+        "op_host/s019_attr.h": "7c9f557ab322ab3ac099931ad634adae6ff784ed9141feb1a329a4f6d6cd34b4"
+      }
+    },
+    "R_shortest_decimal": {
+      "project": "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal",
+      "files": {
+        "op_host/sync_batch_norm_gather_stats_def.cpp": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+        "op_host/sync_batch_norm_gather_stats_infershape.cpp": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+        "op_host/sync_batch_norm_gather_stats_tiling.cpp": "5c43399039f4f0a0e578d836d084b11da5e7fac18b02dd1b86ca1c0fe3083988",
+        "op_kernel/sync_batch_norm_gather_stats.cpp": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+        "op_kernel/sync_batch_norm_gather_stats.h": "a44a076e15d1153a92b20e04e1376688e86bf79efb0a3c0f5e0d0f2b06a535a8",
+        "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": "5ce2a2527b56072c719bd00f5b741f273806f2424292989cd1fb737d3f5b86e1",
+        "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+        "op_kernel/s018_ieee.h": "8f775e4a50e91bfd0cc974cfc4d8d5318852a98dfa106ce3c3eff32e2f332645",
+        "op_kernel/s019_ieee64.h": "a5c186e8c32742bf1a9379459cf17db711e9d17dc1e102f43790de85d37ffe4d",
+        "op_host/s019_attr.h": "7c9f557ab322ab3ac099931ad634adae6ff784ed9141feb1a329a4f6d6cd34b4"
+      }
+    }
+  },
+  "scope": "diagnostic only"
+}
+----------------------------------------------------------------
+[INFO] Configuring project...
+[INFO] CMAKE_ARGS: -DASCEND_COMPUTE_UNIT=ascend910b -DCANNJUDGE_COMPILE_JOBS=8
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- set package config: INSTALL_PATH;/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build
+-- Opbuild generating sources
+-- Opbuild generating sources - done
+INFO target name: cust_optiling
+INFO target name: cust_op_proto
+INFO target name: cust_opapi
+INFO target name: ascendc_kernels
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build
+----------------------------------------------------------------
+[INFO] Building project with 8 threads...
+[  6%] Generating scripts/install.sh, scripts/upgrade.sh, scripts/uninstall.sh
+[ 13%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_def.cpp.o
+[ 20%] Building CXX object op_host/CMakeFiles/cust_opapi.dir/__/autogen/aclnn_sync_batch_norm_gather_stats.cpp.o
+[ 26%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_infershape.cpp.o
+[ 33%] Generating ../autogen/copy_kernel_src.timestamp
+[ 40%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_def.cpp.o
+[ 46%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 46%] Built target gen_version_info
+/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/autogen /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core
+[ 53%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_infershape.cpp.o
+[ 53%] Built target modify_vendor
+[ 60%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_tiling.cpp.o
+[INFO] Succeeded generated /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 60%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 60%] Built target ascendc_kernels_copy_kernel_srcs
+[ 66%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_tiling.cpp.o
+[ 66%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[ 73%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/ascend910b/aic-ascend910b-ops-info.json
+
+
+==============check valid for ops info start==============
+==============check valid for ops info end================
+
+
+Compile op info cfg successfully.
+[ 73%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 80%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o
+[ 80%] Built target cust_opapi
+[ 86%] Linking CXX shared library libcust_opapi.so
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 86%] Built target cust_optiling
+[ 93%] Linking CXX shared library libcust_opmaster_rt2.0.so
+[ 93%] Built target cust_op_proto
+[100%] Linking CXX shared library libcust_opsproto_rt2.0.so
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target optiling_compat
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[ 16%] Built target ascendc_kernels_copy_kernel_srcs
+Consolidate compiler generated dependencies of target cust_optiling
+[ 66%] Built target cust_optiling
+[ 83%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[ascend910b] Generating SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f ...
+[ascend910b] Generating SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f ...
+[ascend910b] Generating SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0 ...
+[ascend910b] Generating SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602 ...
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f Done
+[100%] Built target SyncBatchNormGatherStats_ascend910b
+[100%] Built target ascendc_kernels_ascendc_bin_ascend910b_gen_ops_config
+[100%] Built target binary
+Consolidate compiler generated dependencies of target cust_opapi
+[  6%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+Consolidate compiler generated dependencies of target cust_op_proto
+[ 20%] Built target modify_vendor
+[ 26%] Built target cust_opapi
+[ 46%] Built target cust_optiling
+[ 46%] Built target gen_version_info
+[ 73%] Built target cust_op_proto
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[100%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[100%] Built target optiling_compat
+Run CPack packaging tool...
+CPack: Create package using External
+CPack: Install projects
+CPack: - Run preinstall target for: sync_batch_norm_gather_stats_op_prj
+CPack: - Install project: sync_batch_norm_gather_stats_op_prj []
+CPack: Create package
+
+About to compress 1772 KB of data...
+Adding files to archive named "custom_opp_ubuntu_aarch64.run"...
+./help.info
+./install.sh
+./packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_api/include/aclnn_sync_batch_norm_gather_stats.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/binary_info_config.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/sync_batch_norm_gather_stats.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/s018_ieee.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/s019_ieee64.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.cpp
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.py
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats_tiling_data.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats_tiling_key.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/inc/op_proto.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/version.info
+./uninstall.sh
+./upgrade.sh
+CRC: 3013472117
+SHA256: 70defa885fa17867461af11dbfca3c39436e3bc43c0e0114028d31d3a5187e56
+Skipping md5sum at user request
+
+Self-extractable archive "custom_opp_ubuntu_aarch64.run" successfully created.
+Copy /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/_CPack_Packages/Linux/External/custom_opp_ubuntu_aarch64.run/custom_opp_ubuntu_aarch64.run to /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/
+CPack: - package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/custom_opp_ubuntu_aarch64.run.json generated.
+CPack: - package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/custom_opp_ubuntu_aarch64.run generated.
+[  6%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 26%] Built target modify_vendor
+[ 26%] Built target cust_opapi
+[ 46%] Built target cust_optiling
+[ 73%] Built target cust_op_proto
+[ 73%] Built target gen_version_info
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[100%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[100%] Built target optiling_compat
+Install the project...
+-- Install configuration: ""
+-- Up-to-date: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/.
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/./help.info
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/./uninstall.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/./install.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/./upgrade.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/version.info
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/inc/op_proto.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/include/aclnn_sync_batch_norm_gather_stats.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.cpp
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//s018_ieee.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats_tiling_data.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//s019_ieee64.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.py
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats_tiling_key.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/sync_batch_norm_gather_stats.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/binary_info_config.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+----------------------------------------------------------------
+[INFO] Build completed successfully!
+[INFO] Kernel binary: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/op_kernel/ascendc_kernels/binary/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+[INFO] Package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/F_api_float/build/custom_opp_ubuntu_aarch64.run
+Sample data generated.
+F_api_float/known_sample_seed42 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/compact_f32_i32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 2}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/compact_f32_i64 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 2}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/compact_f16_i32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 2}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/compact_f16_i64 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 2}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/Q_half_input_eps1e-08 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/Q_zero_after_q_eps1e-08 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/collision_literal {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 2}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/collision_promoted_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/attr_0.9_f16 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/attr_0.999999_f16 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/attr_1.000001_f16 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/attr_0.9_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/attr_0.999999_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+F_api_float/attr_1.000001_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+{
+  "status": "DIAGNOSTIC_ONLY",
+  "policy": "F_api_float",
+  "cases": 15,
+  "errors": [],
+  "required_original_reference_zero": false,
+  "all_policy_reference_zero": true,
+  "colliding_API_outputs_identical": true,
+  "platform_WA": "UNRESOLVED",
+  "formal_baseline": "140dbdf"
+}
+----------------------------------------------------------------
+[INFO] Configuring project...
+[INFO] CMAKE_ARGS: -DASCEND_COMPUTE_UNIT=ascend910b -DCANNJUDGE_COMPILE_JOBS=8
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- set package config: INSTALL_PATH;/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build
+-- Opbuild generating sources
+-- Opbuild generating sources - done
+INFO target name: cust_optiling
+INFO target name: cust_op_proto
+INFO target name: cust_opapi
+INFO target name: ascendc_kernels
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build
+----------------------------------------------------------------
+[INFO] Building project with 8 threads...
+[  6%] Generating scripts/install.sh, scripts/upgrade.sh, scripts/uninstall.sh
+[ 13%] Building CXX object op_host/CMakeFiles/cust_opapi.dir/__/autogen/aclnn_sync_batch_norm_gather_stats.cpp.o
+[ 20%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_def.cpp.o
+[ 26%] Generating ../autogen/copy_kernel_src.timestamp
+[ 33%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_infershape.cpp.o
+[ 46%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_def.cpp.o
+[ 46%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 46%] Built target gen_version_info
+/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/autogen /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core
+[ 53%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_infershape.cpp.o
+[ 53%] Built target modify_vendor
+[ 60%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/sync_batch_norm_gather_stats_tiling.cpp.o
+[INFO] Succeeded generated /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 60%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 66%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o
+[ 66%] Built target ascendc_kernels_copy_kernel_srcs
+[ 66%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[ 73%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/ascend910b/aic-ascend910b-ops-info.json
+
+
+==============check valid for ops info start==============
+==============check valid for ops info end================
+
+
+Compile op info cfg successfully.
+[ 73%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 80%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/sync_batch_norm_gather_stats_tiling.cpp.o
+[ 80%] Built target cust_opapi
+[ 86%] Linking CXX shared library libcust_opapi.so
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 86%] Built target cust_op_proto
+[ 93%] Linking CXX shared library libcust_opsproto_rt2.0.so
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[ 93%] Built target cust_optiling
+[100%] Linking CXX shared library libcust_opmaster_rt2.0.so
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target optiling_compat
+[ 16%] Built target ascendc_kernels_copy_kernel_srcs
+Consolidate compiler generated dependencies of target cust_optiling
+[ 66%] Built target cust_optiling
+[ 83%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[ascend910b] Generating SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f ...
+[ascend910b] Generating SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f ...
+[ascend910b] Generating SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0 ...
+[ascend910b] Generating SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602 ...
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602 Done
+[100%] Built target SyncBatchNormGatherStats_ascend910b
+[100%] Built target ascendc_kernels_ascendc_bin_ascend910b_gen_ops_config
+[100%] Built target binary
+Consolidate compiler generated dependencies of target cust_opapi
+[  6%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 20%] Built target modify_vendor
+Consolidate compiler generated dependencies of target cust_op_proto
+[ 26%] Built target cust_opapi
+[ 46%] Built target cust_optiling
+[ 46%] Built target gen_version_info
+[ 73%] Built target cust_op_proto
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[100%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[100%] Built target optiling_compat
+Run CPack packaging tool...
+CPack: Create package using External
+CPack: Install projects
+CPack: - Run preinstall target for: sync_batch_norm_gather_stats_op_prj
+CPack: - Install project: sync_batch_norm_gather_stats_op_prj []
+CPack: Create package
+
+About to compress 1772 KB of data...
+Adding files to archive named "custom_opp_ubuntu_aarch64.run"...
+./help.info
+./install.sh
+./packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_api/include/aclnn_sync_batch_norm_gather_stats.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/binary_info_config.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/sync_batch_norm_gather_stats.json
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/s018_ieee.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/s019_ieee64.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.cpp
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats.py
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats_tiling_data.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/sync_batch_norm_gather_stats_tiling_key.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/inc/op_proto.h
+./packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+./packages/vendors/sync_batch_norm_gather_stats_custom/version.info
+./uninstall.sh
+./upgrade.sh
+CRC: 2289551104
+SHA256: 2ab904675ac8c4fc68abb3c71a91abb2fd7e54a47bfe6bbb3cc8cdc731f407bf
+Skipping md5sum at user request
+
+Self-extractable archive "custom_opp_ubuntu_aarch64.run" successfully created.
+Copy /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/_CPack_Packages/Linux/External/custom_opp_ubuntu_aarch64.run/custom_opp_ubuntu_aarch64.run to /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/
+CPack: - package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/custom_opp_ubuntu_aarch64.run.json generated.
+CPack: - package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/custom_opp_ubuntu_aarch64.run generated.
+[  6%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target sync_batch_norm_gather_stats_custom_npu_supported_ops
+[ 20%] Built target cust_opapi
+[ 26%] Built target modify_vendor
+[ 46%] Built target cust_optiling
+[ 73%] Built target cust_op_proto
+[ 73%] Built target gen_version_info
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_opapi
+[ 93%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_optiling
+[100%] Built target sync_batch_norm_gather_stats_custom_ascendc_cust_op_proto
+[100%] Built target sync_batch_norm_gather_stats_custom_update_so_names
+[100%] Built target optiling_compat
+Install the project...
+-- Install configuration: ""
+-- Up-to-date: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/.
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/./help.info
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/./uninstall.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/./install.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/./upgrade.sh
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/version.info
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_proto/inc/op_proto.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so
+-- Set runtime path of "/mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/lib/libcust_opapi.so" to ""
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_api/include/aclnn_sync_batch_norm_gather_stats.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.cpp
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//s018_ieee.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats_tiling_data.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//s019_ieee64.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.py
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/sync_batch_norm_gather_stats_custom_impl/dynamic//sync_batch_norm_gather_stats_tiling_key.h
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/ascend910b//sync_batch_norm_gather_stats/SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0.o
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config/
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/sync_batch_norm_gather_stats.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/binary_info_config.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+-- Installing: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/packages/vendors/sync_batch_norm_gather_stats_custom/framework/tensorflow/npu_supported_ops.json
+----------------------------------------------------------------
+[INFO] Build completed successfully!
+[INFO] Kernel binary: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/op_kernel/ascendc_kernels/binary/ascend910b/sync_batch_norm_gather_stats/SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f.o
+[INFO] Package: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s019-20261128T063708Z-5103/projects/R_shortest_decimal/build/custom_opp_ubuntu_aarch64.run
+Sample data generated.
+R_shortest_decimal/known_sample_seed42 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/compact_f32_i32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/compact_f32_i64 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/compact_f16_i32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/compact_f16_i64 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/Q_half_input_eps1e-08 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/Q_zero_after_q_eps1e-08 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/collision_literal {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/collision_promoted_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 2}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/attr_0.9_f16 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/attr_0.999999_f16 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/attr_1.000001_f16 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/attr_0.9_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/attr_0.999999_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+R_shortest_decimal/attr_1.000001_f32 {"status": "EXECUTED", "original": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "policy": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+{
+  "status": "DIAGNOSTIC_ONLY",
+  "policy": "R_shortest_decimal",
+  "cases": 15,
+  "errors": [],
+  "required_original_reference_zero": true,
+  "all_policy_reference_zero": true,
+  "colliding_API_outputs_identical": true,
+  "platform_WA": "UNRESOLVED",
+  "formal_baseline": "140dbdf"
+}
+MATRIX 1/157 normal_f32_i32_c1: PASS
+MATRIX 2/157 normal_f32_i32_c6: PASS
+MATRIX 3/157 normal_f32_i32_c7: PASS
+MATRIX 4/157 normal_f32_i32_c8: PASS
+MATRIX 5/157 normal_f32_i32_c9: PASS
+MATRIX 6/157 normal_f32_i32_c15: PASS
+MATRIX 7/157 normal_f32_i32_c16: PASS
+MATRIX 8/157 normal_f32_i32_c17: PASS
+MATRIX 9/157 normal_f32_i32_c31: PASS
+MATRIX 10/157 normal_f32_i32_c32: PASS
+MATRIX 11/157 normal_f32_i32_c33: PASS
+MATRIX 12/157 normal_f32_i32_c63: PASS
+MATRIX 13/157 normal_f32_i32_c64: PASS
+MATRIX 14/157 normal_f32_i32_c65: PASS
+MATRIX 15/157 normal_f32_i32_c127: PASS
+MATRIX 16/157 normal_f32_i32_c255: PASS
+MATRIX 17/157 normal_f32_i32_c256: PASS
+MATRIX 18/157 normal_f32_i32_c257: PASS
+MATRIX 19/157 normal_f32_i32_c513: PASS
+MATRIX 20/157 normal_f32_i32_c1023: PASS
+MATRIX 21/157 normal_f32_i32_c4097: PASS
+MATRIX 22/157 one_f32_i32: PASS
+MATRIX 23/157 zero_var_f32_i32: PASS
+MATRIX 24/157 negative_var_f32_i32: PASS
+MATRIX 25/157 momentum_zero_f32_i32: PASS
+MATRIX 26/157 momentum_one_f32_i32: PASS
+MATRIX 27/157 rounding_f32_i32: PASS
+MATRIX 28/157 count0_f32_i32: PASS
+MATRIX 29/157 count2_f32_i32: PASS
+MATRIX 30/157 count3_f32_i32: PASS
+MATRIX 31/157 count7_f32_i32: PASS
+MATRIX 32/157 count16_f32_i32: PASS
+MATRIX 33/157 count257_f32_i32: PASS
+MATRIX 34/157 count65535_f32_i32: PASS
+MATRIX 35/157 count16777217_f32_i32: PASS
+MATRIX 36/157 rank1_f32_i32: PASS
+MATRIX 37/157 probe_w1_n2_f32_i32: PROBE
+MATRIX 38/157 probe_w2_n1_f32_i32: PROBE
+MATRIX 39/157 probe_w2_n2_f32_i32: PROBE
+MATRIX 40/157 normal_f32_i64_c1: PASS
+MATRIX 41/157 normal_f32_i64_c6: PASS
+MATRIX 42/157 normal_f32_i64_c7: PASS
+MATRIX 43/157 normal_f32_i64_c8: PASS
+MATRIX 44/157 normal_f32_i64_c9: PASS
+MATRIX 45/157 normal_f32_i64_c15: PASS
+MATRIX 46/157 normal_f32_i64_c16: PASS
+MATRIX 47/157 normal_f32_i64_c17: PASS
+MATRIX 48/157 normal_f32_i64_c31: PASS
+MATRIX 49/157 normal_f32_i64_c32: PASS
+MATRIX 50/157 normal_f32_i64_c33: PASS
+MATRIX 51/157 normal_f32_i64_c63: PASS
+MATRIX 52/157 normal_f32_i64_c64: PASS
+MATRIX 53/157 normal_f32_i64_c65: PASS
+MATRIX 54/157 normal_f32_i64_c127: PASS
+MATRIX 55/157 normal_f32_i64_c255: PASS
+MATRIX 56/157 normal_f32_i64_c256: PASS
+MATRIX 57/157 normal_f32_i64_c257: PASS
+MATRIX 58/157 normal_f32_i64_c513: PASS
+MATRIX 59/157 normal_f32_i64_c1023: PASS
+MATRIX 60/157 normal_f32_i64_c4097: PASS
+MATRIX 61/157 one_f32_i64: PASS
+MATRIX 62/157 zero_var_f32_i64: PASS
+MATRIX 63/157 negative_var_f32_i64: PASS
+MATRIX 64/157 momentum_zero_f32_i64: PASS
+MATRIX 65/157 momentum_one_f32_i64: PASS
+MATRIX 66/157 rounding_f32_i64: PASS
+MATRIX 67/157 count0_f32_i64: PASS
+MATRIX 68/157 count2_f32_i64: PASS
+MATRIX 69/157 count3_f32_i64: PASS
+MATRIX 70/157 count7_f32_i64: PASS
+MATRIX 71/157 count16_f32_i64: PASS
+MATRIX 72/157 count257_f32_i64: PASS
+MATRIX 73/157 count65535_f32_i64: PASS
+MATRIX 74/157 count16777217_f32_i64: PASS
+MATRIX 75/157 rank1_f32_i64: PASS
+MATRIX 76/157 probe_w1_n2_f32_i64: PROBE
+MATRIX 77/157 probe_w2_n1_f32_i64: PROBE
+MATRIX 78/157 probe_w2_n2_f32_i64: PROBE
+MATRIX 79/157 normal_f16_i32_c1: PASS
+MATRIX 80/157 normal_f16_i32_c6: PASS
+MATRIX 81/157 normal_f16_i32_c7: PASS
+MATRIX 82/157 normal_f16_i32_c8: PASS
+MATRIX 83/157 normal_f16_i32_c9: PASS
+MATRIX 84/157 normal_f16_i32_c15: PASS
+MATRIX 85/157 normal_f16_i32_c16: PASS
+MATRIX 86/157 normal_f16_i32_c17: PASS
+MATRIX 87/157 normal_f16_i32_c31: PASS
+MATRIX 88/157 normal_f16_i32_c32: PASS
+MATRIX 89/157 normal_f16_i32_c33: PASS
+MATRIX 90/157 normal_f16_i32_c63: PASS
+MATRIX 91/157 normal_f16_i32_c64: PASS
+MATRIX 92/157 normal_f16_i32_c65: PASS
+MATRIX 93/157 normal_f16_i32_c127: PASS
+MATRIX 94/157 normal_f16_i32_c255: PASS
+MATRIX 95/157 normal_f16_i32_c256: PASS
+MATRIX 96/157 normal_f16_i32_c257: PASS
+MATRIX 97/157 normal_f16_i32_c513: PASS
+MATRIX 98/157 normal_f16_i32_c1023: PASS
+MATRIX 99/157 normal_f16_i32_c4097: PASS
+MATRIX 100/157 one_f16_i32: PASS
+MATRIX 101/157 zero_var_f16_i32: PASS
+MATRIX 102/157 negative_var_f16_i32: PASS
+MATRIX 103/157 momentum_zero_f16_i32: PASS
+MATRIX 104/157 momentum_one_f16_i32: PASS
+MATRIX 105/157 rounding_f16_i32: PASS
+MATRIX 106/157 count0_f16_i32: PASS
+MATRIX 107/157 count2_f16_i32: PASS
+MATRIX 108/157 count3_f16_i32: PASS
+MATRIX 109/157 count7_f16_i32: PASS
+MATRIX 110/157 count16_f16_i32: PASS
+MATRIX 111/157 count257_f16_i32: PASS
+MATRIX 112/157 count65535_f16_i32: PASS
+MATRIX 113/157 count16777217_f16_i32: PASS
+MATRIX 114/157 rank1_f16_i32: PASS
+MATRIX 115/157 probe_w1_n2_f16_i32: PROBE
+MATRIX 116/157 probe_w2_n1_f16_i32: PROBE
+MATRIX 117/157 probe_w2_n2_f16_i32: PROBE
+MATRIX 118/157 normal_f16_i64_c1: PASS
+MATRIX 119/157 normal_f16_i64_c6: PASS
+MATRIX 120/157 normal_f16_i64_c7: PASS
+MATRIX 121/157 normal_f16_i64_c8: PASS
+MATRIX 122/157 normal_f16_i64_c9: PASS
+MATRIX 123/157 normal_f16_i64_c15: PASS
+MATRIX 124/157 normal_f16_i64_c16: PASS
+MATRIX 125/157 normal_f16_i64_c17: PASS
+MATRIX 126/157 normal_f16_i64_c31: PASS
+MATRIX 127/157 normal_f16_i64_c32: PASS
+MATRIX 128/157 normal_f16_i64_c33: PASS
+MATRIX 129/157 normal_f16_i64_c63: PASS
+MATRIX 130/157 normal_f16_i64_c64: PASS
+MATRIX 131/157 normal_f16_i64_c65: PASS
+MATRIX 132/157 normal_f16_i64_c127: PASS
+MATRIX 133/157 normal_f16_i64_c255: PASS
+MATRIX 134/157 normal_f16_i64_c256: PASS
+MATRIX 135/157 normal_f16_i64_c257: PASS
+MATRIX 136/157 normal_f16_i64_c513: PASS
+MATRIX 137/157 normal_f16_i64_c1023: PASS
+MATRIX 138/157 normal_f16_i64_c4097: PASS
+MATRIX 139/157 one_f16_i64: PASS
+MATRIX 140/157 zero_var_f16_i64: PASS
+MATRIX 141/157 negative_var_f16_i64: PASS
+MATRIX 142/157 momentum_zero_f16_i64: PASS
+MATRIX 143/157 momentum_one_f16_i64: PASS
+MATRIX 144/157 rounding_f16_i64: PASS
+MATRIX 145/157 count0_f16_i64: PASS
+MATRIX 146/157 count2_f16_i64: PASS
+MATRIX 147/157 count3_f16_i64: PASS
+MATRIX 148/157 count7_f16_i64: PASS
+MATRIX 149/157 count16_f16_i64: PASS
+MATRIX 150/157 count257_f16_i64: PASS
+MATRIX 151/157 count65535_f16_i64: PASS
+MATRIX 152/157 count16777217_f16_i64: PASS
+MATRIX 153/157 rank1_f16_i64: PASS
+MATRIX 154/157 probe_w1_n2_f16_i64: PROBE
+MATRIX 155/157 probe_w2_n1_f16_i64: PROBE
+MATRIX 156/157 probe_w2_n2_f16_i64: PROBE
+MATRIX 157/157 large_f32_i32_c524289: PASS
+{
+  "status": "REFERENCE_REGRESSION_ONLY",
+  "counts": {
+    "PASS": 145,
+    "FAIL": 0,
+    "ERROR": 0,
+    "PROBE": 12
+  },
+  "failures": {},
+  "platform_WA": "UNRESOLVED",
+  "attribute_policy": "shortest decimal diagnostic; original Python values not recoverable"
+}
+
+S019 exit=0. No formal promotion or platform submission.
+Archived S019 full logs and small probes: /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S019/20261128T063708Z-5103
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ 

@@ -1,0 +1,59 @@
+SIMULATED PROTOCOL TEST ONLY. Outputs are CPU fixtures, NO DEVICE CALLS.
+Sample data generated.
+known_sample_seed42 {"status": "EXECUTED", "bytes_equal": true}
+compact_f32_i32 {"status": "EXECUTED", "bytes_equal": true}
+compact_f32_i64 {"status": "EXECUTED", "bytes_equal": true}
+compact_f16_i32 {"status": "EXECUTED", "bytes_equal": true}
+compact_f16_i64 {"status": "EXECUTED", "bytes_equal": true}
+Q_half_input_eps1e-08 {"status": "EXECUTED", "bytes_equal": true}
+Q_zero_after_q_eps1e-08 {"status": "EXECUTED", "bytes_equal": true}
+collision_literal {"status": "EXECUTED", "bytes_equal": true}
+collision_promoted_f32 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.9_f16 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.999999_f16 {"status": "EXECUTED", "bytes_equal": true}
+attr_1.000001_f16 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.9_f32 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.999999_f32 {"status": "EXECUTED", "bytes_equal": true}
+attr_1.000001_f32 {"status": "EXECUTED", "bytes_equal": true}
+large_f32_i32_c524289 {"status": "EXECUTED", "bytes_equal": true}
+{
+  "status": "PACKAGING_EQUIVALENCE_ONLY",
+  "cases": 16,
+  "execution_or_guard_errors": [],
+  "byte_differences": [],
+  "all_sixteen_byte_identical": true,
+  "formal_baseline": "140dbdf",
+  "platform_status": "UNVERIFIED",
+  "policy": "R_shortest_decimal",
+  "limitations": "S019 attribute collision remains; the package does not recover arbitrary Python values."
+}
+Sample data generated.
+known_sample_seed42 {"status": "EXECUTED", "bytes_equal": false}
+compact_f32_i32 {"status": "EXECUTED", "bytes_equal": true}
+compact_f32_i64 {"status": "EXECUTED", "bytes_equal": true}
+compact_f16_i32 {"status": "EXECUTED", "bytes_equal": true}
+compact_f16_i64 {"status": "EXECUTED", "bytes_equal": true}
+Q_half_input_eps1e-08 {"status": "EXECUTED", "bytes_equal": true}
+Q_zero_after_q_eps1e-08 {"status": "EXECUTED", "bytes_equal": true}
+collision_literal {"status": "EXECUTED", "bytes_equal": true}
+collision_promoted_f32 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.9_f16 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.999999_f16 {"status": "EXECUTED", "bytes_equal": true}
+attr_1.000001_f16 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.9_f32 {"status": "EXECUTED", "bytes_equal": true}
+attr_0.999999_f32 {"status": "EXECUTED", "bytes_equal": true}
+attr_1.000001_f32 {"status": "EXECUTED", "bytes_equal": true}
+large_f32_i32_c524289 {"status": "EXECUTED", "bytes_equal": true}
+{
+  "status": "PACKAGING_EQUIVALENCE_ONLY",
+  "cases": 16,
+  "execution_or_guard_errors": [],
+  "byte_differences": [
+    "known_sample_seed42"
+  ],
+  "all_sixteen_byte_identical": false,
+  "formal_baseline": "140dbdf",
+  "platform_status": "UNVERIFIED",
+  "policy": "R_shortest_decimal",
+  "limitations": "S019 attribute collision remains; the package does not recover arbitrary Python values."
+}

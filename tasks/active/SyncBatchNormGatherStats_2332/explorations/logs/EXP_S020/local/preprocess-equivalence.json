@@ -1,0 +1,17 @@
+{
+  "status": "HOST_PREPROCESSING_ONLY",
+  "device_executed": false,
+  "note": "CANN includes stubbed only for local include-expansion equivalence; actual CANN build still required.",
+  "files": {
+    "op_kernel/sync_batch_norm_gather_stats.h": {
+      "equal": true,
+      "sha256": "22ea8ecc7f4cf997f0913e9000989015786f846de6169cba673987371a27bafe",
+      "characters": 100267
+    },
+    "op_host/sync_batch_norm_gather_stats_tiling.cpp": {
+      "equal": true,
+      "sha256": "e3d4fc8ced234bbb3c18150f6f968e3cfbdf62e30fce9cd7a04714ed6d06a678",
+      "characters": 633612
+    }
+  }
+}

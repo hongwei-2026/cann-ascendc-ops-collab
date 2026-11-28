@@ -1,5 +1,7 @@
 # AI 交接：SyncBatchNormGatherStats_2332（截至 S012）
 
+> **S019已云测通过reference矩阵 / S020最新闸**：跑次 `20261128T063708Z-5103`，云NumPy1.26.4；F/R两份CANN编译和各15小例按各自policy判据通过。F对原reference的四组compact仍各差variance2，R四组全部0；R矩阵完整157条为 **145PASS/0FAIL/0ERROR/12PROBE**，含C524289。属性碰撞反向2差仍在，不能把PROBE或全部Python原值算PASS。完整用户console已归档并逐条解析，十份R源SHA与本地模板一致。S020仅内联同一R helper形成自包含七源码，保存到座位 `deliverables/S020_R_PRECISION_REVIEW/`。Host/Kernel本机预处理文本一致（空CANN头只作展开比较），源码篡改及输出byte门禁自检通过，真正CANN编译和16例对旧R逐字节等价尚待云测。入口 `CLOUD-S020.md`；此时不自动提交平台、不覆盖正式S008，不开性能。
+
 > **S018成功取证 / S019最新闸**：云 `20261128T060950Z-2402` 四组CANN模板编译成功，7次调用无执行/保护区错误，实际样例/量化陷阱全0，四组compact均从0/7/0/8变为0/0/0/8。精确Div/Sqrt消掉了本组invstd误差，尚未改正式核。S019新发现必须读EXP_S019：NumPy 1.x中reference的旧方差项先按float32运算，新项及最终相加float64；整式double仍错3处。API momentum=float32(.1)与原Python .1信息不等，直接将API值提升double仍有2处差。S019实现整数binary64及真实混合精度，两份属性解释副本：F=实际float32值提升，R=最短回转十进制。R只是诊断假说，不能还原任意原Python值；用同API不同golden的碰撞例明确报告。主机121046组×6运算和18606条实际NumPy表达式对照零失败；真实CANN/910B待跑。小例过闸才跑157例；正式七源码仍S008，不交平台。入口 `CLOUD-S019.md`。
 
 > **S017已云测 / S018当前闸（最新）**：跑次 `20261128T055554Z-1177`，26例审计、5组/10次设备调用完整，无执行或保护区错误。真实样例0/0/0/0；15通道四组均0/7/0/8且A=q16(C)逐值一致。用户提取的原始位值证实：7个inv差1–2 fp32 ULP，跨half中点；new_variance与fp32模型逐位一致，8个最终差来自reference中fp64表达式。之前“ulp不是根因”不能继续当结论。S018只在独立S008副本替换Div/Sqrt为整数实现IEEE最近偶数舍入，量化和EMA顺序不动；主机254356组差分通过，真实云编译/设备结果待跑。它只验证inv机制，不解决已知variance差异，不进正式核、不交平台。见 `CLOUD-S018.md`、EXP_S017、EXP_S018。
