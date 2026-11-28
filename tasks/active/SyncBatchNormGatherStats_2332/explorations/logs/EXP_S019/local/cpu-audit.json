@@ -1,0 +1,12 @@
+{
+  "numpy_version": "1.24.4",
+  "old_term_dtype": "float32",
+  "fixture_records": 18606,
+  "fixture_sha256": "c882b404d8613bcca877d322960991f11955784e81a005f711c5c3fd175ba621",
+  "all_double_vs_actual_reference_half": 3,
+  "api_double_vs_literal_reference_half": 2,
+  "same_API_float_bits": "0x3dcccccd",
+  "literal_momentum": 0.1,
+  "promoted_momentum": 0.10000000149011612,
+  "policy_limit": "Original Python momentum is not recoverable from a float32 API attribute; shortest is a diagnostic policy."
+}

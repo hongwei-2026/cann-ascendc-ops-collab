@@ -1,0 +1,9 @@
+ATTR f32=3dcccccd api=3fb99999a0000000 shortest=3fb999999999999a
+ATTR f32=3e99999a api=3fd3333340000000 shortest=3fd3333333333333
+ATTR f32=3f666666 api=3fecccccc0000000 shortest=3feccccccccccccd
+ATTR f32=3f7fffef api=3feffffde0000000 shortest=3feffffde7210be9
+ATTR f32=3f800008 api=3ff0000100000000 shortest=3ff000010c6f7a0b
+ATTR f32=bdcccccd api=bfb99999a0000000 shortest=bfb999999999999a
+HOST F64 TEST cases=121046 operations_per_case=6 numpy_fixtures=18606 failures=0; NO NPU CALLS
+
+exit=0

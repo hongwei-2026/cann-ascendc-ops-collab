@@ -1,0 +1,124 @@
+{
+  "source_type": "USER_PASTED_CLOUD_CONSOLE",
+  "run": "20261128T060950Z-2402",
+  "source_sha256": "ce779440b4958e176e8faa29d6b43d3857c9082d68bd9cf616f53812e7ba85e6",
+  "rows": {
+    "known_sample_seed42": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "baseline": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "compact_f32_i32": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "baseline": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      }
+    },
+    "compact_f32_i64": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "baseline": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      }
+    },
+    "compact_f16_i32": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "baseline": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      }
+    },
+    "compact_f16_i64": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "baseline": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      }
+    },
+    "Q_half_input_eps1e-08": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "baseline": {}
+    },
+    "Q_zero_after_q_eps1e-08": {
+      "status": "EXECUTED",
+      "candidate": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "baseline": {}
+    }
+  },
+  "summary": {
+    "status": "DIAGNOSTIC_ONLY",
+    "platform_WA": "UNRESOLVED",
+    "formal_baseline": "140dbdf",
+    "captured_cases": 7,
+    "execution_or_guard_errors": [],
+    "known_sample_zero_mismatch": true,
+    "quantization_traps_zero_mismatch": true,
+    "compact_invstd_zero_mismatch_all_four": true,
+    "compact_mean_outputs_zero_mismatch": true,
+    "compact_new_variance": {
+      "compact_f32_i32": 8,
+      "compact_f32_i64": 8,
+      "compact_f16_i32": 8,
+      "compact_f16_i64": 8
+    },
+    "note": "Only Div/Sqrt changed. Reference's fp64 variance expression is a separate unresolved mechanism."
+  },
+  "CANN_compile": "four template binaries built",
+  "formal_kernel": "S008 unchanged",
+  "platform_result": "not submitted; unresolved",
+  "evidence_scope": "Pasted console copied byte for byte; raw cloud JSON and runner logs remain in cloud archive."
+}
