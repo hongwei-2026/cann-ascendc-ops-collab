@@ -1,0 +1,160 @@
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace$ cd /mnt/workspace/cann-ascendc-ops-collab &&
+> git pull --ff-only origin main &&
+> bash people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s017_cloud.sh
+remote: Enumerating objects: 107, done.
+remote: Counting objects: 100% (107/107), done.
+remote: Compressing objects: 100% (53/53), done.
+remote: Total 90 (delta 39), reused 83 (delta 32), pack-reused 0 (from 0)
+Unpacking objects: 100% (90/90), 101.65 KiB | 1.01 MiB/s, done.
+From https://github.com/hongwei-2026/cann-ascendc-ops-collab
+ * branch            main       -> FETCH_HEAD
+   341b664..3a9a31b  main       -> origin/main
+Updating 341b664..3a9a31b
+Fast-forward
+ people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/D-vs-S008.patch      |   28 ++
+ people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/MANIFEST.json        |   20 +
+ people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/README.md            |   36 ++
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_def.cpp                          |   76 +++
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_infershape.cpp                   |   32 ++
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_tiling.cpp                       |  202 ++++++++
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats.cpp                            |   29 ++
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats.h                              |  362 ++++++++++++++
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_data.h                  |   19 +
+ .../deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_key.h                   |   21 +
+ people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s017_audit_existing.py                  |  354 ++++++++++++++
+ people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s017_cloud.sh                           |   61 +++
+ tasks/active/SyncBatchNormGatherStats_2332/AI-HANDOFF.md                                                        |    6 +
+ tasks/active/SyncBatchNormGatherStats_2332/CLOUD-S017.md                                                        |   17 +
+ tasks/active/SyncBatchNormGatherStats_2332/STATUS.md                                                            |   14 +-
+ tasks/active/SyncBatchNormGatherStats_2332/deliverables/SUBMIT_LINKS_S016_D.md                                  |   32 ++
+ tasks/active/SyncBatchNormGatherStats_2332/dev-log.md                                                           |   27 +
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/EXP_S015.md                                             |   42 +-
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/EXP_S016.md                                             |   38 ++
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/EXP_S017.md                                             |   31 ++
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/ANALYSIS.json       |  581 ++++++++++++++++++++++
+ .../SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/ATTACHMENT_SOURCE.json       |    8 +
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/console-tail.log    |  944 +++++++++++++++++++++++++++++++++++
+ .../SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/records-from-console.json    | 1494 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ .../SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/summary-from-console.json    |  621 +++++++++++++++++++++++
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S016/platform-result/result.json               |   80 +++
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S016/platform-result/result.png                |  Bin 0 -> 56606 bytes
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S016/prepare/validation.json                   |   79 +++
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/bash-syntax.log                     |    1 +
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/sample-fingerprint.json             |  358 ++++++++++++++
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/selftest.log                        |    5 +
+ tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/validation.json                     |   52 ++
+ tasks/active/SyncBatchNormGatherStats_2332/path-ledger.md                                                       |    6 +-
+ 33 files changed, 5667 insertions(+), 9 deletions(-)
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/D-vs-S008.patch
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/MANIFEST.json
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/README.md
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_def.cpp
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_infershape.cpp
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_tiling.cpp
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats.cpp
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats.h
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_data.h
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_key.h
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s017_audit_existing.py
+ create mode 100644 people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s017_cloud.sh
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/CLOUD-S017.md
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/deliverables/SUBMIT_LINKS_S016_D.md
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/EXP_S016.md
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/EXP_S017.md
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/ANALYSIS.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/ATTACHMENT_SOURCE.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/console-tail.log
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/records-from-console.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S015/20261128T043923Z-1743/summary-from-console.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S016/platform-result/result.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S016/platform-result/result.png
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S016/prepare/validation.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/bash-syntax.log
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/sample-fingerprint.json
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/selftest.log
+ create mode 100644 tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/local/validation.json
+S017 logs: /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/20261128T055554Z-1177
+Reuse S015: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s015-20261128T043923Z-1743
+Sample data generated.
+Sample data generated.
+SELF-TEST: simulated saved-file audit follows; NO DEVICE CALLS.
+EXISTING S_single_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+SELF-TEST PASS: reference mirror, real sample, deliberate mismatch, half midpoints, saved-file tamper rejection; NO DEVICE CALLS
+Sample data generated.
+EXISTING S_single_f16 {}
+EXISTING E_tiny_f16 {}
+EXISTING E_tiny_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING I_large_finite_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING L_strided_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING L_transpose_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING O_output_axis_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING O_output_overflow_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING Q_half_input_eps0 {}
+EXISTING Q_half_input_eps1e-08 {}
+EXISTING Q_zero_after_q_eps0 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING Q_zero_after_q_eps1e-05 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING Q_zero_after_q_eps1e-08 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING S_equal_f16 {}
+EXISTING S_equal_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING S_single_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING S_unequal_f16 {}
+EXISTING S_unequal_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING T_w3_c257_f16 {}
+EXISTING T_w3_c257_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING T_w3_c524289_f16 {}
+EXISTING T_w3_c524289_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING X_count_one_f16 {}
+EXISTING X_count_one_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING X_overflow_w17_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+EXISTING X_overflow_w32_f32 {"A_vs_q16_C": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}}
+Sample data generated.
+CAPTURE known_sample_seed42 {"status": {"A_qin_qout": "EXECUTED", "C_qin_nativeout": "EXECUTED"}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 0, "new_mean": 0, "new_variance": 0}, "measurement_exact": {"batch_mean": true, "batch_invstd": true, "new_mean": true, "new_variance": true}}
+CAPTURE compact_f32_i32 {"status": {"A_qin_qout": "EXECUTED", "C_qin_nativeout": "EXECUTED"}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 7, "new_mean": 0, "new_variance": 8}, "measurement_exact": {"batch_mean": true, "batch_invstd": true, "new_mean": true, "new_variance": true}}
+CAPTURE compact_f32_i64 {"status": {"A_qin_qout": "EXECUTED", "C_qin_nativeout": "EXECUTED"}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 7, "new_mean": 0, "new_variance": 8}, "measurement_exact": {"batch_mean": true, "batch_invstd": true, "new_mean": true, "new_variance": true}}
+CAPTURE compact_f16_i32 {"status": {"A_qin_qout": "EXECUTED", "C_qin_nativeout": "EXECUTED"}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 7, "new_mean": 0, "new_variance": 8}, "measurement_exact": {"batch_mean": true, "batch_invstd": true, "new_mean": true, "new_variance": true}}
+CAPTURE compact_f16_i64 {"status": {"A_qin_qout": "EXECUTED", "C_qin_nativeout": "EXECUTED"}, "A_vs_reference": {"batch_mean": 0, "batch_invstd": 7, "new_mean": 0, "new_variance": 8}, "measurement_exact": {"batch_mean": true, "batch_invstd": true, "new_mean": true, "new_variance": true}}
+{
+  "status": "DIAGNOSTIC_ONLY",
+  "platform_WA": "UNRESOLVED",
+  "kernel_builds": 0,
+  "existing_cases": 26,
+  "captured_cases": 5,
+  "existing_pairs_missing": [],
+  "capture_errors": [],
+  "production_matches_s008": true,
+  "public_sample_cpu": {
+    "A_qin_qout": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "B_nativein_qout": {
+      "batch_mean": 2,
+      "batch_invstd": 2,
+      "new_mean": 1,
+      "new_variance": 0
+    },
+    "C_qin_nativeout": {
+      "batch_mean": 5,
+      "batch_invstd": 0,
+      "new_mean": 3,
+      "new_variance": 3
+    },
+    "D_nativein_nativeout": {
+      "batch_mean": 3,
+      "batch_invstd": 0,
+      "new_mean": 4,
+      "new_variance": 4
+    }
+  },
+  "cautions": [
+    "D platform route was rejected; preserve input/output quantization.",
+    "Numerical discrepancies remain evidence, not a platform verdict.",
+    "Compare A with q16(C) per output before using C to attribute a rounding boundary."
+  ]
+}
+
+S017 exit=0; no new candidate is submitted. Logs: /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/20261128T055554Z-1177
+Archived S017 full logs and small captures: /mnt/workspace/cann-ascendc-ops-collab/tasks/active/SyncBatchNormGatherStats_2332/explorations/logs/EXP_S017/20261128T055554Z-1177
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ 

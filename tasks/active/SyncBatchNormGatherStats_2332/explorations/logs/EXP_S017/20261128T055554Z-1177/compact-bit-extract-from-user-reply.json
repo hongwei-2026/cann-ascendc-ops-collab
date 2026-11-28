@@ -1,0 +1,504 @@
+{
+  "source": "Transcribed hex bit patterns from the user reply to the S017 read-only extraction question; not original full capture-results.json",
+  "run": "20261128T055554Z-1177",
+  "case": "compact_f32_i32",
+  "rows": {
+    "batch_invstd": [
+      {
+        "index": 0,
+        "device_C": {
+          "value": "0.15948486",
+          "f32_bits": "0x3e235000"
+        },
+        "reference_raw": {
+          "value": "0.15948488",
+          "f32_bits": "0x3e235001"
+        },
+        "cpu_fp32": {
+          "value": "0.15948488",
+          "f32_bits": "0x3e235001"
+        },
+        "A": {
+          "value": "0.15942383",
+          "f32_bits": "0x3e234000"
+        },
+        "golden": {
+          "value": "0.1595459",
+          "f32_bits": "0x3e236000"
+        },
+        "device_half_cell": {
+          "rounded": "0.1594",
+          "half_bits": "0x311a",
+          "lower_midpoint": 0.15936279296875,
+          "distance_to_lower": 0.0001220703125,
+          "upper_midpoint": 0.15948486328125,
+          "distance_to_upper": 0.0
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 1,
+        "device_C": {
+          "value": "0.15997314",
+          "f32_bits": "0x3e23d000"
+        },
+        "reference_raw": {
+          "value": "0.15997316",
+          "f32_bits": "0x3e23d001"
+        },
+        "cpu_fp32": {
+          "value": "0.15997316",
+          "f32_bits": "0x3e23d001"
+        },
+        "A": {
+          "value": "0.15991211",
+          "f32_bits": "0x3e23c000"
+        },
+        "golden": {
+          "value": "0.16003418",
+          "f32_bits": "0x3e23e000"
+        },
+        "device_half_cell": {
+          "rounded": "0.1599",
+          "half_bits": "0x311e",
+          "lower_midpoint": 0.15985107421875,
+          "distance_to_lower": 0.0001220703125,
+          "upper_midpoint": 0.15997314453125,
+          "distance_to_upper": 0.0
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 2,
+        "device_C": {
+          "value": "0.29260254",
+          "f32_bits": "0x3e95d000"
+        },
+        "reference_raw": {
+          "value": "0.29260257",
+          "f32_bits": "0x3e95d001"
+        },
+        "cpu_fp32": {
+          "value": "0.29260257",
+          "f32_bits": "0x3e95d001"
+        },
+        "A": {
+          "value": "0.29248047",
+          "f32_bits": "0x3e95c000"
+        },
+        "golden": {
+          "value": "0.2927246",
+          "f32_bits": "0x3e95e000"
+        },
+        "device_half_cell": {
+          "rounded": "0.2925",
+          "half_bits": "0x34ae",
+          "lower_midpoint": 0.2923583984375,
+          "distance_to_lower": 0.000244140625,
+          "upper_midpoint": 0.2926025390625,
+          "distance_to_upper": 0.0
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 3,
+        "device_C": {
+          "value": "0.1884155",
+          "f32_bits": "0x3e40effe"
+        },
+        "reference_raw": {
+          "value": "0.18841553",
+          "f32_bits": "0x3e40f000"
+        },
+        "cpu_fp32": {
+          "value": "0.18841553",
+          "f32_bits": "0x3e40f000"
+        },
+        "A": {
+          "value": "0.18835449",
+          "f32_bits": "0x3e40e000"
+        },
+        "golden": {
+          "value": "0.18847656",
+          "f32_bits": "0x3e410000"
+        },
+        "device_half_cell": {
+          "rounded": "0.1884",
+          "half_bits": "0x3207",
+          "lower_midpoint": 0.18829345703125,
+          "distance_to_lower": 0.0001220405101776123,
+          "upper_midpoint": 0.18841552734375,
+          "distance_to_upper": -2.9802322387695312e-08
+        },
+        "fp32_bit_distance": -2
+      },
+      {
+        "index": 4,
+        "device_C": {
+          "value": "0.21514891",
+          "f32_bits": "0x3e5c4fff"
+        },
+        "reference_raw": {
+          "value": "0.21514894",
+          "f32_bits": "0x3e5c5001"
+        },
+        "cpu_fp32": {
+          "value": "0.21514894",
+          "f32_bits": "0x3e5c5001"
+        },
+        "A": {
+          "value": "0.21508789",
+          "f32_bits": "0x3e5c4000"
+        },
+        "golden": {
+          "value": "0.21520996",
+          "f32_bits": "0x3e5c6000"
+        },
+        "device_half_cell": {
+          "rounded": "0.2151",
+          "half_bits": "0x32e2",
+          "lower_midpoint": 0.21502685546875,
+          "distance_to_lower": 0.00012205541133880615,
+          "upper_midpoint": 0.21514892578125,
+          "distance_to_upper": -1.4901161193847656e-08
+        },
+        "fp32_bit_distance": -2
+      },
+      {
+        "index": 5,
+        "device_C": {
+          "value": "0.14251707",
+          "f32_bits": "0x3e11efff"
+        },
+        "reference_raw": {
+          "value": "0.14251709",
+          "f32_bits": "0x3e11f000"
+        },
+        "cpu_fp32": {
+          "value": "0.14251709",
+          "f32_bits": "0x3e11f000"
+        },
+        "A": {
+          "value": "0.14245605",
+          "f32_bits": "0x3e11e000"
+        },
+        "golden": {
+          "value": "0.14257812",
+          "f32_bits": "0x3e120000"
+        },
+        "device_half_cell": {
+          "rounded": "0.1425",
+          "half_bits": "0x308f",
+          "lower_midpoint": 0.14239501953125,
+          "distance_to_lower": 0.00012205541133880615,
+          "upper_midpoint": 0.14251708984375,
+          "distance_to_upper": -1.4901161193847656e-08
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 6,
+        "device_C": {
+          "value": "0.17755128",
+          "f32_bits": "0x3e35d001"
+        },
+        "reference_raw": {
+          "value": "0.17755127",
+          "f32_bits": "0x3e35d000"
+        },
+        "cpu_fp32": {
+          "value": "0.17755127",
+          "f32_bits": "0x3e35d000"
+        },
+        "A": {
+          "value": "0.1776123",
+          "f32_bits": "0x3e35e000"
+        },
+        "golden": {
+          "value": "0.17749023",
+          "f32_bits": "0x3e35c000"
+        },
+        "device_half_cell": {
+          "rounded": "0.1776",
+          "half_bits": "0x31af",
+          "lower_midpoint": 0.17755126953125,
+          "distance_to_lower": 1.4901161193847656e-08,
+          "upper_midpoint": 0.17767333984375,
+          "distance_to_upper": -0.00012205541133880615
+        },
+        "fp32_bit_distance": 1
+      }
+    ],
+    "new_variance": [
+      {
+        "index": 7,
+        "device_C": {
+          "value": "7.607422",
+          "f32_bits": "0x40f37000"
+        },
+        "reference_raw": {
+          "value": "7.6074214",
+          "f32_bits": "0x40f36fff"
+        },
+        "cpu_fp32": {
+          "value": "7.607422",
+          "f32_bits": "0x40f37000"
+        },
+        "A": {
+          "value": "7.609375",
+          "f32_bits": "0x40f38000"
+        },
+        "golden": {
+          "value": "7.6054688",
+          "f32_bits": "0x40f36000"
+        },
+        "device_half_cell": {
+          "rounded": "7.61",
+          "half_bits": "0x479c",
+          "lower_midpoint": 7.607421875,
+          "distance_to_lower": 0.0,
+          "upper_midpoint": 7.611328125,
+          "distance_to_upper": -0.00390625
+        },
+        "fp32_bit_distance": 1
+      },
+      {
+        "index": 8,
+        "device_C": {
+          "value": "5.919922",
+          "f32_bits": "0x40bd7000"
+        },
+        "reference_raw": {
+          "value": "5.9199214",
+          "f32_bits": "0x40bd6fff"
+        },
+        "cpu_fp32": {
+          "value": "5.919922",
+          "f32_bits": "0x40bd7000"
+        },
+        "A": {
+          "value": "5.921875",
+          "f32_bits": "0x40bd8000"
+        },
+        "golden": {
+          "value": "5.9179688",
+          "f32_bits": "0x40bd6000"
+        },
+        "device_half_cell": {
+          "rounded": "5.92",
+          "half_bits": "0x45ec",
+          "lower_midpoint": 5.919921875,
+          "distance_to_lower": 0.0,
+          "upper_midpoint": 5.923828125,
+          "distance_to_upper": -0.00390625
+        },
+        "fp32_bit_distance": 1
+      },
+      {
+        "index": 9,
+        "device_C": {
+          "value": "5.8886714",
+          "f32_bits": "0x40bc6fff"
+        },
+        "reference_raw": {
+          "value": "5.888672",
+          "f32_bits": "0x40bc7000"
+        },
+        "cpu_fp32": {
+          "value": "5.8886714",
+          "f32_bits": "0x40bc6fff"
+        },
+        "A": {
+          "value": "5.8867188",
+          "f32_bits": "0x40bc6000"
+        },
+        "golden": {
+          "value": "5.890625",
+          "f32_bits": "0x40bc8000"
+        },
+        "device_half_cell": {
+          "rounded": "5.887",
+          "half_bits": "0x45e3",
+          "lower_midpoint": 5.884765625,
+          "distance_to_lower": 0.003905773162841797,
+          "upper_midpoint": 5.888671875,
+          "distance_to_upper": -4.76837158203125e-07
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 10,
+        "device_C": {
+          "value": "6.1347656",
+          "f32_bits": "0x40c45000"
+        },
+        "reference_raw": {
+          "value": "6.134766",
+          "f32_bits": "0x40c45001"
+        },
+        "cpu_fp32": {
+          "value": "6.1347656",
+          "f32_bits": "0x40c45000"
+        },
+        "A": {
+          "value": "6.1328125",
+          "f32_bits": "0x40c44000"
+        },
+        "golden": {
+          "value": "6.1367188",
+          "f32_bits": "0x40c46000"
+        },
+        "device_half_cell": {
+          "rounded": "6.133",
+          "half_bits": "0x4622",
+          "lower_midpoint": 6.130859375,
+          "distance_to_lower": 0.00390625,
+          "upper_midpoint": 6.134765625,
+          "distance_to_upper": 0.0
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 11,
+        "device_C": {
+          "value": "7.5722656",
+          "f32_bits": "0x40f25000"
+        },
+        "reference_raw": {
+          "value": "7.572266",
+          "f32_bits": "0x40f25001"
+        },
+        "cpu_fp32": {
+          "value": "7.5722656",
+          "f32_bits": "0x40f25000"
+        },
+        "A": {
+          "value": "7.5703125",
+          "f32_bits": "0x40f24000"
+        },
+        "golden": {
+          "value": "7.5742188",
+          "f32_bits": "0x40f26000"
+        },
+        "device_half_cell": {
+          "rounded": "7.57",
+          "half_bits": "0x4792",
+          "lower_midpoint": 7.568359375,
+          "distance_to_lower": 0.00390625,
+          "upper_midpoint": 7.572265625,
+          "distance_to_upper": 0.0
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 12,
+        "device_C": {
+          "value": "10.425781",
+          "f32_bits": "0x4126d000"
+        },
+        "reference_raw": {
+          "value": "10.425782",
+          "f32_bits": "0x4126d001"
+        },
+        "cpu_fp32": {
+          "value": "10.425781",
+          "f32_bits": "0x4126d000"
+        },
+        "A": {
+          "value": "10.421875",
+          "f32_bits": "0x4126c000"
+        },
+        "golden": {
+          "value": "10.4296875",
+          "f32_bits": "0x4126e000"
+        },
+        "device_half_cell": {
+          "rounded": "10.42",
+          "half_bits": "0x4936",
+          "lower_midpoint": 10.41796875,
+          "distance_to_lower": 0.0078125,
+          "upper_midpoint": 10.42578125,
+          "distance_to_upper": 0.0
+        },
+        "fp32_bit_distance": -1
+      },
+      {
+        "index": 13,
+        "device_C": {
+          "value": "12.761719",
+          "f32_bits": "0x414c3000"
+        },
+        "reference_raw": {
+          "value": "12.761718",
+          "f32_bits": "0x414c2fff"
+        },
+        "cpu_fp32": {
+          "value": "12.761719",
+          "f32_bits": "0x414c3000"
+        },
+        "A": {
+          "value": "12.765625",
+          "f32_bits": "0x414c4000"
+        },
+        "golden": {
+          "value": "12.7578125",
+          "f32_bits": "0x414c2000"
+        },
+        "device_half_cell": {
+          "rounded": "12.766",
+          "half_bits": "0x4a62",
+          "lower_midpoint": 12.76171875,
+          "distance_to_lower": 0.0,
+          "upper_midpoint": 12.76953125,
+          "distance_to_upper": -0.0078125
+        },
+        "fp32_bit_distance": 1
+      },
+      {
+        "index": 14,
+        "device_C": {
+          "value": "8.089844",
+          "f32_bits": "0x41017000"
+        },
+        "reference_raw": {
+          "value": "8.089843",
+          "f32_bits": "0x41016fff"
+        },
+        "cpu_fp32": {
+          "value": "8.089844",
+          "f32_bits": "0x41017000"
+        },
+        "A": {
+          "value": "8.09375",
+          "f32_bits": "0x41018000"
+        },
+        "golden": {
+          "value": "8.0859375",
+          "f32_bits": "0x41016000"
+        },
+        "device_half_cell": {
+          "rounded": "8.09",
+          "half_bits": "0x480c",
+          "lower_midpoint": 8.08984375,
+          "distance_to_lower": 0.0,
+          "upper_midpoint": 8.09765625,
+          "distance_to_upper": -0.0078125
+        },
+        "fp32_bit_distance": 1
+      }
+    ]
+  },
+  "reported_exact_different_C_vs_reference": {
+    "batch_mean": 1,
+    "batch_invstd": 8,
+    "new_mean": 0,
+    "new_variance": 10
+  },
+  "reported_exact_different_C_vs_cpu_fp32": {
+    "batch_mean": 1,
+    "batch_invstd": 8,
+    "new_mean": 0,
+    "new_variance": 0
+  },
+  "production_matches_s008": true
+}

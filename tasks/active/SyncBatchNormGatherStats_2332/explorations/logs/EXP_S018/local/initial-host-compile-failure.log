@@ -1,0 +1,14 @@
+Source: first local g++ compilation of tests/s018_ieee_selftest.cpp.
+This is a host compiler failure, not a CANN/NPU execution.
+
+tests/s018_ieee_selftest.cpp: In function 'int main()':
+tests/s018_ieee_selftest.cpp:51:85: error: deducing from brace-enclosed initializer list requires '#include <initializer_list>'
+tests/s018_ieee_selftest.cpp:6:1:
++#include <initializer_list>
+
+tests/s018_ieee_selftest.cpp:51:85:
+         for (uint32_t fraction : {0U, 1U, 0x3fffffU, 0x400000U, 0x7ffffeU, 0x7fffffU}) {
+                                                                                     ^
+
+exit=1
+Fix: explicitly added <initializer_list>; subsequent compilation and differential test passed.

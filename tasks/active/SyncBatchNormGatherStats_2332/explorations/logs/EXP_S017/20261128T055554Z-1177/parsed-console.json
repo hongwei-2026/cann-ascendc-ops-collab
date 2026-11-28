@@ -1,0 +1,334 @@
+{
+  "source_type": "PARSED_USER_PASTED_CONSOLE",
+  "source_sha256": "0e5e3c163333d84d69b3afbd7cb483a80ad8f5981a52466d6c0e5b66d7308dae",
+  "run": "20261128T055554Z-1177",
+  "existing": {
+    "S_single_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "S_single_f16": {},
+    "E_tiny_f16": {},
+    "E_tiny_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "I_large_finite_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "L_strided_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "L_transpose_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "O_output_axis_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "O_output_overflow_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "Q_half_input_eps0": {},
+    "Q_half_input_eps1e-08": {},
+    "Q_zero_after_q_eps0": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "Q_zero_after_q_eps1e-05": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "Q_zero_after_q_eps1e-08": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "S_equal_f16": {},
+    "S_equal_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "S_unequal_f16": {},
+    "S_unequal_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "T_w3_c257_f16": {},
+    "T_w3_c257_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "T_w3_c524289_f16": {},
+    "T_w3_c524289_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "X_count_one_f16": {},
+    "X_count_one_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "X_overflow_w17_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    },
+    "X_overflow_w32_f32": {
+      "A_vs_q16_C": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      }
+    }
+  },
+  "captures": {
+    "known_sample_seed42": {
+      "status": {
+        "A_qin_qout": "EXECUTED",
+        "C_qin_nativeout": "EXECUTED"
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "measurement_exact": {
+        "batch_mean": true,
+        "batch_invstd": true,
+        "new_mean": true,
+        "new_variance": true
+      }
+    },
+    "compact_f32_i32": {
+      "status": {
+        "A_qin_qout": "EXECUTED",
+        "C_qin_nativeout": "EXECUTED"
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "measurement_exact": {
+        "batch_mean": true,
+        "batch_invstd": true,
+        "new_mean": true,
+        "new_variance": true
+      }
+    },
+    "compact_f32_i64": {
+      "status": {
+        "A_qin_qout": "EXECUTED",
+        "C_qin_nativeout": "EXECUTED"
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "measurement_exact": {
+        "batch_mean": true,
+        "batch_invstd": true,
+        "new_mean": true,
+        "new_variance": true
+      }
+    },
+    "compact_f16_i32": {
+      "status": {
+        "A_qin_qout": "EXECUTED",
+        "C_qin_nativeout": "EXECUTED"
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "measurement_exact": {
+        "batch_mean": true,
+        "batch_invstd": true,
+        "new_mean": true,
+        "new_variance": true
+      }
+    },
+    "compact_f16_i64": {
+      "status": {
+        "A_qin_qout": "EXECUTED",
+        "C_qin_nativeout": "EXECUTED"
+      },
+      "A_vs_reference": {
+        "batch_mean": 0,
+        "batch_invstd": 7,
+        "new_mean": 0,
+        "new_variance": 8
+      },
+      "measurement_exact": {
+        "batch_mean": true,
+        "batch_invstd": true,
+        "new_mean": true,
+        "new_variance": true
+      }
+    }
+  },
+  "summary": {
+    "status": "DIAGNOSTIC_ONLY",
+    "platform_WA": "UNRESOLVED",
+    "kernel_builds": 0,
+    "existing_cases": 26,
+    "captured_cases": 5,
+    "existing_pairs_missing": [],
+    "capture_errors": [],
+    "production_matches_s008": true,
+    "public_sample_cpu": {
+      "A_qin_qout": {
+        "batch_mean": 0,
+        "batch_invstd": 0,
+        "new_mean": 0,
+        "new_variance": 0
+      },
+      "B_nativein_qout": {
+        "batch_mean": 2,
+        "batch_invstd": 2,
+        "new_mean": 1,
+        "new_variance": 0
+      },
+      "C_qin_nativeout": {
+        "batch_mean": 5,
+        "batch_invstd": 0,
+        "new_mean": 3,
+        "new_variance": 3
+      },
+      "D_nativein_nativeout": {
+        "batch_mean": 3,
+        "batch_invstd": 0,
+        "new_mean": 4,
+        "new_variance": 4
+      }
+    },
+    "cautions": [
+      "D platform route was rejected; preserve input/output quantization.",
+      "Numerical discrepancies remain evidence, not a platform verdict.",
+      "Compare A with q16(C) per output before using C to attribute a rounding boundary."
+    ]
+  },
+  "scope": "Console supplied in full; original cloud JSON and per-run logs not downloaded in this local checkout."
+}
