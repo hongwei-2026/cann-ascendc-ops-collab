@@ -1,0 +1,150 @@
+{
+  "kind": "PARSED_USER_CLOUD_CONSOLE",
+  "run": "20261128T070815Z-14525",
+  "source_sha256": "e70e3819a1efef5c2e85caa7e90c3b147fc4ee5ceed1ac3fe81bf9928b4f3619",
+  "candidate_revision": "07d721ef9dcd2d586025045e84e6a9bcc1cd07fb",
+  "candidate_files_sha256": {
+    "op_host/sync_batch_norm_gather_stats_def.cpp": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+    "op_host/sync_batch_norm_gather_stats_infershape.cpp": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+    "op_host/sync_batch_norm_gather_stats_tiling.cpp": "c5efb5f13c1e308923481f8ed9b5926d1d638d5169223bb69723e2097f6b563b",
+    "op_kernel/sync_batch_norm_gather_stats.cpp": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+    "op_kernel/sync_batch_norm_gather_stats.h": "d0a62d9076771f9aeec48e2c2d8c894dc27f84d0dc1e8e9762d62094115ee2c9",
+    "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": "5ce2a2527b56072c719bd00f5b741f273806f2424292989cd1fb737d3f5b86e1",
+    "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216"
+  },
+  "CANN_compiled_templates": [
+    "SyncBatchNormGatherStats_a628e96d034d62cebbdb984c7672656f",
+    "SyncBatchNormGatherStats_9ca554de5b89e6a6fd702546bc5fd602",
+    "SyncBatchNormGatherStats_bf5c7da99c8cced9d64887c21c9d178f",
+    "SyncBatchNormGatherStats_b5b618242f234ac8cd55cddd10909fd0"
+  ],
+  "build_e_mismatches": {
+    "batch_mean.bin": 0,
+    "batch_invstd.bin": 0,
+    "new_mean.bin": 0,
+    "new_variance.bin": 0
+  },
+  "equivalence_rows": {
+    "known_sample_seed42": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "compact_f32_i32": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "compact_f32_i64": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "compact_f16_i32": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "compact_f16_i64": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "Q_half_input_eps1e-08": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "Q_zero_after_q_eps1e-08": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "collision_literal": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "collision_promoted_f32": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "attr_0.9_f16": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "attr_0.999999_f16": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "attr_1.000001_f16": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "attr_0.9_f32": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "attr_0.999999_f32": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "attr_1.000001_f32": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    },
+    "large_f32_i32_c524289": {
+      "status": "EXECUTED",
+      "bytes_equal": true
+    }
+  },
+  "summary": {
+    "status": "PACKAGING_EQUIVALENCE_ONLY",
+    "cases": 16,
+    "execution_or_guard_errors": [],
+    "byte_differences": [],
+    "all_sixteen_byte_identical": true,
+    "formal_baseline": "140dbdf",
+    "platform_status": "UNVERIFIED",
+    "policy": "R_shortest_decimal",
+    "limitations": "S019 attribute collision remains; the package does not recover arbitrary Python values."
+  },
+  "formal_sources": {
+    "op_host/sync_batch_norm_gather_stats_def.cpp": {
+      "sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "git_blob": "39907ffd56d8b1fb6b8ef9e344edadb86f33b7dd",
+      "baseline_blob": "39907ffd56d8b1fb6b8ef9e344edadb86f33b7dd",
+      "matches_s008": true
+    },
+    "op_host/sync_batch_norm_gather_stats_infershape.cpp": {
+      "sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "git_blob": "dace2c1b54127c2e66ad24ae747b4cb0748ea1a9",
+      "baseline_blob": "dace2c1b54127c2e66ad24ae747b4cb0748ea1a9",
+      "matches_s008": true
+    },
+    "op_host/sync_batch_norm_gather_stats_tiling.cpp": {
+      "sha256": "c750b59f6f3f9f417847f84bfe60e9149190e93f1f7f54b15d333c6c27c9f156",
+      "git_blob": "e195a5c4d87fba9e98002a7da82f40079ed4718f",
+      "baseline_blob": "e195a5c4d87fba9e98002a7da82f40079ed4718f",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats.cpp": {
+      "sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "git_blob": "6c23517046ee2ac8e2ce4bae9892dfde97516ae3",
+      "baseline_blob": "6c23517046ee2ac8e2ce4bae9892dfde97516ae3",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats.h": {
+      "sha256": "2c433eff9418208d8142644aba7d39f06ebdef9d94e979afc7b73313563257e9",
+      "git_blob": "570c1b4c94278b1b4d9bc01022cdb8c53c7d1170",
+      "baseline_blob": "570c1b4c94278b1b4d9bc01022cdb8c53c7d1170",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": {
+      "sha256": "51ef03a2247f7e51e41a5cc1ebf6e7eb1685cb0df8b360f71627ec264626e9ae",
+      "git_blob": "8127c8e54e839b0f5cdb7ba39aed7f3d9d164a40",
+      "baseline_blob": "8127c8e54e839b0f5cdb7ba39aed7f3d9d164a40",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": {
+      "sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "git_blob": "fb8683ee2730495bb6c28cd7c7e83a05fc772ec3",
+      "baseline_blob": "fb8683ee2730495bb6c28cd7c7e83a05fc772ec3",
+      "matches_s008": true
+    }
+  },
+  "platform_status": "UNVERIFIED",
+  "scope": "Complete pasted console copied verbatim; full original cloud JSON/runner logs remain in cloud archive."
+}

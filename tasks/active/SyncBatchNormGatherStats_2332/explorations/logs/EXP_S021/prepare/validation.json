@@ -1,0 +1,102 @@
+{
+  "candidate_revision": "07d721ef9dcd2d586025045e84e6a9bcc1cd07fb",
+  "files": [
+    {
+      "file": "op_host/sync_batch_norm_gather_stats_def.cpp",
+      "expected_sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "bytes": 3787,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_host/sync_batch_norm_gather_stats_def.cpp",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "download_matches": true,
+      "stderr": ""
+    },
+    {
+      "file": "op_host/sync_batch_norm_gather_stats_infershape.cpp",
+      "expected_sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "bytes": 960,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_host/sync_batch_norm_gather_stats_infershape.cpp",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "download_matches": true,
+      "stderr": ""
+    },
+    {
+      "file": "op_host/sync_batch_norm_gather_stats_tiling.cpp",
+      "expected_sha256": "c5efb5f13c1e308923481f8ed9b5926d1d638d5169223bb69723e2097f6b563b",
+      "bytes": 8236,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_host/sync_batch_norm_gather_stats_tiling.cpp",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "c5efb5f13c1e308923481f8ed9b5926d1d638d5169223bb69723e2097f6b563b",
+      "download_matches": true,
+      "stderr": ""
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats.cpp",
+      "expected_sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "bytes": 1517,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_kernel/sync_batch_norm_gather_stats.cpp",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "download_matches": true,
+      "stderr": ""
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats.h",
+      "expected_sha256": "d0a62d9076771f9aeec48e2c2d8c894dc27f84d0dc1e8e9762d62094115ee2c9",
+      "bytes": 29257,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_kernel/sync_batch_norm_gather_stats.h",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "d0a62d9076771f9aeec48e2c2d8c894dc27f84d0dc1e8e9762d62094115ee2c9",
+      "download_matches": true,
+      "stderr": ""
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats_tiling_data.h",
+      "expected_sha256": "5ce2a2527b56072c719bd00f5b741f273806f2424292989cd1fb737d3f5b86e1",
+      "bytes": 794,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_data.h",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "5ce2a2527b56072c719bd00f5b741f273806f2424292989cd1fb737d3f5b86e1",
+      "download_matches": true,
+      "stderr": ""
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats_tiling_key.h",
+      "expected_sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "bytes": 737,
+      "local_matches": true,
+      "fixed_git_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/07d721ef9dcd2d586025045e84e6a9bcc1cd07fb/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S020_R_PRECISION_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_key.h",
+      "curl_exit": 0,
+      "http_status": "200",
+      "download_sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "download_matches": true,
+      "stderr": ""
+    }
+  ],
+  "platform_submitted": false,
+  "platform_result": "PENDING",
+  "basis": [
+    "S019 R 145 PASS / 0 FAIL / 0 ERROR / 12 PROBE",
+    "S020 independent build -e and 16 byte-identical device cases"
+  ]
+}
