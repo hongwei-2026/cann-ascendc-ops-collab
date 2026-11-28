@@ -1,0 +1,79 @@
+{
+  "candidate_revision": "20cf7d7cffe7659d1406c4048938692cc5e7ec9d",
+  "production_baseline": "140dbdf",
+  "platform_trial_authorized": true,
+  "platform_submission_observed": false,
+  "platform_result": "PENDING",
+  "files": [
+    {
+      "file": "op_host/sync_batch_norm_gather_stats_def.cpp",
+      "sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_def.cpp",
+      "http_status": 200,
+      "http_sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "http_matches": true
+    },
+    {
+      "file": "op_host/sync_batch_norm_gather_stats_infershape.cpp",
+      "sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_infershape.cpp",
+      "http_status": 200,
+      "http_sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "http_matches": true
+    },
+    {
+      "file": "op_host/sync_batch_norm_gather_stats_tiling.cpp",
+      "sha256": "c750b59f6f3f9f417847f84bfe60e9149190e93f1f7f54b15d333c6c27c9f156",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_host/sync_batch_norm_gather_stats_tiling.cpp",
+      "http_status": 200,
+      "http_sha256": "c750b59f6f3f9f417847f84bfe60e9149190e93f1f7f54b15d333c6c27c9f156",
+      "http_matches": true
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats.cpp",
+      "sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats.cpp",
+      "http_status": 200,
+      "http_sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "http_matches": true
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats.h",
+      "sha256": "c7e19f30c336c03aef5b6e921bdb1c4c19d8e71d9e64671c833b87c54fa1cda4",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats.h",
+      "http_status": 200,
+      "http_sha256": "c7e19f30c336c03aef5b6e921bdb1c4c19d8e71d9e64671c833b87c54fa1cda4",
+      "http_matches": true
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats_tiling_data.h",
+      "sha256": "51ef03a2247f7e51e41a5cc1ebf6e7eb1685cb0df8b360f71627ec264626e9ae",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_data.h",
+      "http_status": 200,
+      "http_sha256": "51ef03a2247f7e51e41a5cc1ebf6e7eb1685cb0df8b360f71627ec264626e9ae",
+      "http_matches": true
+    },
+    {
+      "file": "op_kernel/sync_batch_norm_gather_stats_tiling_key.h",
+      "sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "local_matches": true,
+      "fixed_commit_matches": true,
+      "url": "https://raw.githubusercontent.com/hongwei-2026/cann-ascendc-ops-collab/20cf7d7cffe7659d1406c4048938692cc5e7ec9d/people/yuhongming-2026/SyncBatchNormGatherStats_2332/deliverables/S015_D_DIAGNOSTIC_REVIEW/op_kernel/sync_batch_norm_gather_stats_tiling_key.h",
+      "http_status": 200,
+      "http_sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "http_matches": true
+    }
+  ]
+}
