@@ -2,15 +2,16 @@
 
 | 项 | 内容 |
 |----|------|
-| 状态 | **`实现中`（S012：机制 + 隐藏点大规模探测）** |
+| 状态 | **`实现中`（S012 云测结案；平台 WA 待系统/判题裁决）** |
 | Owner / 座位 | yuhongming-2026 |
-| 更新日期 | 2026-11-26 |
-| tip | Kernel **`140dbdf`**（正式提交未改）；诊断脚本 tip 待 commit |
-| 云测 | S008 写零已消；S010 ulp 复现；S011 不进正式核；**S012 910B 待跑** |
-| 平台 | S002–S008 仍报 **WA**（用户确认最新仍错） |
-| 提交 | 暂仍 `deliverables/SUBMIT_LINKS_S008.md`（勿交 S011） |
-| 下一闸 | 910B：`s012_probe_matrix.py --prefix B_` 裁决 count/world 语义 → 再决定是否开 S013 最小改核 |
+| 更新日期 | 2026-11-28 |
+| tip | Kernel **`140dbdf`**（正式提交未改） |
+| 云测 | B_=world/count **sum**；A_=368/4；C_=4/10；FAIL 均为 ~1 ulp |
+| 平台 | 仍 **WA**；结构假说（count/world/大片写零）已否 |
+| 提交 | 仍 `deliverables/SUBMIT_LINKS_S008.md` |
+| 下一闸 | ACLNN/平台 golden；交接见 `AI-HANDOFF.md` + `HANDOFF-S013-PLATFORM-WA-PROMPT.md` |
+| 交接 | **S012 无突破点**；勿为 ulp 改核 |
 
 ## 一句话
 
-平台隐藏 WA 优先按 **W>1 / sample_count 求和 vs 取首元** 打；已落机制文档 + 546 例探测矩阵，正式核暂不动。
+设备语义正确；相对 reference 的余差是 fp16 ulp。平台 WA 只能靠系统接口/下载工程对齐，不能再靠扩矩阵抠数。接手 AI 先读 `AI-HANDOFF.md`。

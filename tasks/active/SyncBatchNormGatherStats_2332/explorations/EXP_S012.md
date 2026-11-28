@@ -21,11 +21,20 @@ S008 交平台仍 WA。S009–S011 证明余差多为 1 ulp / 乘法顺序，**�
 - `W>1` 且仅 `counts=[100]`（全局 n）：与折叠后 reference 仅有少量 ulp 级差，不是主嫌疑。  
 - 乘法顺序 fused/split：相对 count/world 语义是次要分叉（S011 已否决进正式核）。
 
-## 待 910B
+## 910B 结果（已结案）
 
-见 `CLOUD-S012.md`：先跑 B_ PROBE（对照 ACLNN/系统），再 A_/C_ 回归；全文 log 归档 `explorations/logs/EXP_S012/`。
+| 子集 | 结果 | 含义 |
+|------|------|------|
+| B_ | 156/156 → `world_sum_count_sum` | 设备=正式核求和语义；H-count/H-world「核算成 first」否 |
+| A_ | 368 PASS / 4 FAIL | FAIL 均为相邻 fp16 1 ulp |
+| C_ | 4 PASS / 10 FAIL | 大 C 数点 ulp；多数 sample PASS |
+| D_ | 未作为裁决依赖 | — |
 
-## 结论（截至本机）
+典型 FAIL 例值：`new_variance` 12.578125 vs 12.5859375；`batch_invstd` 0.2537 vs 0.2534。
 
-隐藏 WA 的最高优先级假说仍是 **H-count / H-world**，不是继续抠 ulp。  
-正式提交基线暂不改（S008 / `140dbdf`），直到设备裁决某一候选语义。
+## 结论
+
+1. 自定义核结构语义正确（相对设备 sum/sum）。  
+2. 相对本地 reference 的余差是 ulp，**不是平台 WA 突破点**。  
+3. 正式提交仍 S008 / `140dbdf`。  
+4. 下一闸见 `AI-HANDOFF.md` + `HANDOFF-S013-PLATFORM-WA-PROMPT.md`（系统/平台 golden）。

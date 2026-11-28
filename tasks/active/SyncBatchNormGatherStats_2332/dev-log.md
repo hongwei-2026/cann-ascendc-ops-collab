@@ -167,3 +167,22 @@
 - 本机：mechanism 54 场景中 14 个与折叠 reference 分叉，集中 count/world；
   probe `--self-test` PASS。**未改正式 Kernel**。
 - 下一闸：910B 先 `--prefix B_` 用 PROBE 四候选对齐设备语义；有证据再开 S013。
+
+## 2026-11-28（S012 B_ 云结果）
+
+- `build.sh -j8 -e` PASS；`s012_probe_matrix --prefix B_` → PROBE=156。
+- 裁决：`world_sum_count_sum` 156/156；多 count 时 `count_first` 不对；`world_first` 全灭。
+- 结论：设备=正式核语义；废弃「改 count 取首元」除非系统/平台 golden 证明否则。
+- 下一闸：`--prefix A_` / `C_`；可选 ACLNN 对照。
+
+## 2026-11-28（S012 A_/C_）
+
+- A_: 368 PASS / 4 FAIL；均为单点 ~1 ulp（new_var 或 invstd）。
+- C_: 4 PASS / 10 FAIL；大 C 上数点 ulp，多数 sample_rule PASS。
+- 结论：勿为这些 FAIL 改 Kernel；平台 WA 需系统 ACLNN / 下载工程。
+
+## 2026-11-28（交接报告）
+
+- 重写 `AI-HANDOFF.md`（截至 S012：已做/已否/开放假说/下一闸）。
+- 新增 `HANDOFF-S013-PLATFORM-WA-PROMPT.md`（给其他 AI 整段粘贴）。
+- 更新 `EXP_S012.md` 云测结案段。

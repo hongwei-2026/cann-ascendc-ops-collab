@@ -1,7 +1,21 @@
-# AI 交接：SyncBatchNormGatherStats_2332
+# AI 交接：SyncBatchNormGatherStats_2332（截至 S012）
 
-> 给后续 AI / 队友：背景、坑、已做、下一步。读完再改代码。  
-> 座位：**只写** `people/yuhongming-2026/SyncBatchNormGatherStats_2332/`；台账写本题 `tasks/active/SyncBatchNormGatherStats_2332/`。
+> **给接手 AI**：平台仍 **Wrong Answer**；S012 **没有找到突破点**。  
+> 下文写清：已做、已否、勿再做、下一闸。读完再改代码。  
+> 可直接开新对话的粘贴稿：`HANDOFF-S013-PLATFORM-WA-PROMPT.md`
+
+---
+
+## 0. 一句话现状
+
+| 项 | 事实 |
+|----|------|
+| 座位 | **只写** `people/yuhongming-2026/SyncBatchNormGatherStats_2332/` |
+| 正式提交 | **S008 / Kernel tip `140dbdf`** → `deliverables/SUBMIT_LINKS_S008.md` |
+| 云侧 | 样例 PASS；S007/S008 修过大 C 写零；S012 证实设备语义 = **world 求和 + count 求和** |
+| 平台 | 可见点 1–5 Pass；隐藏点起 WA（约 50 点总量） |
+| S012 结论 | **相对本地 reference 的 FAIL = ~1 fp16 ulp，不是结构 bug** → **不能解释平台 WA** |
+| 突破点 | **尚未找到** |
 
 ---
 
@@ -9,73 +23,159 @@
 
 算子：`SyncBatchNormGatherStats`（AscendC，910B）。
 
-汇总多卡/多设备的 `total_sum` / `total_square_sum` / `sample_count`，结合 running `mean`/`variance` 与 attr `momentum`/`eps`，输出：
+输入 `total_sum` / `total_square_sum` / `sample_count` + running `mean`/`variance` + attr `momentum`/`eps` →  
+输出 `batch_mean` / `batch_invstd` / `new_mean` / `new_variance`。
 
-```text
-batch_mean, batch_invstd, new_mean, new_variance
-```
+权威语义文档：
 
-权威语义：`workdir/code/samples/reference.py`（与 910B 内置实测对齐）。
+- `workdir/code/samples/reference.py`（文件头必读）
+- `analysis/MECHANISM.md`（Host/Kernel/reference 分叉全图，S012 写）
 
-### 精度铁律（勿破）
+### 精度铁律（破了必挂）
 
-1. 浮点输入先 **fp16 量化**再算（fp32 用例也会被 Cast 进同一套 fp16 核语义）。
-2. 中间 **fp32**：batch_mean / batch_var / batch_invstd / EMA。
-3. 输出再落到 **fp16 网格**（即便声明 dtype 是 fp32）。
-4. `count==1` → `count/(count-1)=inf`；**勿擅自修成有限值**。
-5. `new_mean` / `new_variance` 在 OpDef 中恒为 **float**；`batch_*` 与输入同 dtype。
-
-### OpDef dtype（4 组）
-
-| total_sum / sq / mean / var / batch_* | sample_count | new_mean / new_var |
-|---------------------------------------|--------------|--------------------|
-| float                                 | int32        | float              |
-| float                                 | int64        | float              |
-| float16                               | int32        | float              |
-| float16                               | int64        | float              |
+1. 浮点输入先 **fp16 量化**再算（声明 fp32 也会走同一套）。
+2. 中间 **fp32**；输出再落 **fp16 网格**（new_* 存 float 但值在 half 网格）。
+3. `count==1` → `n/(n-1)=+inf`；**勿改成有限值**。
+4. `new_mean` / `new_variance` OpDef 恒 **float**；`batch_*` 与输入同 dtype。
 
 ---
 
-## 2. 仓库位置（勿串题）
+## 2. 路径与仓库
 
 | 用途 | 路径 |
 |------|------|
 | 代码 | `people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/` |
 | 台账 | `tasks/active/SyncBatchNormGatherStats_2332/` |
-| 分析 | 本题 `analysis/` |
-| 云测 | 本题 `CLOUD-RUN.md` |
-| 来源 ZIP | 本机 `D:\华为算子比赛\SyncBatchNormGatherStats_2332.zip`（**不入库**） |
+| 机制 | 本题 `analysis/MECHANISM.md` |
+| 探测脚本 | `workdir/code/tests/s012_*.py`、`s007_runner`、`s010_*` |
+| 云命令 | `CLOUD-S012.md`、`CLOUD-S010.md`、`CLOUD-RUN.md` |
+| 协作仓 | `https://github.com/hongwei-2026/cann-ascendc-ops-collab` |
+| 云根 | `/mnt/workspace/cann-ascendc-ops-collab` |
 
-协作仓：`https://github.com/hongwei-2026/cann-ascendc-ops-collab`  
-云端常见根：`/mnt/workspace/cann-ascendc-ops-collab`
-
-**禁止串题**：QuantUpdateScatter / ConfusionTransposeD / PRelu 等优化惯性勿套过来。
-
----
-
-## 3. 基线从哪来
-
-- ZIP 内已是**可编译**功能实现（含完整 Host/Kernel；入库已剔 `build/`）。
-- Kernel 已实现：fp16 量化路径、`count==1→+inf`、负 var+eps 补 NaN、按通道多核切分。
-- samples 首点极小：`[1,6]` / C=6 / count=100——**只验证正确性**，不能当性能结论。
+**禁止串题**（QuantUpdateScatter / ConfusionTransposeD / PRelu 等）。
 
 ---
 
-## 4. 已做 / 未做
+## 3. 时间线（S001–S012）
 
-| 已做 | 未做 |
+| 路 | 做了什么 | 结果 | 对平台 WA |
+|----|----------|------|-----------|
+| S001 | 开题 + ZIP + SUMMARY | 定稿 | — |
+| S002 | 基线云 `-e` | PASS；平台可见 1–5 Pass，隐藏 WA | 基线 |
+| S003/S004 | Cast 后保 NaN/Inf | 云 PASS；平台仍 WA；更慢 | **废弃，禁止重开** |
+| S005 | 回退 S003/S004 | 完成 | — |
+| S006 | `x/n` 向量 Div | 样例 PASS | 未解 WA |
+| S007 | 157 例矩阵 + PROBE | PASS=144 FAIL=1（大 C 写零）PROBE 偏 sum/sum | 证据 |
+| S008 | MTE3_V 同步防写零 | 大片零消失；余差 ~ulp；**现提交 tip** | 仍 WA |
+| S009–S011 | ulp / 系统对照 / 乘法顺序 | S011 **不进正式核**；ulp≠平台充分条件 | 未破 |
+| **S012** | MECHANISM + 546 例 A/B/C + 910B | 见下节 | **结构假说否掉；仍无突破** |
+
+---
+
+## 4. S012 云测硬证据（接手必读）
+
+### 4.1 B_ PROBE（W>1 / multi-count）
+
+- **156/156** 命中候选：`world_sum` + `count_sum`
+- `world_first` 全灭；`count_first` 仅在 count 单元素时与 sum 并列
+- → **设备自定义核按「world 维累加 + count 全部元素求和」工作，与正式 Kernel 一致**
+- → 假说「Kernel 算错成 first」**已否**（相对设备自身语义）
+
+### 4.2 A_ 边界/属性/dtype
+
+- **368 PASS / 4 FAIL**
+- FAIL 全是单点 ~1 ulp，例：
+  - `new_variance`：`12.578125` vs `12.5859375`（相邻 half）
+  - `batch_invstd`：`0.2537` vs `0.2534`
+- 中等 C 下 1 点即可破 0.01% sample 规则 → `sample FAIL`
+
+### 4.3 C_ 大 C
+
+- **4 PASS / 10 FAIL**（严格 mismatched 计数）
+- 大 C 上若干点 ulp；**多数仍 `sample_rule PASS`**
+- 无「整段输出错 / 大片写零」模式
+
+### 4.4 裁决
+
+```text
+结构正确性（相对设备 + 正式核语义）≈ OK
+相对本地 reference 的余差 ≈ fp16 1 ulp
+平台隐藏 WA 根因 ≈ 仍未知
+```
+
+**禁止**为 A_/C_ 这点 ulp 改正式 Kernel。
+
+---
+
+## 5. 已废弃 / 禁止重开
+
+| 项 | 原因 |
+|----|------|
+| S003/S004 NaN 标量保活 | 平台仍 WA + 性能税 |
+| S011 改 new_var 乘法顺序进正式核 | 无充分收益 |
+| 无证据把 `SumSampleCount` 改成只取 `count[0]` | B_ 证明设备是 **sum**；改 first 会系统性偏离当前设备语义 |
+| 继续扩矩阵抠 1 ulp 当平台根因 | S009–S012 已证不够 |
+| 性能专题 / 双缓冲 / 追可见点 μs | WA 未绿前不开 |
+| 跳过 fp16 量化、把 count==1 的 inf 改有限 | 必挂 |
+
+---
+
+## 6. 仍开放的假说（按优先级）
+
+> 这些 **尚未被平台 golden 或系统 ACLNN 钉死**。本地/自定义核矩阵已到天花板。
+
+1. **H-judge**：平台 golden **不是**我们的 `reference.py`，而是系统 ACLNN / 另一套舍入或 count 语义。  
+   - 注意：自定义核 = sum/sum；若平台 golden = count_first 且输入 `[W]` 不等值，会整段 WA。  
+   - **必须用平台下载工程或 ACLNN 同输入对拍裁决，禁止猜。**
+2. **H-pack**：提交包/图侧与云测不一致（漏文件、Host tiling、InferShape、编译选项）。对照 `SUBMIT_LINKS_S008.md` 七文件。  
+3. **H-hidden-shape**：隐藏点 shape/dtype/W/count/eps/momentum 组合从未出现在矩阵（需下载工程）。  
+4. **H-strict-0**：平台对某些点要求 **零超差**（我们 sample 0.01% 仍过、平台仍判 WA）。需平台规则或同 case 系统输出。  
+5. **H-special-judge**：`count==1` / NaN / Inf / eps=0 的判题规则与我们不同。
+
+**已基本排除（相对自定义核）**：H-world 算成 first、H-count 算成 first、大片写零、纯 NaN Cast 吞没。
+
+---
+
+## 7. 下一闸（建议 S013，给接手 AI）
+
+唯一目标：**拿到平台/系统真值证据**，再决定是否改核。
+
+### 优先动作（有证据才改代码）
+
+1. **下载平台工程**（比赛页「下载工程」）→ 拆隐藏点 shape/dtype/W/count/attr；写入 `explorations/EXPxxx`。  
+2. **系统 ACLNN 对拍**（沿用 S010 runner）：同一 input，custom vs ACLNN vs reference；重点看 B_w2_equal / multi-count / 平台隐藏同类 shape。  
+3. 若 ACLNN 与 custom 在「平台可能用的语义」上系统性分叉 → 最小 diff 对齐 **系统**（不是对齐我们的 reference 1 ulp）。  
+4. 若工程证明 count 必须 first → 另开台账行，最小改 `SumSampleCount` 或 Host 折 count，云回归后再交平台。
+
+### 明确不要做
+
+- 不要再为 A_/C_ 的 1 ulp 调 Kernel  
+- 不要 merge S011  
+- 不要无平台/系统证据改 count→first  
+- 不要重开 S003/S004
+
+### 正式提交
+
+在找到可复现、可解释的平台根因并修通之前：**继续交 S008 `140dbdf`**。
+
+---
+
+## 8. 关键产物索引
+
+| 文件 | 内容 |
 |------|------|
-| 开题 + ZIP 导入；SUMMARY；S001–S004 | **隐藏点 WA 根因** |
-| 云 `-e`：S002/S003/S004 均 PASS | 平台 50 点过关 |
-| 平台：S002–S004 均 **WA**（1–5 Pass） | 性能专题（未开门；勿为 WA 加标量扫） |
-| S003/S004 标量保 NaN **已废弃并回退** | 下载平台工程对拍 / count·W 假说 |
+| `STATUS.md` / `path-ledger.md` / `dev-log.md` | 当前闸与历史裁决 |
+| `analysis/MECHANISM.md` | 机制与分叉表 |
+| `analysis/SUMMARY.md` | 开题定稿 + 废弃清单 |
+| `explorations/EXP_S012.md` | S012 探索 |
+| `CLOUD-S012.md` | 910B 探测命令 |
+| `CLOUD-S010.md` | 系统接口对照命令 |
+| `HANDOFF-S013-PLATFORM-WA-PROMPT.md` | **新对话整段粘贴** |
+| `deliverables/SUBMIT_LINKS_S008.md` | 平台上传 7 文件 |
 
 ---
 
-## 5. 下一闸（S005）
+## 9. 给 Owner 的诚实结论
 
-完整粘贴提示词：`HANDOFF-S005-PLATFORM-WA-PROMPT.md`
-
-1. **禁止**重开 Cast 后全 tile 保 NaN（S003/S004）  
-2. 优先：平台下载工程 / `sample_count` 求和 vs `[0]` / `world_size>1` / 未测 dtype  
-3. 最小修 → 云 `-e` → 再交平台；可见点勿故意劣化
+S012 把「自定义核是不是算错 world/count」问清楚了：**没有算错（相对设备 sum/sum）**。  
+平台 WA **仍未破**；突破点不在继续本地扩样，而在 **系统/平台 golden**。
