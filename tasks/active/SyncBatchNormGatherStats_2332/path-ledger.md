@@ -17,6 +17,8 @@
 | S011 | 2026-11-19 | yuhongming-2026 | 精度 | 方差先乘无偏系数再乘 momentum 可能缩小与 910B 系统接口的差异；也可能恶化 reference | 固定 S008 内核生成隔离副本，仅变更该乘法顺序；四组 dtype 重复 15 通道，对照 reference/系统与 S006/S007 矩阵；保留失败日志 | 1 会话 | 截断云结果：compact new_var 8→5，大 C 13→14，invstd 7 不变；**不进正式核** | **部分废弃（进正式核）**；保留为诊断 | |
 | S012 | 2026-11-26 | yuhongming-2026 | 精度 | 平台仍 WA；根因更可能是 W>1/count 语义或未覆盖边界，而非 1 ulp | 写 MECHANISM；CPU 多语义分叉扫描；546 例探测矩阵（A 边界/B PROBE/C 大C/D 混合）；910B 先 B_ 再回归 | 1–2 天 | B_=sum/sum；A_=368PASS/4FAIL；C_=4/10；FAIL 例值均为相邻 fp16（如 12.578125 vs 12.5859375） | **采纳（探测）**；结构 OK；ulp≠平台根因充分条件；转系统/平台 golden | |
 
-| S013 | 2026-11-28 | yuhongming-2026 | 精度取证 | 现有 PROBE 只确认自定义核自身 sum/sum，未独立裁决系统在 W/count/高 rank/整数归约边界的行为；用例生成和比较器也可能漏检 | 审计覆盖与判定；新增 72 例同输入 custom/系统 ACLNN、完整 half 范围/stride/保护区/双初值；正式核不变 | 1 会话 | 本地确认 S012 量化陷阱方差为 0.99、系统 runner count 固定 1、缺 count[:W] 和长整数归约；CPU 新分叉 32768/28656 或 NaN；工具自检/声明桩 C++ 语法/Bash 语法通过；云测待用户执行 | **进行中**；源码七文件与 S008 一致；新证据仍需真实 ACLNN 和平台裁决 | |
+| S013 | 2026-11-28 | yuhongming-2026 | 精度取证 | 现有 PROBE 只确认自定义核自身 sum/sum，未独立裁决系统在 W/count/高 rank/整数归约边界的行为；用例生成和比较器也可能漏检 | 审计覆盖与判定；新增 72 例同输入 custom/系统 ACLNN、完整 half 范围/stride/保护区/双初值；正式核不变 | 1 会话 | 云 `20261128T030357Z-19389`：custom 全 EXECUTED；system_native/fp16_input 全 ERROR；compared=0；非有限/ulp/写回分叉列表为空 | **部分完成（工具）**；系统对照基础设施失败，先查 runner.log 再修调用链；正式核未改 | |
+
+| S014 | 2026-11-28 | yuhongming-2026 | 系统对照修复 | S013 系统全在 EXECUTE 返回 361001；同时更改 OPP 根、GM 基址和 storageShape，需与成功 S010 调用受控拆分 | S010 原 runner 阳性对照；原始/镜像 OPP × canonical/flat/guarded-logical/guarded；20 次 15/17 通道预检；双输入均成功且输出一致后才续跑 31 例；提取既有 custom 异常 | 1 会话 | 本地恢复闸/受控诊断/异常提取自检通过；canonical 保留连续 storageShape 与分配基址；云预检待执行 | **进行中**；正式七文件仍 S008；361001 具体根因未裁决 | |
 
 S003/S004 note: 标量保 NaN 族补丁 **禁止重开**。平台 1–5 始终 Pass/0%；隐藏点根因未解。S011 乘法顺序 **禁止**在无完整归档+回归前并入正式核。

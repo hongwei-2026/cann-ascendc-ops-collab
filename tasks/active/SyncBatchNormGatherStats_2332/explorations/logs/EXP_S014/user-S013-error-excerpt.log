@@ -1,0 +1,32 @@
+USER-PROVIDED EXCERPT, NOT THE COMPLETE CLOUD LOG
+Original run: EXP_S013/20261128T030357Z-19389
+Copied execution evidence from the user's 2026-11-28 message:
+
+audit=0
+selftest=0
+build_e=0
+build_custom=0
+build_system=0
+probe=2
+
+== S_single_f16 ==
+status: ERROR exit: 2
+API_LIBRARY: /home/developer/Ascend/cann-9.1.0/lib64/libopapi.so
+EXECUTE ACL error 361001
+
+== S_equal_f16 ==
+status: ERROR exit: 2
+API_LIBRARY: /home/developer/Ascend/cann-9.1.0/lib64/libopapi.so
+EXECUTE ACL error 361001
+
+== Q_zero_after_q_eps1e-08 ==
+status: ERROR exit: 2
+API_LIBRARY: /home/developer/Ascend/cann-9.1.0/lib64/libopapi.so
+EXECUTE ACL error 361001
+
+original_opp: /home/developer/Ascend/cann-9.1.0/opp
+isolated_opp: /mnt/workspace/cann-ascendc-ops-collab/people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/build/s013-20261128T030357Z-19389/system_opp
+excluded: vendors
+build_system.log shown empty; system_runner exists (50568 bytes).
+
+No numeric system outputs or actual device-kernel dispatch trace were supplied in this excerpt.

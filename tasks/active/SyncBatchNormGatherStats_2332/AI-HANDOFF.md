@@ -1,5 +1,7 @@
 # AI 交接：SyncBatchNormGatherStats_2332（截至 S012）
 
+> **S014 当前闸**：S013 云构建全通过，但 system 在 EXECUTE 报 361001，无可用独立对照。先按 `CLOUD-S014.md` 做 20 次小预检，区分 OPP 根、storageShape rank 与分配基址，双输入 S010/canonical 都成功且输出一致才续跑核心探测；不要再直接重跑 72 例。已有 custom 结果另行提取，不等于全绿。正式七文件仍 S008。详见 `explorations/EXP_S014.md`。
+
 > **2026-11-28 S013 更新（优先于下文 S012 结论）**：用户授权补探测，72 例独立 custom/系统 ACLNN 工具已准备，尚未云测。先读 `explorations/EXP_S013.md` 和 `CLOUD-S013.md`。B_ 只证明自定义核自身 sum/sum；不能据此裁决系统或平台语义。新发现 count[:W] 候选、旧系统 runner count 固定 1、S012 量化陷阱实际方差约 0.99、长整数归约和非连续输入等覆盖缺口。CPU 旧源码计数模型出现明显分叉，待设备验证。平台工程不可获取，直接走系统接口取证。正式七文件仍与 S008 `140dbdf` 一致。下文保留为 S012 历史交接，不能把“ulp 无关”或“结构已否”当作平台已证事实。
 
 > **给接手 AI**：平台仍 **Wrong Answer**；S012 **没有找到突破点**。  

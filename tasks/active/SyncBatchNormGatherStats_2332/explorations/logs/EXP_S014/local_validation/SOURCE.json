@@ -1,0 +1,11 @@
+{
+  "device_executed": false,
+  "kind": "LOCAL_HARNESS_VALIDATION",
+  "scripts_sha256": {
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s010_builtin_runner.cpp": "81802beb6c47db052dea2ecbce1725f911c4bfca0d86d4e792822e55edcc6231",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_runner.cpp": "9aa9aade805ade7333f05713fe0769a5c58e7a0cfd01922a891fd11b75c82600",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_probe.py": "5548cedee79e595434d987b13561eb450f3fb8dd5453c742e3f6c1d35f10771a",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s014_recover.py": "fcf93b0379b556d832c2df2d1d8e5a019c1195ab2deb336953cfd44915e3871d",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s014_recover.sh": "1d543fd9366efbc6981990909b2f0454e463597d0d1b560aa0fe8dc50d1c3bc4"
+  }
+}

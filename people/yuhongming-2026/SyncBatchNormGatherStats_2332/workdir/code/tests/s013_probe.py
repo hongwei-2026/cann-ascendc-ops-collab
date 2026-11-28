@@ -127,27 +127,35 @@ def audit():
                           "Nonfinite inputs, extra count entries and unusual ranks are exploratory API probes."])
 
 
-def isolated_system_env(home, base):
-    """Exclude global OPP vendor registrations without modifying installed CANN."""
+def isolated_system_env(home, base, mode="isolated"):
+    """Explicit OPP mode; original mode matches the successful S010 search root."""
     source = Path(os.environ.get("ASCEND_OPP_PATH", str(home / "opp"))).resolve()
     if not (source / "built-in").is_dir():
         raise RuntimeError(f"cannot isolate OPP: missing {source / 'built-in'}")
     mirror = base / "system_opp"
-    mirror.mkdir()
     excluded = []
-    for path in source.iterdir():
-        if path.name == "vendors":
-            excluded.append(path.name)
-            continue
-        (mirror / path.name).symlink_to(path.resolve(), target_is_directory=path.is_dir())
+    if mode == "isolated":
+        mirror.mkdir()
+        for path in source.iterdir():
+            if path.name == "vendors":
+                excluded.append(path.name)
+                continue
+            (mirror / path.name).symlink_to(path.resolve(), target_is_directory=path.is_dir())
+    elif mode != "original":
+        raise ValueError(f"unknown OPP mode: {mode}")
     env = os.environ.copy()
     for name in ("ASCEND_CUSTOM_OPP_PATH", "LD_PRELOAD", "LD_AUDIT"):
         env.pop(name, None)
-    env["ASCEND_OPP_PATH"] = str(mirror.resolve())
+    env["ASCEND_OPP_PATH"] = str(mirror.resolve() if mode == "isolated" else source)
     kept = [p for p in env.get("LD_LIBRARY_PATH", "").split(os.pathsep)
             if p and "vendors" not in p.lower() and "workdir/code" not in p.replace("\\", "/").lower()]
     env["LD_LIBRARY_PATH"] = os.pathsep.join([str(home / "lib64")] + kept)
-    dump(base / "system-isolation.json", dict(original_opp=str(source), isolated_opp=str(mirror), excluded=excluded,
+    vendor_config = source / "vendors/config.ini"
+    dump(base / "system-isolation.json", dict(mode=mode, original_opp=str(source),
+                                              isolated_opp=str(mirror) if mode == "isolated" else None,
+                                              excluded=excluded,
+                                              global_vendor_config=(vendor_config.read_text(errors="replace")
+                                                                    if vendor_config.is_file() else None),
                                               library_path=env["LD_LIBRARY_PATH"],
                                               dispatch_trace="not collected; API library and OPP search roots recorded"))
     return env
@@ -176,6 +184,7 @@ def run_one(case, data, folder, runner, env, *, system=False, fill="a", home=Non
         if proc.returncode:
             return dict(status="ERROR", exit_code=proc.returncode, detail=proc.stdout[-1800:]), None
         if not any(marker in proc.stdout for marker in ("ITERATION_OK: 0 GUARDS_OK INPUTS_OK",
+                                                        "ITERATION_OK: 0 INPUTS_OK NO_GUARDS",
                                                         "ITERATION_OK: 0 MEMORY_CHECK_CHANGED")):
             raise ValueError("runner did not confirm complete execution and guard checks")
         lib = next((line[len("API_LIBRARY: "):] for line in proc.stdout.splitlines()
@@ -195,8 +204,13 @@ def run_one(case, data, folder, runner, env, *, system=False, fill="a", home=Non
                for name, value in data.items()):
             raise ValueError("host input files changed during execution")
         memory_changes = [line for line in proc.stdout.splitlines() if line.startswith("MEMORY_CHECK_FAILED:")]
+        tensor_mode = next((line[len("TENSOR_MODE: "):] for line in proc.stdout.splitlines()
+                            if line.startswith("TENSOR_MODE: ")), "unspecified")
         return dict(status="EXECUTED", library=lib, input_hashes=input_hashes,
-                    guards="CHANGED" if memory_changes else "OK", memory_changes=memory_changes), result
+                    tensor_mode=tensor_mode,
+                    guards=("CHANGED" if memory_changes else
+                            ("NOT_ALLOCATED" if tensor_mode in ("canonical", "flat") else "OK")),
+                    memory_changes=memory_changes), result
     except subprocess.TimeoutExpired as error:
         partial = error.stdout or b""
         if isinstance(partial, bytes):
@@ -371,6 +385,7 @@ def main():
     parser.add_argument("--case")
     parser.add_argument("--output", type=Path, default=ROOT / "samples/build/s013")
     parser.add_argument("--tools", type=Path, default=ROOT / "samples/build/s013-tools")
+    parser.add_argument("--system-opp", choices=("isolated", "original"), default="isolated")
     args = parser.parse_args()
     if args.self_test:
         self_test()
@@ -394,9 +409,11 @@ def main():
     if not home_text or not custom_runner.is_file() or not system_runner.is_file():
         raise RuntimeError("initialize CANN and run tests/s013_cloud.sh")
     home = Path(home_text).resolve()
-    system_env = isolated_system_env(home, args.output)
+    system_env = isolated_system_env(home, args.output, args.system_opp)
+    system_env["S013_PROBE_TENSOR_MODE"] = "canonical"
     vendor = ROOT / "build/packages/vendors/sync_batch_norm_gather_stats_custom"
     custom_env = os.environ.copy()
+    custom_env["S013_PROBE_TENSOR_MODE"] = "guarded"
     custom_env["ASCEND_CUSTOM_OPP_PATH"] = str(vendor)
     custom_env["LD_LIBRARY_PATH"] = os.pathsep.join([str(vendor / "op_api/lib"), str(home / "lib64"),
                                                     custom_env.get("LD_LIBRARY_PATH", "")])

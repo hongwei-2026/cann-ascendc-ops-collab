@@ -16,6 +16,17 @@
 namespace {
 constexpr size_t GUARD = 128;
 
+std::string TensorMode()
+{
+    const char* mode = std::getenv("S013_PROBE_TENSOR_MODE");
+    if (mode && *mode) return mode;
+#ifdef S013_SYSTEM_API
+    return "canonical";
+#else
+    return "guarded";
+#endif
+}
+
 std::vector<int64_t> ParseShape(const std::string& text)
 {
     if (text == "scalar") return {};
@@ -48,7 +59,7 @@ struct ProbeTensor {
     aclTensor* tensor = nullptr;
     std::vector<int64_t> shape, strides;
     std::vector<char> initial, current;
-    size_t elemBytes, storageBytes;
+    size_t elemBytes, storageBytes, guardBytes = GUARD;
     int64_t count;
     bool input;
     std::string name;
@@ -58,6 +69,12 @@ struct ProbeTensor {
                 const std::string& fill, const std::string& root)
         : shape(std::move(dims)), elemBytes(width), count(Numel(shape)), input(isInput), name(file)
     {
+        const auto mode = TensorMode();
+        if (mode != "canonical" && mode != "flat" && mode != "guarded_logical" && mode != "guarded")
+            throw std::runtime_error("unknown S013_PROBE_TENSOR_MODE");
+        guardBytes = (mode == "canonical" || mode == "flat") ? 0 : GUARD;
+        if (mode == "guarded_logical" && layout != "contiguous")
+            throw std::runtime_error("guarded_logical requires contiguous layout");
         strides.resize(shape.size(), 1);
         if (layout == "transpose" && shape.size() > 1) {
             for (size_t i = 1; i < shape.size(); ++i) strides[i] = strides[i - 1] * shape[i - 1];
@@ -68,13 +85,13 @@ struct ProbeTensor {
         int64_t storageCount = 1;
         for (size_t i = 0; i < shape.size(); ++i) storageCount += (shape[i] - 1) * strides[i];
         storageBytes = static_cast<size_t>(storageCount) * elemBytes;
-        initial.assign(GUARD + storageBytes + GUARD, static_cast<char>(0xA5));
+        initial.assign(guardBytes + storageBytes + guardBytes, static_cast<char>(0xA5));
         const auto dense = input ? read_file(root + "/input/" + name, count * elemBytes)
                                  : std::vector<char>(count * elemBytes);
         const uint32_t marker32 = fill == "a" ? 0x4B123456u : 0xCB654321u;
         const uint16_t marker16 = fill == "a" ? 0x5555u : 0xD555u;
         for (int64_t i = 0; i < count; ++i) {
-            char* dest = initial.data() + GUARD + Offset(i) * elemBytes;
+            char* dest = initial.data() + guardBytes + Offset(i) * elemBytes;
             if (input) std::memcpy(dest, dense.data() + i * elemBytes, elemBytes);
             else if (elemBytes == 2) std::memcpy(dest, &marker16, 2);
             else std::memcpy(dest, &marker32, 4);
@@ -82,9 +99,10 @@ struct ProbeTensor {
         current = initial;
         check(aclrtMalloc(&allocation, initial.size(), ACL_MEM_MALLOC_HUGE_FIRST));
         check(aclrtMemcpy(allocation, initial.size(), initial.data(), initial.size(), ACL_MEMCPY_HOST_TO_DEVICE));
-        const std::vector<int64_t> storageShape{storageCount};
+        const auto storageShape = ((mode == "canonical" || mode == "guarded_logical") && layout == "contiguous")
+                                      ? shape : std::vector<int64_t>{storageCount};
         tensor = aclCreateTensor(shape.data(), shape.size(), type, strides.data(), 0, ACL_FORMAT_ND,
-                                 storageShape.data(), storageShape.size(), static_cast<char*>(allocation) + GUARD);
+                                 storageShape.data(), storageShape.size(), static_cast<char*>(allocation) + guardBytes);
         if (!tensor) throw std::runtime_error("tensor creation: " + name);
     }
 
@@ -104,14 +122,14 @@ struct ProbeTensor {
         auto untouched = initial;
         if (allowLogicalWrite) {
             for (int64_t i = 0; i < count; ++i) {
-                const size_t offset = GUARD + Offset(i) * elemBytes;
+                const size_t offset = guardBytes + Offset(i) * elemBytes;
                 std::memcpy(untouched.data() + offset, current.data() + offset, elemBytes);
             }
         }
         if (untouched != current) {
             const auto first = static_cast<size_t>(std::mismatch(untouched.begin(), untouched.end(), current.begin()).first - untouched.begin());
-            const char* region = first < GUARD ? "prefix_guard" :
-                                 (first >= GUARD + storageBytes ? "suffix_guard" : "input_or_hole");
+            const char* region = first < guardBytes ? "prefix_guard" :
+                                 (first >= guardBytes + storageBytes ? "suffix_guard" : "input_or_hole");
             std::cout << "MEMORY_CHECK_FAILED: " << name << " region=" << region << " allocation_byte=" << first << std::endl;
             return false;
         }
@@ -122,7 +140,7 @@ struct ProbeTensor {
     {
         std::ofstream output(root + "/output/" + file, std::ios::binary);
         for (int64_t i = 0; i < count; ++i)
-            output.write(current.data() + GUARD + Offset(i) * elemBytes, elemBytes);
+            output.write(current.data() + guardBytes + Offset(i) * elemBytes, elemBytes);
         if (!output) throw std::runtime_error("save: " + file);
     }
 
@@ -135,7 +153,11 @@ struct ProbeTensor {
 
 void CheckStage(int rc, const char* stage)
 {
-    if (rc) throw std::runtime_error(std::string(stage) + " ACL error " + std::to_string(rc));
+    if (rc) {
+        const char* recent = aclGetRecentErrMsg();
+        if (recent && *recent) std::cerr << "ACL_RECENT_ERROR: " << recent << std::endl;
+        throw std::runtime_error(std::string(stage) + " ACL error " + std::to_string(rc));
+    }
 }
 } // namespace
 
@@ -158,6 +180,7 @@ int main(int argc, char** argv)
         if (!dladdr(reinterpret_cast<void*>(aclnnSyncBatchNormGatherStatsGetWorkspaceSize), &info) || !info.dli_fname)
             throw std::runtime_error("cannot identify API library");
         std::cout << "API_LIBRARY: " << info.dli_fname << std::endl;
+        std::cout << "TENSOR_MODE: " << TensorMode() << std::endl;
         const auto dtype = dtypeName == "f16" ? ACL_FLOAT16 : ACL_FLOAT;
         const auto countType = countName == "i64" ? ACL_INT64 : ACL_INT32;
         const size_t width = dtypeName == "f16" ? 2 : 4, countWidth = countName == "i64" ? 8 : 4;
@@ -188,6 +211,7 @@ int main(int argc, char** argv)
                 nm.tensor, nv.tensor,
 #endif
                 &workspaceSize, &executor), "WORKSPACE");
+            std::cout << "WORKSPACE_OK: bytes=" << workspaceSize << std::endl;
             void* workspace = nullptr;
             if (workspaceSize) check(aclrtMalloc(&workspace, workspaceSize, ACL_MEM_MALLOC_HUGE_FIRST));
             CheckStage(aclnnSyncBatchNormGatherStats(workspace, workspaceSize, executor, stream), "EXECUTE");
@@ -217,8 +241,11 @@ int main(int argc, char** argv)
             nv.Save(root, "new_variance.bin");
 #endif
             if (workspace) check(aclrtFree(workspace));
+            const auto mode = TensorMode();
+            const bool hasGuards = mode == "guarded" || mode == "guarded_logical";
             std::cout << "ITERATION_OK: " << iteration
-                      << (memoryOK ? " GUARDS_OK INPUTS_OK" : " MEMORY_CHECK_CHANGED") << std::endl;
+                      << (memoryOK ? (hasGuards ? " GUARDS_OK INPUTS_OK" : " INPUTS_OK NO_GUARDS")
+                                   : " MEMORY_CHECK_CHANGED") << std::endl;
         }
         check(aclrtDestroyStream(stream));
         check(aclrtResetDevice(device));
