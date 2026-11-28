@@ -158,3 +158,12 @@
 - 云结果审阅（`8a0b52e`）：12 次均稳定复现；diff≈1 ulp（如 0.15942383 vs 0.1595459）。
   证明余差与大 C/多 tile 无关。compact 故意挑硬通道，样例比例也会 FAIL——**不代表**
   全量 C=524289 的 0.0013% 会挂平台。主线仍交 S008；可选跑 built-in-discovery。
+
+## 2026-11-26（S012 机制 + 大规模探测）
+
+- 用户确认平台最新仍 WA；要求大量测点探测隐藏点或打通机制。
+- 落盘 `analysis/MECHANISM.md`；`tests/s012_mechanism.py`（CPU 分叉）；
+  `tests/s012_probe_matrix.py`（546 例）；`EXP_S012.md` / `CLOUD-S012.md`。
+- 本机：mechanism 54 场景中 14 个与折叠 reference 分叉，集中 count/world；
+  probe `--self-test` PASS。**未改正式 Kernel**。
+- 下一闸：910B 先 `--prefix B_` 用 PROBE 四候选对齐设备语义；有证据再开 S013。

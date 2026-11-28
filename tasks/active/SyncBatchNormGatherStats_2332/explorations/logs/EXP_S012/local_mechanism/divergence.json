@@ -1,0 +1,1331 @@
+[
+  {
+    "index": 0,
+    "tag": "count",
+    "world": 1,
+    "c": 17,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 1,
+    "tag": "count",
+    "world": 2,
+    "c": 17,
+    "counts": [
+      50,
+      50
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 17,
+      "batch_invstd": 17,
+      "new_mean": 17,
+      "new_variance": 17
+    },
+    "formal_vs_reference_total": 68,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 67,
+      "w_first_c_first_v_split": 67,
+      "w_first_c_first_v_ref64": 67,
+      "w_first_c_sum_v_fused": 68,
+      "w_first_c_sum_v_split": 68,
+      "w_first_c_sum_v_ref64": 68,
+      "w_sum_c_first_v_fused": 68,
+      "w_sum_c_first_v_split": 68,
+      "w_sum_c_first_v_ref64": 68
+    }
+  },
+  {
+    "index": 2,
+    "tag": "count",
+    "world": 2,
+    "c": 17,
+    "counts": [
+      100,
+      0
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 1,
+      "batch_invstd": 1,
+      "new_mean": 0,
+      "new_variance": 3
+    },
+    "formal_vs_reference_total": 5,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 68,
+      "w_first_c_first_v_split": 68,
+      "w_first_c_first_v_ref64": 68,
+      "w_first_c_sum_v_fused": 68,
+      "w_first_c_sum_v_split": 68,
+      "w_first_c_sum_v_ref64": 68
+    }
+  },
+  {
+    "index": 3,
+    "tag": "count",
+    "world": 2,
+    "c": 17,
+    "counts": [
+      30,
+      70
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 17,
+      "batch_invstd": 17,
+      "new_mean": 17,
+      "new_variance": 17
+    },
+    "formal_vs_reference_total": 68,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 68,
+      "w_first_c_first_v_split": 68,
+      "w_first_c_first_v_ref64": 68,
+      "w_first_c_sum_v_fused": 68,
+      "w_first_c_sum_v_split": 68,
+      "w_first_c_sum_v_ref64": 68,
+      "w_sum_c_first_v_fused": 68,
+      "w_sum_c_first_v_split": 68,
+      "w_sum_c_first_v_ref64": 68
+    }
+  },
+  {
+    "index": 4,
+    "tag": "count",
+    "world": 2,
+    "c": 17,
+    "counts": [
+      1,
+      1
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 17,
+      "batch_invstd": 16,
+      "new_mean": 17,
+      "new_variance": 17
+    },
+    "formal_vs_reference_total": 67,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 67,
+      "w_first_c_first_v_split": 67,
+      "w_first_c_first_v_ref64": 67,
+      "w_first_c_sum_v_fused": 68,
+      "w_first_c_sum_v_split": 68,
+      "w_first_c_sum_v_ref64": 68,
+      "w_sum_c_first_v_fused": 67,
+      "w_sum_c_first_v_split": 67,
+      "w_sum_c_first_v_ref64": 67
+    }
+  },
+  {
+    "index": 5,
+    "tag": "count",
+    "world": 1,
+    "c": 17,
+    "counts": [
+      0
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 6,
+    "tag": "count",
+    "world": 1,
+    "c": 17,
+    "counts": [
+      1
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 7,
+    "tag": "world",
+    "world": 1,
+    "c": 33,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 8,
+    "tag": "world_first_count",
+    "world": 1,
+    "c": 33,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 9,
+    "tag": "world",
+    "world": 2,
+    "c": 33,
+    "counts": [
+      100,
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 33,
+      "batch_invstd": 33,
+      "new_mean": 33,
+      "new_variance": 33
+    },
+    "formal_vs_reference_total": 132,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 132,
+      "w_first_c_first_v_split": 132,
+      "w_first_c_first_v_ref64": 132,
+      "w_first_c_sum_v_fused": 129,
+      "w_first_c_sum_v_split": 129,
+      "w_first_c_sum_v_ref64": 129,
+      "w_sum_c_first_v_fused": 132,
+      "w_sum_c_first_v_split": 132,
+      "w_sum_c_first_v_ref64": 132
+    }
+  },
+  {
+    "index": 10,
+    "tag": "world_first_count",
+    "world": 2,
+    "c": 33,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 3,
+      "batch_invstd": 5,
+      "new_mean": 0,
+      "new_variance": 4
+    },
+    "formal_vs_reference_total": 12,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 132,
+      "w_first_c_first_v_split": 132,
+      "w_first_c_first_v_ref64": 132,
+      "w_first_c_sum_v_fused": 132,
+      "w_first_c_sum_v_split": 132,
+      "w_first_c_sum_v_ref64": 132
+    }
+  },
+  {
+    "index": 11,
+    "tag": "world",
+    "world": 3,
+    "c": 33,
+    "counts": [
+      100,
+      100,
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 33,
+      "batch_invstd": 33,
+      "new_mean": 32,
+      "new_variance": 33
+    },
+    "formal_vs_reference_total": 131,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 131,
+      "w_first_c_first_v_split": 131,
+      "w_first_c_first_v_ref64": 131,
+      "w_first_c_sum_v_fused": 131,
+      "w_first_c_sum_v_split": 131,
+      "w_first_c_sum_v_ref64": 131,
+      "w_sum_c_first_v_fused": 131,
+      "w_sum_c_first_v_split": 131,
+      "w_sum_c_first_v_ref64": 131
+    }
+  },
+  {
+    "index": 12,
+    "tag": "world_first_count",
+    "world": 3,
+    "c": 33,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 4,
+      "batch_invstd": 2,
+      "new_mean": 0,
+      "new_variance": 5
+    },
+    "formal_vs_reference_total": 11,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 132,
+      "w_first_c_first_v_split": 132,
+      "w_first_c_first_v_ref64": 132,
+      "w_first_c_sum_v_fused": 132,
+      "w_first_c_sum_v_split": 132,
+      "w_first_c_sum_v_ref64": 132
+    }
+  },
+  {
+    "index": 13,
+    "tag": "world",
+    "world": 4,
+    "c": 33,
+    "counts": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 33,
+      "batch_invstd": 33,
+      "new_mean": 33,
+      "new_variance": 33
+    },
+    "formal_vs_reference_total": 132,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 132,
+      "w_first_c_first_v_split": 132,
+      "w_first_c_first_v_ref64": 132,
+      "w_first_c_sum_v_fused": 132,
+      "w_first_c_sum_v_split": 132,
+      "w_first_c_sum_v_ref64": 132,
+      "w_sum_c_first_v_fused": 132,
+      "w_sum_c_first_v_split": 132,
+      "w_sum_c_first_v_ref64": 132
+    }
+  },
+  {
+    "index": 14,
+    "tag": "world_first_count",
+    "world": 4,
+    "c": 33,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 8,
+      "batch_invstd": 5,
+      "new_mean": 0,
+      "new_variance": 5
+    },
+    "formal_vs_reference_total": 18,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 132,
+      "w_first_c_first_v_split": 132,
+      "w_first_c_first_v_ref64": 132,
+      "w_first_c_sum_v_fused": 132,
+      "w_first_c_sum_v_split": 132,
+      "w_first_c_sum_v_ref64": 132
+    }
+  },
+  {
+    "index": 15,
+    "tag": "world",
+    "world": 8,
+    "c": 33,
+    "counts": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 33,
+      "batch_invstd": 33,
+      "new_mean": 33,
+      "new_variance": 33
+    },
+    "formal_vs_reference_total": 132,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 131,
+      "w_first_c_first_v_split": 131,
+      "w_first_c_first_v_ref64": 131,
+      "w_first_c_sum_v_fused": 131,
+      "w_first_c_sum_v_split": 131,
+      "w_first_c_sum_v_ref64": 131,
+      "w_sum_c_first_v_fused": 132,
+      "w_sum_c_first_v_split": 132,
+      "w_sum_c_first_v_ref64": 132
+    }
+  },
+  {
+    "index": 16,
+    "tag": "world_first_count",
+    "world": 8,
+    "c": 33,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 5,
+      "batch_invstd": 0,
+      "new_mean": 2,
+      "new_variance": 9
+    },
+    "formal_vs_reference_total": 16,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 132,
+      "w_first_c_first_v_split": 132,
+      "w_first_c_first_v_ref64": 132,
+      "w_first_c_sum_v_fused": 132,
+      "w_first_c_sum_v_split": 132,
+      "w_first_c_sum_v_ref64": 132
+    }
+  },
+  {
+    "index": 17,
+    "tag": "mismatch",
+    "world": 2,
+    "c": 16,
+    "counts": [
+      40,
+      60,
+      10
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 16,
+      "batch_invstd": 16,
+      "new_mean": 16,
+      "new_variance": 16
+    },
+    "formal_vs_reference_total": 64,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 63,
+      "w_first_c_first_v_split": 63,
+      "w_first_c_first_v_ref64": 63,
+      "w_first_c_sum_v_fused": 64,
+      "w_first_c_sum_v_split": 64,
+      "w_first_c_sum_v_ref64": 64,
+      "w_sum_c_first_v_fused": 64,
+      "w_sum_c_first_v_split": 64,
+      "w_sum_c_first_v_ref64": 64
+    }
+  },
+  {
+    "index": 18,
+    "tag": "mismatch",
+    "world": 4,
+    "c": 16,
+    "counts": [
+      200
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "collapsed_world_sum_then_reference_count0",
+    "formal_vs_reference": {
+      "batch_mean": 2,
+      "batch_invstd": 2,
+      "new_mean": 0,
+      "new_variance": 3
+    },
+    "formal_vs_reference_total": 7,
+    "alternatives_vs_formal": {
+      "w_first_c_first_v_fused": 64,
+      "w_first_c_first_v_split": 64,
+      "w_first_c_first_v_ref64": 64,
+      "w_first_c_sum_v_fused": 64,
+      "w_first_c_sum_v_split": 64,
+      "w_first_c_sum_v_ref64": 64
+    }
+  },
+  {
+    "index": 19,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      1
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "one",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 20,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      1
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "one",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 21,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 0.0,
+    "kind": "zero_var",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 22,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 0.0,
+    "kind": "zero_var",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 23,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "negative_var",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 24,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "negative_var",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 25,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "quant_trap",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 26,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "quant_trap",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 27,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.0,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 28,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f16",
+    "momentum": 0.0,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 29,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 1.0,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 30,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f16",
+    "momentum": 1.0,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 31,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      7
+    ],
+    "dtype": "f32",
+    "momentum": 0.3,
+    "eps": 0.001,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 32,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      7
+    ],
+    "dtype": "f16",
+    "momentum": 0.3,
+    "eps": 0.001,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 33,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      0
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 34,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      0
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 35,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      2
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 36,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      2
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 37,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      16777217
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 38,
+    "tag": "attr",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      16777217
+    ],
+    "dtype": "f16",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 39,
+    "tag": "tile",
+    "world": 1,
+    "c": 1,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 40,
+    "tag": "tile",
+    "world": 1,
+    "c": 7,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 41,
+    "tag": "tile",
+    "world": 1,
+    "c": 8,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 42,
+    "tag": "tile",
+    "world": 1,
+    "c": 9,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 43,
+    "tag": "tile",
+    "world": 1,
+    "c": 15,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 44,
+    "tag": "tile",
+    "world": 1,
+    "c": 16,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 45,
+    "tag": "tile",
+    "world": 1,
+    "c": 17,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 46,
+    "tag": "tile",
+    "world": 1,
+    "c": 63,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 47,
+    "tag": "tile",
+    "world": 1,
+    "c": 64,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 48,
+    "tag": "tile",
+    "world": 1,
+    "c": 65,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 49,
+    "tag": "tile",
+    "world": 1,
+    "c": 255,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 50,
+    "tag": "tile",
+    "world": 1,
+    "c": 256,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 51,
+    "tag": "tile",
+    "world": 1,
+    "c": 257,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 52,
+    "tag": "tile",
+    "world": 1,
+    "c": 1023,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  },
+  {
+    "index": 53,
+    "tag": "tile",
+    "world": 1,
+    "c": 4097,
+    "counts": [
+      100
+    ],
+    "dtype": "f32",
+    "momentum": 0.1,
+    "eps": 1e-05,
+    "kind": "normal",
+    "reference_note": "reference_ok_W1",
+    "formal_vs_reference": {
+      "batch_mean": 0,
+      "batch_invstd": 0,
+      "new_mean": 0,
+      "new_variance": 0
+    },
+    "formal_vs_reference_total": 0,
+    "alternatives_vs_formal": {}
+  }
+]
