@@ -36,6 +36,46 @@ S010 历史系统 fp16/int32 调用成功，S013 同时改变了三项：
 
 ## 当前结果与下一闸
 
-本地 Python 自检包含失败控制不解锁后续运行、输出不一致不解锁、旧 runner 输出/失败处理、既有 custom 异常提取；通过。C++ 只在声明桩下做语法验证，真实 CANN 新构建与设备预检仍需用户云端运行。
+本地 Python 自检通过。云端 `20261128T034040Z-25903` 已跑完。
 
-命令和产物见 `CLOUD-S014.md`。待返回 precheck-summary、precheck-results、previous-custom-findings 和 core/summary/results，再按受控变量裁决。正式七个源码未改，不能宣布平台 WA 修复。
+### 预检
+
+- `original`×5 模式×2 输入：**全部 EXECUTED**（含 guarded）。
+- `isolated`×全部：**ERROR**（信号/进程退出），与描述模式无关。
+- 裁决：S013 的 361001/全 ERROR **主因是 isolated OPP 镜像**；选 `selected_opp=original` 续跑。
+
+### 31 例核心对照（custom vs 系统）
+
+| 观察 | 含义 |
+|------|------|
+| `S_single/equal/unequal*` **f16**：四输出 bad=0 | W>1、不等 count 时系统≈custom（**sum/sum**） |
+| `S_tail_count*`：系统 ERROR | count 长度>W 时系统拒；custom 仍跑（探查例） |
+| **f32** `system_native`：new_mean/new_var 多点 bad；`system_fp16_input` **全 0** | custom 强制 fp16 量化；系统原生 f32 路径不同 |
+| `R_length*`（含 4096±）：对齐 | 常规 int32 归约长度未爆 |
+| `R_lane_overflow_w17` wide；`w32` **nonfinite class** | 极端 2^30×W 才分叉；平台未必覆盖 |
+| `R_i64_*`：系统 ERROR | 与 S010 161002 类一致 |
+| `Q_zero_after_q`：native 17 通道 invstd 全偏；fp16_input 在 eps>0 对齐；eps=0 双方 nonfinite | 真量化陷阱：系统原生 f32 ≠ custom |
+
+### 对平台 WA
+
+**有突破线索，尚非修核证据：**
+
+1. 若隐藏点是 **f32 且 golden=系统原生（不量化）** → custom 会系统性偏 new_* / invstd。  
+2. 若隐藏点是 **f16** → 本批常规 S 例与系统一致，WA 更可能在未跑的 E/L/T 或平台特殊构造。  
+3. `tail_count` / 超大 i64 系统直接拒，不像常规隐藏点。
+
+正式核 **仍不改**。下一闸：从 `core/results.json` 抽出 Q_* 与 `S_single_f32` 例值；决定是否开 S015 专攻「f32 是否应对齐系统原生」。
+
+### 例值（用户云端 dump）
+
+| case | 结论 |
+|------|------|
+| `S_single_f16` / `S_unequal_f16` | custom ≡ 系统 ≡ reference（含 W=2 不等 count） |
+| `S_single_f32` vs 系统原生 | 几乎全通道 exact 不同，但 max_half_steps≤1；sample 规则下 new_var 等 FAIL；abs~1e-3 |
+| `S_single_f32` vs 系统-fp16-input | **完全一致** |
+| `Q_…_eps1e-08` vs 系统原生 | invstd **custom=10000** vs **系统≈315.86**（5107 half steps）——量化后零方差 vs 系统未量化 |
+| `Q_…_eps1e-08` vs 系统-fp16-input | **完全一致** |
+| `Q_…_eps0` | custom=`inf`；系统原生≈316；系统-fp16=`nan`（非有限类也分叉） |
+| `R_lane_overflow_w32` | custom=`32768` vs 系统=`nan`（极端 count，探查） |
+
+**裁决**：真分叉是「**输入是否先 fp16 量化**」，不是 world/count 求和。改核前必须先认定平台 golden 跟哪条。

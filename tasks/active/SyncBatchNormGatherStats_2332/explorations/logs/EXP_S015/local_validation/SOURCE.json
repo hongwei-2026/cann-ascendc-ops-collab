@@ -1,0 +1,14 @@
+{
+  "device_executed": false,
+  "kind": "LOCAL_VALIDATION",
+  "scripts_sha256": {
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s015_prepare.py": "e828727553579bb27c902286f6e8338a93d225f1f525be7eaaba239d5af5d3c1",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s015_experiment.py": "71b4d3e460c17603956809f10ad0ce62981a964e163c1a4c39758b829d74608e",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s015_cloud.sh": "e638ead2889e1524429805c1bfcff36d087ba541c1de2f97463e89c21c693075",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_runner.cpp": "9aa9aade805ade7333f05713fe0769a5c58e7a0cfd01922a891fd11b75c82600",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_probe.py": "5548cedee79e595434d987b13561eb450f3fb8dd5453c742e3f6c1d35f10771a",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s013_cases.py": "af79b9d9ad5365da059c6f071dc94cb67b5437e5e0f4a27705637678d0b527ef",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/tests/s007_matrix.py": "0cb401b8c0236e65bc77cb2048fb75a191e42e5352b5dffc4d7a6fec5c3258f2",
+    "people/yuhongming-2026/SyncBatchNormGatherStats_2332/workdir/code/samples/reference.py": "72005ca1bbf0fad8c4d04132a2ae766ce70a6ab7dc621d2fe4bd3efb93dfb77f"
+  }
+}

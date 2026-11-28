@@ -1,0 +1,11 @@
+--- S008/op_kernel/sync_batch_norm_gather_stats.h
++++ B_nativein_qout/op_kernel/sync_batch_norm_gather_stats.h
+@@ -199,7 +199,7 @@
+         SetFlag<HardEvent::MTE2_V>(eventId);
+         WaitFlag<HardEvent::MTE2_V>(eventId);
+         // fp32 输入先落到 fp16 网格（判题 / reference 语义）
+-        QuantFp16Vec(dst, len);
++        // S015: retain native float32 input values.
+     } else {
+         LocalTensor<half> raw = rawBuf_.Get<half>();
+         DataCopyExtParams copyParams = {1, static_cast<uint32_t>(len * sizeof(half)), 0, 0, 0};

@@ -1,0 +1,190 @@
+{
+  "kind": "LOCAL_CPU_AND_TOOL_VALIDATION",
+  "device_executed": false,
+  "platform_result": "UNKNOWN",
+  "total_cases": 26,
+  "f32_cases": 17,
+  "f16_cases": 9,
+  "variants": {
+    "A_qin_qout": {
+      "f32_input_quantized": true,
+      "f32_output_quantized": true,
+      "changed_files": [],
+      "kernel_sha256": "2c433eff9418208d8142644aba7d39f06ebdef9d94e979afc7b73313563257e9"
+    },
+    "B_nativein_qout": {
+      "f32_input_quantized": false,
+      "f32_output_quantized": true,
+      "changed_files": [
+        "op_kernel/sync_batch_norm_gather_stats.h"
+      ],
+      "kernel_sha256": "cab83382dcca6a8f8a86f1c1e6bf301b44b6cae9eb88ee8f5d71a60532d7e911"
+    },
+    "C_qin_nativeout": {
+      "f32_input_quantized": true,
+      "f32_output_quantized": false,
+      "changed_files": [
+        "op_kernel/sync_batch_norm_gather_stats.h"
+      ],
+      "kernel_sha256": "d7efaa693fe8ff976763df376042e611b568b29379ecc50e5d75c480a46a27bd"
+    },
+    "D_nativein_nativeout": {
+      "f32_input_quantized": false,
+      "f32_output_quantized": false,
+      "changed_files": [
+        "op_kernel/sync_batch_norm_gather_stats.h"
+      ],
+      "kernel_sha256": "c7e19f30c336c03aef5b6e921bdb1c4c19d8e71d9e64671c833b87c54fa1cda4"
+    }
+  },
+  "cpu_examples": {
+    "Q_zero_after_q_eps1e-08": {
+      "A_qin_qout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "10000.0",
+        "new_mean": "0.099975586",
+        "new_variance": "0.89990234"
+      },
+      "B_nativein_qout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "315.75",
+        "new_mean": "0.099975586",
+        "new_variance": "0.89990234"
+      },
+      "C_qin_nativeout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "10000.0",
+        "new_mean": "0.1",
+        "new_variance": "0.9"
+      },
+      "D_nativein_nativeout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "315.8556",
+        "new_mean": "0.1",
+        "new_variance": "0.900001"
+      }
+    },
+    "O_output_axis_f32": {
+      "A_qin_qout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "1.0",
+        "new_mean": "4.6015625",
+        "new_variance": "3.0253906"
+      },
+      "B_nativein_qout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "1.0",
+        "new_mean": "4.6015625",
+        "new_variance": "3.0253906"
+      },
+      "C_qin_nativeout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "0.999995",
+        "new_mean": "4.6",
+        "new_variance": "3.02601"
+      },
+      "D_nativein_nativeout": {
+        "batch_mean": "1.0",
+        "batch_invstd": "0.999995",
+        "new_mean": "4.6",
+        "new_variance": "3.02601"
+      }
+    },
+    "O_output_overflow_f32": {
+      "A_qin_qout": {
+        "batch_mean": "0.0",
+        "batch_invstd": "0.00390625",
+        "new_mean": "0.0",
+        "new_variance": "inf"
+      },
+      "B_nativein_qout": {
+        "batch_mean": "0.0",
+        "batch_invstd": "0.00390625",
+        "new_mean": "0.0",
+        "new_variance": "inf"
+      },
+      "C_qin_nativeout": {
+        "batch_mean": "0.0",
+        "batch_invstd": "0.003907204",
+        "new_mean": "0.0",
+        "new_variance": "131008.0"
+      },
+      "D_nativein_nativeout": {
+        "batch_mean": "0.0",
+        "batch_invstd": "0.003907204",
+        "new_mean": "0.0",
+        "new_variance": "131008.0"
+      }
+    },
+    "I_large_finite_f32": {
+      "A_qin_qout": {
+        "batch_mean": "inf",
+        "batch_invstd": "nan",
+        "new_mean": "inf",
+        "new_variance": "nan"
+      },
+      "B_nativein_qout": {
+        "batch_mean": "1024.0",
+        "batch_invstd": "0.0009765625",
+        "new_mean": "102.375",
+        "new_variance": "inf"
+      },
+      "C_qin_nativeout": {
+        "batch_mean": "inf",
+        "batch_invstd": "nan",
+        "new_mean": "inf",
+        "new_variance": "nan"
+      },
+      "D_nativein_nativeout": {
+        "batch_mean": "1024.0",
+        "batch_invstd": "0.0009765625",
+        "new_mean": "102.4",
+        "new_variance": "104961.0"
+      }
+    }
+  },
+  "production_source_manifest": {
+    "op_host/sync_batch_norm_gather_stats_def.cpp": {
+      "sha256": "cbb997a5f3ec66e410a264d2db5d649dedb8c708eef93795bc652f75cc7dfb27",
+      "git_blob": "39907ffd56d8b1fb6b8ef9e344edadb86f33b7dd",
+      "baseline_blob": "39907ffd56d8b1fb6b8ef9e344edadb86f33b7dd",
+      "matches_s008": true
+    },
+    "op_host/sync_batch_norm_gather_stats_infershape.cpp": {
+      "sha256": "188ad594195dab7747a8490b64bd24b2c0dd0fbd54ec0993b4166dabb58947e0",
+      "git_blob": "dace2c1b54127c2e66ad24ae747b4cb0748ea1a9",
+      "baseline_blob": "dace2c1b54127c2e66ad24ae747b4cb0748ea1a9",
+      "matches_s008": true
+    },
+    "op_host/sync_batch_norm_gather_stats_tiling.cpp": {
+      "sha256": "c750b59f6f3f9f417847f84bfe60e9149190e93f1f7f54b15d333c6c27c9f156",
+      "git_blob": "e195a5c4d87fba9e98002a7da82f40079ed4718f",
+      "baseline_blob": "e195a5c4d87fba9e98002a7da82f40079ed4718f",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats.cpp": {
+      "sha256": "6b28bed6d2be0500117db24d0765c185a2b2152a29f0251315c3db19d9c76711",
+      "git_blob": "6c23517046ee2ac8e2ce4bae9892dfde97516ae3",
+      "baseline_blob": "6c23517046ee2ac8e2ce4bae9892dfde97516ae3",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats.h": {
+      "sha256": "2c433eff9418208d8142644aba7d39f06ebdef9d94e979afc7b73313563257e9",
+      "git_blob": "570c1b4c94278b1b4d9bc01022cdb8c53c7d1170",
+      "baseline_blob": "570c1b4c94278b1b4d9bc01022cdb8c53c7d1170",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats_tiling_data.h": {
+      "sha256": "51ef03a2247f7e51e41a5cc1ebf6e7eb1685cb0df8b360f71627ec264626e9ae",
+      "git_blob": "8127c8e54e839b0f5cdb7ba39aed7f3d9d164a40",
+      "baseline_blob": "8127c8e54e839b0f5cdb7ba39aed7f3d9d164a40",
+      "matches_s008": true
+    },
+    "op_kernel/sync_batch_norm_gather_stats_tiling_key.h": {
+      "sha256": "16d22353a6e262d9fdf1ca2a18820ec3006621fa65cc58a4c9401095ec8a7216",
+      "git_blob": "fb8683ee2730495bb6c28cd7c7e83a05fc772ec3",
+      "baseline_blob": "fb8683ee2730495bb6c28cd7c7e83a05fc772ec3",
+      "matches_s008": true
+    }
+  }
+}
