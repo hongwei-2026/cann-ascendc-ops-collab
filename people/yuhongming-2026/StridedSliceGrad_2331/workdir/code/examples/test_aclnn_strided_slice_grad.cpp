@@ -1,6 +1,8 @@
 #include "sample_support.h"
 #include "aclnn_strided_slice_grad.h"
 
+#include <vector>
+
 int main(int argc, char** argv) {
     try {
         std::string root = argc > 1 ? argv[1] : "../samples/build";
@@ -11,34 +13,33 @@ int main(int argc, char** argv) {
         aclrtStream stream;
         check(aclrtCreateStream(&stream), "aclrtCreateStream");
         {
-            Tensor input_0_0({4}, ACL_INT32, 16, "shape.bin", true, false, root);
-            Tensor input_1_0({4}, ACL_INT32, 16, "begin.bin", true, false, root);
-            Tensor input_2_0({4}, ACL_INT32, 16, "end.bin", true, false, root);
-            Tensor input_3_0({4}, ACL_INT32, 16, "strides.bin", true, false, root);
-            Tensor input_4_0({2, 3, 5, 6}, ACL_FLOAT, 720, "dy.bin", true, false, root);
-            Tensor output_0_0({2, 4, 5, 6}, ACL_FLOAT, 960, "y.bin", false, false, root);
-            int64_t attr_0 = 0LL;
-            int64_t attr_1 = 0LL;
-            int64_t attr_2 = 0LL;
-            int64_t attr_3 = 0LL;
-            int64_t attr_4 = 0LL;
+            // ValueDepend 后主接口：shape/begin/end/strides 为 aclIntArray（Host）
+            std::vector<int64_t> shapeVals = {2, 4, 5, 6};
+            std::vector<int64_t> beginVals = {0, 1, 0, 0};
+            std::vector<int64_t> endVals = {2, 4, 5, 6};
+            std::vector<int64_t> stridesVals = {1, 1, 1, 1};
+            aclIntArray* shapeArr = aclCreateIntArray(shapeVals.data(), shapeVals.size());
+            aclIntArray* beginArr = aclCreateIntArray(beginVals.data(), beginVals.size());
+            aclIntArray* endArr = aclCreateIntArray(endVals.data(), endVals.size());
+            aclIntArray* stridesArr = aclCreateIntArray(stridesVals.data(), stridesVals.size());
+            if (!shapeArr || !beginArr || !endArr || !stridesArr) {
+                throw std::runtime_error("aclCreateIntArray failed");
+            }
+
+            Tensor dy({2, 3, 5, 6}, ACL_FLOAT, 720, "dy.bin", true, false, root);
+            Tensor y({2, 4, 5, 6}, ACL_FLOAT, 960, "y.bin", false, false, root);
+            int64_t beginMask = 0;
+            int64_t endMask = 0;
+            int64_t ellipsisMask = 0;
+            int64_t newAxisMask = 0;
+            int64_t shrinkAxisMask = 0;
             uint64_t size = 0;
             aclOpExecutor* executor = nullptr;
-            std::cerr << "[ssg-sample] GetWorkspaceSize..." << std::endl;
+            std::cerr << "[ssg-sample] GetWorkspaceSize (IntArray)..." << std::endl;
             check(aclnnStridedSliceGradGetWorkspaceSize(
-                input_0_0.tensor,
-                input_1_0.tensor,
-                input_2_0.tensor,
-                input_3_0.tensor,
-                input_4_0.tensor,
-                attr_0,
-                attr_1,
-                attr_2,
-                attr_3,
-                attr_4,
-                output_0_0.tensor,
-                &size,
-                &executor), "aclnnStridedSliceGradGetWorkspaceSize");
+                      shapeArr, beginArr, endArr, stridesArr, dy.tensor, beginMask, endMask, ellipsisMask, newAxisMask,
+                      shrinkAxisMask, y.tensor, &size, &executor),
+                  "aclnnStridedSliceGradGetWorkspaceSize");
             std::cerr << "[ssg-sample] workspaceBytes=" << size << " executor=" << (void*)executor << std::endl;
             void* workspace = nullptr;
             if (size)
@@ -47,9 +48,13 @@ int main(int argc, char** argv) {
             check(aclnnStridedSliceGrad(workspace, size, executor, stream), "aclnnStridedSliceGrad");
             std::cerr << "[ssg-sample] synchronize..." << std::endl;
             check(aclrtSynchronizeStream(stream), "aclrtSynchronizeStream");
-            output_0_0.save(root);
+            y.save(root);
             if (workspace)
                 check(aclrtFree(workspace), "aclrtFree workspace");
+            aclDestroyIntArray(shapeArr);
+            aclDestroyIntArray(beginArr);
+            aclDestroyIntArray(endArr);
+            aclDestroyIntArray(stridesArr);
             std::cerr << "[ssg-sample] done" << std::endl;
         }
         check(aclrtDestroyStream(stream), "aclrtDestroyStream");

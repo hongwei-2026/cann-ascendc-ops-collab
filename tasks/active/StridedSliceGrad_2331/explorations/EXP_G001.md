@@ -38,6 +38,20 @@ cp /tmp/ssg2331_g001/build_e.log \
 
 （本仓已建 `explorations/EXP_G001.md`；全文 log 待二次 `-e` 后补入 `explorations/logs/EXP_G001/`）
 
+## 复跑 G001b（24d0760）
+
+- 仍 segfault；定位日志：`[ssg-sample] GetWorkspaceSize...` 之后、打印 workspace 之前 → **崩在 GetWorkspaceSize**
+
+## G001c 根因修正
+
+对标 ops-math / ValueDepend 文档：`shape/begin/end/strides` 为数据依赖整数输入时：
+
+1. OpDef 须 `.ValueDepend(OPTIONAL)`  
+2. 生成的 `aclnnStridedSliceGradGetWorkspaceSize` 主接口参数变为 **`aclIntArray*`**（非 `aclTensor*`）  
+3. 样例误传 device tensor → Host 侧按 IntArray 解引用 → **SIGSEGV**（无 ACL 错误码，与 PadV3Grad ValueDepend 类 issue 一致）
+
+修复：`strided_slice_grad_def.cpp` 加 ValueDepend；`test_aclnn_strided_slice_grad.cpp` 改 `aclCreateIntArray`。
+
 ## 下一闸
 
-重跑云 `bash build.sh --make_clean && bash build.sh -j8 -e`；样例 PASS 后再 A_/D_ 探测。
+`make_clean` + `-e`；期望 `[ssg-sample] done` + `PASS: y.bin`。

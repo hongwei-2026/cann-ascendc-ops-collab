@@ -16,3 +16,9 @@
 - 修：`TilingInputsDataDependency` + `SetDataSize`；kernel MTE3_S；sample 阶段日志
 - 台账：`explorations/EXP_G001.md`；path-ledger G001b
 - 下一闸：云复跑 `-e`；绿后再探测
+
+## 2026-12-02（G001c ValueDepend）
+
+- G001b 复跑仍崩在 GetWorkspaceSize
+- 根因：缺 ValueDepend → 应用 aclIntArray，样例传 Tensor 导致 segfault
+- 改 def ValueDepend + sample IntArray；推送后云 make_clean -e
