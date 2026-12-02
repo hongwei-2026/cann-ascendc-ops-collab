@@ -6,6 +6,7 @@
 |----|------|------|
 | G01 | CodeArts 用 git 同步，日志必须落盘 | [general/codearts-and-logs.md](general/codearts-and-logs.md) |
 | G02 | 三人目录隔离，防电脑之间搞杂 | [general/three-seat-isolation.md](general/three-seat-isolation.md) |
+| G03 | 隐藏点探测矩阵 + 性能止损（SyncBN 提炼） | [general/hidden-case-probe-and-perf.md](general/hidden-case-probe-and-perf.md) |
 
 ## PReluGradUpdate_2329
 
