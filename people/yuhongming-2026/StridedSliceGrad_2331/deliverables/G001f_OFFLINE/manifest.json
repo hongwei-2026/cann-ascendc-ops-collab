@@ -1,0 +1,14 @@
+{
+  "filename": "ssg2331_G001f_c81df42.bundle",
+  "bytes": 763297,
+  "sha256": "f9dce63a1de811f49a519ff97a72fb014a5db524f4133c5ffa129e969e8a4836",
+  "head": "c81df42c4c1fd41eb023ef220cff57a4336c16e9",
+  "bundle_ref": "HEAD",
+  "prerequisite": "6aa86785505655bb3115d8df92ae80535a6affcf",
+  "format": "Git bundle v2",
+  "bundle_verify_returncode": 0,
+  "heads_returncode": 0,
+  "stored_locally_only": true,
+  "production_source_changed": false,
+  "npu_test_started": false
+}

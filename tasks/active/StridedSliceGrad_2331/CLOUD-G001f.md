@@ -2,6 +2,8 @@
 
 G002d 已抓到首例真正的 SIGSEGV：自定义 `ReadInts<int>` 在 CPU 上对设备输入地址 `0x12c0c0015040` 执行 `ldr w2,[x0]`。本候选改为 Host 只读形状/属性，设备读原始 INT32/INT64 索引并执行原归一化，保持 Tensor API、单核清零/scatter 与 16 MiB workspace。
 
+最新云尝试停在GitHub GnuTLS -110，尚未编译。网络仍不稳定时直接用 `CLOUD-G001f-OFFLINE.md` 的本机离线包导入，不重下仓库、不改TLS配置。
+
 ## 同一云机复制执行
 
 ```bash
@@ -9,9 +11,12 @@ G002d 已抓到首例真正的 SIGSEGV：自定义 `ReadInts<int>` 在 CPU 上�
 set -eo pipefail
 source /home/developer/Ascend/cann-9.1.0/set_env.sh
 cd /mnt/workspace/cann-ascendc-ops-collab
-git -c http.version=HTTP/1.1 fetch origin main
+SSG_REV=c81df42c4c1fd41eb023ef220cff57a4336c16e9
+if ! git cat-file -e "${SSG_REV}^{commit}" 2>/dev/null; then
+    git -c http.version=HTTP/1.1 fetch --no-tags origin "$SSG_REV"
+fi
 SSG_RUN="/mnt/workspace/ssg2331_g001f_$(date +%Y%m%d_%H%M%S)_$$"
-git worktree add --detach "$SSG_RUN" origin/main
+git worktree add --detach "$SSG_RUN" "$SSG_REV"
 cd "$SSG_RUN/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code"
 ASCEND_CUSTOM_OPP_PATH= DEVICE_ID=0 SSG_SUITE=full SSG_PROFILE=0 \
 SSG_PROBE_OUT="/tmp/ssg2331_G001f_$(date +%Y%m%d_%H%M%S)_$$" \

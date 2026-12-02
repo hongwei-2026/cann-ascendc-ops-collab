@@ -102,3 +102,9 @@
 - 本地实际kernel头+CPU API桩15,091例无差异；32项工具测试通过（G001f针对性5项、Host15断言）。原Normalize/Map/Clear/Scatter函数体未变；原始和逐例压缩证据均保留。
 - 新G001f七文件候选同源，旧G001e包不动。InferShape要求调用者给定完整已知输出形状；未做CANN/NPU或平台通过声明，无核μs。
 - 下一闸CLOUD-G001f新构建+真实670例，SSG_PROFILE=0；回传完整日志/归档，未绿不开G003。
+
+## 2026-12-02（G001f 云Git TLS中断 / 离线交付）
+
+- 用户命令在git fetch origin main报GnuTLS -110，尚未创建新工作树、构建或测试；不记为算子失败，内联输出转录已归档。
+- 冻结c81df42，生成763297字节离线Git bundle，基于云已知6aa8678；verify/list-heads通过，版本及SHA256入manifest。包本机交付，二进制不入仓。
+- 原源码及七文件不变。在线命令改为先检查本地提交，离线命令无需GitHub/TLS下载；下一闸仍是670例真实设备精度，不开性能。

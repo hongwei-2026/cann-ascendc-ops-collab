@@ -5,7 +5,7 @@
 | 状态 | **`实现中`（G001f 已修已定位的 Host 非法读取，待云精度）** |
 | 平台 | 旧平台仍 RE；本次定位来自云首例，尚无 G001f 平台结果 |
 | 上传包 | 新候选 `deliverables/G001f_PLATFORM_UPLOAD/`；旧 G001e 保留；新包待云验证 |
-| 下一闸 | CLOUD-G001f：新构建 + Tensor gate6 + 完整670例，SSG_PROFILE=0 |
+| 下一闸 | 最新Git fetch遇TLS -110，尚未编译；CLOUD-G001f-OFFLINE导入固定候选后跑670例，SSG_PROFILE=0 |
 | G002b | C++/NumPy 14,421 例无差异；Python golden 两类错误已修、同集全绿 |
 | G002c | 6aa8678 两轮云构建 PASS；每轮 smoke 均 6 RUNTIME_ERROR / 132 BLOCKED；最新目录 152154 |
 | G002d | 六入口均 GetWorkspaceSize / -11；首例已取栈至自定义 ReadInts<int> 对设备地址执行 ldr |

@@ -1,0 +1,10 @@
+document=tasks/active/StridedSliceGrad_2331/CLOUD-G001f.md
+command=bash -n (stdin)
+returncode=0
+stdout=
+stderr=
+document=tasks/active/StridedSliceGrad_2331/CLOUD-G001f-OFFLINE.md
+command=bash -n (stdin)
+returncode=0
+stdout=
+stderr=

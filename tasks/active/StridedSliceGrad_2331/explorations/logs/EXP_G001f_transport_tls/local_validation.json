@@ -1,0 +1,11 @@
+{
+    "commands_bash_syntax":  "PASS (2 documents)",
+    "bundle_bytes":  763297,
+    "bundle_sha256":  "f9dce63a1de811f49a519ff97a72fb014a5db524f4133c5ffa129e969e8a4836",
+    "bundle_verify_returncode":  0,
+    "source_commit":  "c81df42c4c1fd41eb023ef220cff57a4336c16e9",
+    "prerequisite":  "6aa86785505655bb3115d8df92ae80535a6affcf",
+    "production_source_diff_count":  0,
+    "binary_bundle_ignored":  true,
+    "no_npu_tests_run":  true
+}

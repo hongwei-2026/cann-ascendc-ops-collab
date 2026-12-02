@@ -24,3 +24,10 @@ JSON from_json throw 后程序继续至上述最终 SIGSEGV，不把内部 throw
 - 云：新独立工作目录构建，真实 Tensor gate6，随后 smoke/full 设备矩阵；SSG_PROFILE=0。成功需要真实 runner 返回0、guard通过、独立输出对拍通过；GetWorkspaceSize 不崩仅是第一闸。
 - 任一编译、设备、guard 或语义失败均归档，不叠加推测补丁；按具体日志修正或回退到 G001e 快照。workspace 16 MiB 先保持，避免同时验证另一假设。
 - 新边界：shape 与输出形状一致、选取元素数与 dy 元素数一致后才写 y；空/标量/宽 INT64 与 mask 组合走原矩阵。
+
+## 传输失败后的补登记（不改实现）
+
+- 用户执行固定 c81df42 测试命令，在 `git fetch origin main` 收到 GnuTLS -110；set -e 因此在创建新 worktree、编译和测试之前退出。这不是新算子测试结果。
+- 动作：冻结 c81df42，生成只含云端已知6aa8678之后提交的离线Git bundle；verify和list-heads核对前置提交及HEAD，提供SHA256与无GitHub访问的导入/测试命令。bundle仅留本地交付，仓库只推清单、日志和说明。
+- 判据：离线导入必须得到完整 c81df42 commit ID，源码仍是该版本；随后真实670例才算设备测试。传输包校验不是精度通过。
+- 回滚/边界：不修改CANN、生产Host/Kernel、七文件或用户Git全局配置，不关闭TLS校验，不清理旧云证据；云仍可用6aa8678作为bundle前置对象。

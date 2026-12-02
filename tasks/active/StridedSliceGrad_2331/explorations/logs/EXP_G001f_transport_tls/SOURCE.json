@@ -1,0 +1,11 @@
+{
+  "source": "inline user message; no attachment",
+  "format": "manual UTF-8 transcription of visible message; chat escaping retained, not a byte-exact terminal capture",
+  "observed_stage": "git fetch origin main",
+  "observed_error": "GnuTLS recv error (-110): The TLS connection was non-properly terminated.",
+  "returncode_not_provided": true,
+  "worktree_created": false,
+  "build_started": false,
+  "npu_test_started": false,
+  "operator_failure_inferred": false
+}

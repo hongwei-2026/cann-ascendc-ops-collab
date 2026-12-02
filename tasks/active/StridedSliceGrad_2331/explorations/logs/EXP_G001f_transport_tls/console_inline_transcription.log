@@ -1,0 +1,16 @@
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ (\
+\> set -eo pipefail\
+\> source /home/developer/Ascend/cann-9.1.0/set_env.sh\
+\> cd /mnt/workspace/cann-ascendc-ops-collab\
+\> git -c http.version=HTTP/1.1 fetch origin main\
+\> \
+\> SSG_RUN="/mnt/workspace/ssg2331_g001f\_$(date +%Y%m%d\_%H%M%S)\_$$"\
+\> git worktree add --detach "$SSG_RUN" c81df42\
+\> cd "$SSG_RUN/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code"\
+\> \
+\> ASCEND_CUSTOM_OPP_PATH= DEVICE_ID=0 SSG_SUITE=full SSG_PROFILE=0 \\
+\> SSG_PROBE_OUT="/tmp/ssg2331_G001f\_$(date +%Y%m%d\_%H%M%S)\_$$" \\
+\> bash tests/run_ssg_cloud_probe.sh\
+\> )\
+fatal: unable to access 'https\://github.com/hongwei-2026/cann-ascendc-ops-collab.git/': GnuTLS recv error (-110): The TLS connection was non-properly terminated.\
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ \
