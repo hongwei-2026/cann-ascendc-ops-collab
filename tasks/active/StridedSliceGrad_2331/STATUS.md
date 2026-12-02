@@ -6,10 +6,10 @@
 | Owner / 座位 | yuhongming-2026 |
 | 更新日期 | 2026-12-02 |
 | tip | `people/yuhongming-2026/StridedSliceGrad_2331/workdir/code` |
-| 探测 | `tests/ssg_probe_matrix.py`：**197** 例 CPU self-test PASS |
-| 云 | 编译 PASS；样例 `-e` **PASS: y.bin**（G001c / ValueDepend+IntArray） |
+| 探测 | 本地 **197** PASS；云暂仍 71（pull TLS 失败），A_ 21/21、D_ 7/7 PASS |
+| 云 | `-e` **PASS**；`build_e.log` 已在云机 `explorations/logs/EXP_G001/`（待 commit push） |
 | 平台 | 未交 |
-| 下一闸 | 云跑 A_/D_/全矩阵 CPU → 平台精度试交 →（绿后）性能 |
+| 下一闸 | 云重试 pull → self-test 197 → 平台精度试交 |
 
 ## 一句话
 

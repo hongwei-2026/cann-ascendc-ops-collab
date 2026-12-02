@@ -28,3 +28,9 @@
 - 云 `-e`：**PASS: y.bin**（mismatched=0/240）
 - 探测矩阵扩到 **197** 例，本地 `--self-test` 全 PASS（含 f16/f32/bf16 名、负 stride、五 mask、rank1–8）
 - 下一闸：云跑探测；平台精度；未绿不开性能
+
+## 2026-12-02（G002 云探测半步）
+
+- 云 `git pull` GnuTLS -110 失败 → tip 仍 71 例
+- 旧矩阵：A_ 21/21、D_ 7/7 PASS；`build_e.log` 已 cp 到 logs/EXP_G001
+- 下一闸：云重试 pull 拿到 197；日志 commit push main
