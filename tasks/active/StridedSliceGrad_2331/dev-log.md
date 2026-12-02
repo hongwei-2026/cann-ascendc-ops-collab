@@ -34,3 +34,9 @@
 - 云 `git pull` GnuTLS -110 失败 → tip 仍 71 例
 - 旧矩阵：A_ 21/21、D_ 7/7 PASS；`build_e.log` 已 cp 到 logs/EXP_G001
 - 下一闸：云重试 pull 拿到 197；日志 commit push main
+
+## 2026-12-02（G002 云 197 绿）
+
+- 云 self-test：`cases=197 PASS=197`
+- 云归档 commit `29c902b`（build_e + probe_A/D）；`git push` 鉴权失败
+- 下一闸：把该 commit 弄上 origin；平台精度试交
