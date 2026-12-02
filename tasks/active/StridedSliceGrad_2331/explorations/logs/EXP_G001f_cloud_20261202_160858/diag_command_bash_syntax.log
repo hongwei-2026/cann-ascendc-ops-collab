@@ -1,0 +1,5 @@
+file=tasks/active/StridedSliceGrad_2331/CLOUD-G001f-FAILURE-DIAG.md
+command=bash -n (stdin)
+returncode=0
+stdout=
+stderr=

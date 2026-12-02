@@ -108,3 +108,10 @@
 - 用户命令在git fetch origin main报GnuTLS -110，尚未创建新工作树、构建或测试；不记为算子失败，内联输出转录已归档。
 - 冻结c81df42，生成763297字节离线Git bundle，基于云已知6aa8678；verify/list-heads通过，版本及SHA256入manifest。包本机交付，二进制不入仓。
 - 原源码及七文件不变。在线命令改为先检查本地提交，离线命令无需GitHub/TLS下载；下一闸仍是670例真实设备精度，不开性能。
+
+## 2026-12-02（G001f 云端首次完整矩阵：一例 Runtime Error）
+
+- 用户云机实际检出并运行固定 c81df42；CANN/910B 构建成功，旧 Tensor 样例 `mismatched=0/240`。
+- 真实 ACLNN 矩阵 670 例：669 PASS，唯一 `RUNTIME_ERROR` 是 `F_dense_031`；profile 按门禁阻断，pipeline returncode=1。
+- 将完整粘贴输出原字节归档，SHA256 `c3655b4705b0137f04294ff51c73717bc9c491279195405b3d44b4712ce42097`。控制台没有失败 runner 的 returncode/stdout/stderr；从 c81df42 源码重建参数只标记为线索，不当作根因。
+- 下一步从云 EVIDENCE_ARCHIVE 提取该例 case/result/runner stdout/stderr；拿到错误阶段再决定针对性复现或最小补丁。未改 Host/Kernel，精度未全绿，不开性能。

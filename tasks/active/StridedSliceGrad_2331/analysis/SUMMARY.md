@@ -1,11 +1,18 @@
 # SUMMARY — StridedSliceGrad_2331
 
-## 最新：G002d 已取栈，G001f 修复候选待云验证
+## 最新：G001f 云构建通过；670例中一例 Runtime Error 待取明细
 
 - 六入口的原始返回码均 -11，最后阶段均 GetWorkspaceSize；首例最终栈明确位于自定义 ReadInts<int> 的 `ldr w2,[x0]`，x0=设备输入地址0x12c0c0015040。API/tiling来自对应152154构建，前面的内部JSON throw不能当最终根因。
 - G001f 改为 Host 仅形状/属性，设备读取原始 INT32/INT64 Tensor 并执行原 Normalize，保持单核清零/scatter和Tensor契约。原算法函数体哈希逐一核对未变，只有设备注解及参数装载位置变化。
 - 实际 kernel 头在 CPU API 桩下对拍15,091例，无映射差异；15,080例全部坐标、11例抽65坐标；15,054例另执行小规模CPU清零/scatter/guard。32项本地工具测试通过，其中5项针对G001f。均不替代 CANN/NPU 精度。
-- 下一闸 CLOUD-G001f，新构建及真实670例，关闭性能。新七文件候选G001f与旧G001e分存；无已知输出形状的GE动态推导不在本候选支持范围，平台结果仍待实测。
+- G001f 首轮云验证已完成；最新 669/670 与唯一失败诊断见下节。新七文件候选与旧G001e分存；无已知输出形状的GE动态推导不在本候选支持范围，平台结果仍待实测。
+
+## 2026-12-02 G001f 云精度结果
+
+- 固定提交 `c81df42c4c1fd41eb023ef220cff57a4336c16e9` 在 CANN 9.1.0 / ascend910b / GCC 9.4.0 云机构建成功；旧 Tensor 样例输出 `mismatched=0/240`。
+- 真实 Tensor ACLNN 矩阵已完整执行 670 例，669 PASS、1 RUNTIME_ERROR：`F_dense_031`；独立 oracle 为 `numpy_raw_index`，精度标记 false，profile 被阻断，未获得 kernel μs。
+- `RUNTIME_ERROR` 在探测器里表示 runner 返回非零；本次粘贴没有 `result.json` 或 runner stdout/stderr，因此尚不能判定失败阶段或根因。固定源码本地重建该用例为 f16/i32、rank8 输出并含 negative stride、ellipsis、new_axis 的组合；云端原始 case.json 尚待从 EVIDENCE_ARCHIVE 提取。
+- 下一步只提取失败 case 的 `case.json`、`result.json`、`runner_stdout.log`、`runner_stderr.log`，再决定最小代码修复或针对性复现。G001f 尚未精度全绿，G003/perf 继续关闭。
 
 ## 2026-12-02 真实云结果补充（G002c / G002d）
 

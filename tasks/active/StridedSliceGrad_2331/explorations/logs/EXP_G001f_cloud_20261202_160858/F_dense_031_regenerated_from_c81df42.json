@@ -1,0 +1,54 @@
+{
+  "name": "F_dense_031",
+  "shape": [
+    2,
+    4,
+    1,
+    3,
+    1,
+    1,
+    4,
+    3
+  ],
+  "begin": [
+    0,
+    0,
+    0,
+    3,
+    2
+  ],
+  "end": [
+    2,
+    0,
+    0,
+    0,
+    3
+  ],
+  "strides": [
+    1,
+    1,
+    1,
+    -1,
+    1
+  ],
+  "begin_mask": 0,
+  "end_mask": 8,
+  "ellipsis_mask": 2,
+  "new_axis_mask": 4,
+  "shrink_axis_mask": 0,
+  "dtype": "f16",
+  "index_dtype": "i32",
+  "full_suite_ordinal": 605,
+  "dy_shape": [
+    2,
+    4,
+    1,
+    3,
+    1,
+    1,
+    1,
+    4,
+    1
+  ],
+  "provenance": "regenerated locally from c81df42 ssg_cloud_probe.py; cloud case.json not yet retrieved"
+}

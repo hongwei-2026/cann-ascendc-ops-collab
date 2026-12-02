@@ -31,3 +31,10 @@ JSON from_json throw 后程序继续至上述最终 SIGSEGV，不把内部 throw
 - 动作：冻结 c81df42，生成只含云端已知6aa8678之后提交的离线Git bundle；verify和list-heads核对前置提交及HEAD，提供SHA256与无GitHub访问的导入/测试命令。bundle仅留本地交付，仓库只推清单、日志和说明。
 - 判据：离线导入必须得到完整 c81df42 commit ID，源码仍是该版本；随后真实670例才算设备测试。传输包校验不是精度通过。
 - 回滚/边界：不修改CANN、生产Host/Kernel、七文件或用户Git全局配置，不关闭TLS校验，不清理旧云证据；云仍可用6aa8678作为bundle前置对象。
+
+## 2026-12-02 云端结果与下一证据闸
+
+- 固定 c81df42 云构建通过；Tensor 样例 0/240 mismatch；完整真实矩阵 669/670 PASS，唯一 `F_dense_031` 为 RUNTIME_ERROR，profile 被阻断。
+- console 已原字节归档；没有具体失败 runner 返回码或 stdout/stderr。探测器源码定义 RUNTIME_ERROR 为子进程非零返回，因此目前只能定位到失败用例，不能判定 ACL 阶段或归因切片组合。
+- 从固定源码本地重建的该例为 ordinal 605、f16/i32、rank8 输出，含 negative stride、ellipsis、new_axis。保留为定位线索，必须以云端 case.json 和 runner 日志核对。
+- 下一动作只从云 tar 提取 `case.json`、`result.json`、`runner_stdout.log`、`runner_stderr.log`；不叠加猜测补丁。完整670重跑不是当前必要动作；无真实 profile，性能仍关闭。

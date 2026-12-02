@@ -1,0 +1,23 @@
+{
+    "source":  "C:\\Users\\yuhon\\.codex\\attachments\\0b7042b5-5b79-483f-8eb5-f030c8e11993\\Pasted text.txt",
+    "archived_as":  "console_full.log",
+    "archive_copy_byte_exact":  true,
+    "bytes":  58558,
+    "sha256":  "c3655b4705b0137f04294ff51c73717bc9c491279195405b3d44b4712ce42097",
+    "run_directory":  "/mnt/workspace/ssg2331_g001f_20261202_160858_1747",
+    "source_commit":  "c81df42c4c1fd41eb023ef220cff57a4336c16e9",
+    "environment":  "CANN 9.1.0; ascend910b; gcc 9.4.0; device 0",
+    "legacy_tensor_sample":  "PASS; mismatched=0/240",
+    "matrix":  {
+                   "mode":  "REAL_TENSOR_ACLNN",
+                   "total":  670,
+                   "pass":  669,
+                   "runtime_error":  1,
+                   "failed_case":  "F_dense_031",
+                   "oracle":  "numpy_raw_index",
+                   "precision_passed":  false
+               },
+    "pipeline_returncode":  1,
+    "profile":  "blocked because precision failed",
+    "raw_case_failure_detail_in_console":  false
+}
