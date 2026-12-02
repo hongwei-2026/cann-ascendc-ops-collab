@@ -46,3 +46,9 @@
 - 云机无 GitHub 写权限；约定：人贴终端结果 → AI 落盘 `explorations/logs/` → 本机 push main
 - 已用粘贴归档 EXP_G001：SOURCE.json + sample_e_tail + probe_A/D + selftest_197
 - 云上可：`git fetch origin && git rebase origin/main` 对齐；不必再 push
+
+## 2026-12-02（G001c_R 平台精度包）
+
+- 冻结 `deliverables/G001c_R_PLATFORM_UPLOAD/`（host4+kernel4，含 parse.h）
+- 清单：`tasks/.../deliverables/SUBMIT_LINKS_G001c_R.md`
+- 等人上传后贴总评+公开 5 点；未绿不开性能

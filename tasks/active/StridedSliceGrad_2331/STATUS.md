@@ -2,15 +2,16 @@
 
 | 项 | 内容 |
 |----|------|
-| 状态 | **`实现中`（云样例 PASS + CPU 探测 197 绿；待平台精度）** |
+| 状态 | **`实现中` → 平台精度试交（G001c_R 包已冻结）** |
 | Owner / 座位 | yuhongming-2026 |
 | 更新日期 | 2026-12-02 |
-| tip | `people/yuhongming-2026/StridedSliceGrad_2331/workdir/code` |
-| 探测 | 云/本地 **197 PASS**；A_/D_ 绿 |
-| 云 | `-e` PASS；log 已由本机归档 push（云贴结果约定） |
-| 平台 | **未交** ← 下一闸 |
-| 下一闸 | 同步 log push → **平台精度试交** → 绿后才性能 |
+| tip | `workdir/code`（开发） |
+| 上传包 | `deliverables/G001c_R_PLATFORM_UPLOAD/`（8 文件） |
+| 清单 | `tasks/.../deliverables/SUBMIT_LINKS_G001c_R.md` |
+| 云 | `-e` PASS；探测 197 PASS |
+| 平台 | **待你上传并回传总评 + 5 公开点** |
+| 下一闸 | 平台结果 → 非 WA 后再开性能 G003 |
 
 ## 一句话
 
-精度探测 CPU 侧已够；把归档 log 推上 main 后交平台，未绿不开性能。
+上传 G001c_R 八文件做精度；结果贴回来，我本地记账 push。
