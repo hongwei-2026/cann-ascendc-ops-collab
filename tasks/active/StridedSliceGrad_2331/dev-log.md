@@ -109,6 +109,13 @@
 - 冻结c81df42，生成763297字节离线Git bundle，基于云已知6aa8678；verify/list-heads通过，版本及SHA256入manifest。包本机交付，二进制不入仓。
 - 原源码及七文件不变。在线命令改为先检查本地提交，离线命令无需GitHub/TLS下载；下一闸仍是670例真实设备精度，不开性能。
 
+## 2026-12-02（G001f 全量 670 PASS）
+
+- 根因：runner `ReadVector` `count>8` 误杀 dy rank9（`F_dense_031`）；改 25 后单例 PASS
+- 全量：`/tmp/ssg2331_G001f_full_20261202_175817` → **670/670 PASS**，`precision_passed=true`
+- EVIDENCE_ARCHIVE=`/tmp/ssg2331_G001f_full_20261202_175817.tar.gz`
+- 下一闸：合入 runner 修补；平台交 `G001f_PLATFORM_UPLOAD`；不开性能
+
 ## 2026-12-02（G001f 云端首次完整矩阵：一例 Runtime Error）
 
 - 用户云机实际检出并运行固定 c81df42；CANN/910B 构建成功，旧 Tensor 样例 `mismatched=0/240`。

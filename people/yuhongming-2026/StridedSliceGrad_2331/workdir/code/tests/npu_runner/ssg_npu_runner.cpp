@@ -33,7 +33,8 @@ std::vector<int64_t> ReadVector(std::istream& input)
 {
     int64_t count = -1;
     input >> count;
-    if (!input || count < 0 || count > 8) throw std::runtime_error("invalid config vector rank");
+    // dy may gain dims via new_axis; Ascend ND limit is enforced by ACL, not this parser.
+    if (!input || count < 0 || count > 25) throw std::runtime_error("invalid config vector rank");
     std::vector<int64_t> values(static_cast<size_t>(count));
     for (auto& value : values) input >> value;
     if (!input) throw std::runtime_error("incomplete config vector");

@@ -117,6 +117,10 @@ class CloudToolTests(unittest.TestCase):
         rows = probe.cases("full")
         self.assertEqual(len(rows), 670)
         self.assertEqual(len({(c["dtype"], c["index_dtype"]) for c in rows[:6]}), 6)
+        # Cloud evidence: F_dense_031 has dy rank 9 via new_axis and passes ACLNN once the
+        # runner accepts config vectors beyond 8 (harness bug, not an op failure).
+        dense031 = next(c for c in rows if c["name"] == "F_dense_031")
+        self.assertEqual(len(probe.slice_dy_shape(dense031)), 9)
         for case in probe.dense_cases(96, 2331):
             self.assertGreater(np.asarray(np.empty(case["shape"])[probe.raw_index(case)]).size, 0)
 

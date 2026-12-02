@@ -81,6 +81,10 @@ def cross(case):
             yield dict(case, name=f"{case['name']}_{dtype}_{index_dtype}", dtype=dtype, index_dtype=index_dtype)
 
 
+def slice_dy_shape(case):
+    return list(np.asarray(np.zeros(case["shape"], dtype=np.float32)[raw_index(case)]).shape)
+
+
 def dense_cases(count, seed):
     """Positive dimensions and guaranteed nonempty slices stress actual mapping."""
     rng = random.Random(seed)

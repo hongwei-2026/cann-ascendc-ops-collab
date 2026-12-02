@@ -1,0 +1,17 @@
+{
+  "run_id": "G001f_full_20261202_175817",
+  "commit": "c81df42c4c1fd41eb023ef220cff57a4336c16e9",
+  "worktree": "/mnt/workspace/ssg2331_g001f_20261202_160858_1747",
+  "runner_patch": "ssg_npu_runner.cpp ReadVector count>8 -> count>25 (cloud sed)",
+  "suite": "full",
+  "oracle": "numpy_raw_index",
+  "summary": {
+    "mode": "REAL_TENSOR_ACLNN",
+    "total": 670,
+    "counts": {"PASS": 670},
+    "precision_passed": true
+  },
+  "evidence_dir": "/tmp/ssg2331_G001f_full_20261202_175817",
+  "evidence_archive": "/tmp/ssg2331_G001f_full_20261202_175817.tar.gz",
+  "notes": "F_dense_031 previously false RUNTIME_ERROR due to harness rank limit; passes in this run."
+}

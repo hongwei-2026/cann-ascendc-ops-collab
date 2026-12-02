@@ -1,0 +1,3 @@
+SUMMARY {"mode": "REAL_TENSOR_ACLNN", "total": 670, "counts": {"PASS": 670}, "oracle": "numpy_raw_index", "precision_passed": true}
+OUT=/tmp/ssg2331_G001f_full_20261202_175817
+EVIDENCE_ARCHIVE=/tmp/ssg2331_G001f_full_20261202_175817.tar.gz
