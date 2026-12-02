@@ -38,12 +38,13 @@ bash build.sh -j8 -e 2>&1 | tee /tmp/ssg2331_g001/build_e.log
 # 若仍崩：看 [ssg-sample] 停在哪一步；把 stderr 一并贴回
 ```
 
-## 3. CPU 探测（可不占 NPU）
+## 3. CPU 探测（可不占 NPU；≥150，当前 197）
 
 ```bash
 python3 tests/ssg_probe_matrix.py --self-test
-python3 tests/ssg_probe_matrix.py --prefix A_
-python3 tests/ssg_probe_matrix.py --prefix D_
+python3 tests/ssg_probe_matrix.py --prefix A_ 2>&1 | tee /tmp/ssg2331_g001/probe_A.log
+python3 tests/ssg_probe_matrix.py --prefix D_ 2>&1 | tee /tmp/ssg2331_g001/probe_D.log
+python3 tests/ssg_probe_matrix.py --prefix C_ 2>&1 | tee /tmp/ssg2331_g001/probe_C.log
 ```
 
 ## 4. 归档（回传后本地/云上 push main）

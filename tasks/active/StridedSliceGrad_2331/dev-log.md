@@ -22,3 +22,9 @@
 - G001b 复跑仍崩在 GetWorkspaceSize
 - 根因：缺 ValueDepend → 应用 aclIntArray，样例传 Tensor 导致 segfault
 - 改 def ValueDepend + sample IntArray；推送后云 make_clean -e
+
+## 2026-12-02（G001c 绿 + G002 扩探测）
+
+- 云 `-e`：**PASS: y.bin**（mismatched=0/240）
+- 探测矩阵扩到 **197** 例，本地 `--self-test` 全 PASS（含 f16/f32/bf16 名、负 stride、五 mask、rank1–8）
+- 下一闸：云跑探测；平台精度；未绿不开性能

@@ -52,6 +52,26 @@ cp /tmp/ssg2331_g001/build_e.log \
 
 修复：`strided_slice_grad_def.cpp` 加 ValueDepend；`test_aclnn_strided_slice_grad.cpp` 改 `aclCreateIntArray`。
 
+## G001c 云复跑结果（采纳）
+
+```
+[ssg-sample] GetWorkspaceSize (IntArray)...
+[ssg-sample] workspaceBytes=0 executor=...
+[ssg-sample] done
+PASS: y.bin, mismatched=0/240
+PASSED
+```
+
+| 层 | 结果 |
+|----|------|
+| 编译 | PASS |
+| 样例 `-e` | **PASS** |
+| 探测 | 本地扩至 197 CPU PASS；云矩阵待跑 |
+| 平台 | 未交 |
+
+归档：请把 `/tmp/ssg2331_g001/build_e.log` 拷到  
+`tasks/active/StridedSliceGrad_2331/explorations/logs/EXP_G001/` 并 push。
+
 ## 下一闸
 
-`make_clean` + `-e`；期望 `[ssg-sample] done` + `PASS: y.bin`。
+云 `python3 tests/ssg_probe_matrix.py --self-test` + `--prefix A_` / `D_`；平台精度试交。
