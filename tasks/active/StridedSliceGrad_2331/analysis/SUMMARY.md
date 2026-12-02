@@ -1,5 +1,12 @@
 # SUMMARY — StridedSliceGrad_2331
 
+## 2026-12-02 证据补充（G002b）
+
+- 原 197 例与 A_/D_ 都只调用 Python 参考函数，不是 C++ 或设备矩阵；G001c 只有单个 IntArray 样例设备 PASS。
+- 新增直接编译正式 C++ Normalize、tiling 打包片段、MapDyToY 的独立对拍：14,421 例无差异（大例抽坐标，细节见 EXP_G002b_cpp_oracle）。
+- NumPy golden 两类已复现错误：负步长空切片、new_axis 与原生 singleton 混合；修后相同 14,421 例全绿。
+- 平台 Tensor 路径仍待 G001e 新结果；InferShape/workspace 根因未证实。没有本实现的 NPU μs，性能阶段仍关闭。
+
 ## 机制（定稿摘要）
 
 1. **功能**：把 `dy` 按 StridedSlice 规则散射回 `shape` 尺寸的零张量（TF 语义）。

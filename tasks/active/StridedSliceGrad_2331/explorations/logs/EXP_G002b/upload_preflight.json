@@ -1,0 +1,171 @@
+{
+  "manifest": [
+    {
+      "path": "op_host/strided_slice_grad_def.cpp",
+      "sha256_raw": "db4d418c538ca20a86f4884ac8a5d2d494b22e814c8b721c7539aae372a3db8b",
+      "sha256_lf": "db4d418c538ca20a86f4884ac8a5d2d494b22e814c8b721c7539aae372a3db8b"
+    },
+    {
+      "path": "op_host/strided_slice_grad_infershape.cpp",
+      "sha256_raw": "672ef0104ad0ab304896a81c1abcf9e86e3f82715dca6c44239bc3652a9c2e51",
+      "sha256_lf": "672ef0104ad0ab304896a81c1abcf9e86e3f82715dca6c44239bc3652a9c2e51"
+    },
+    {
+      "path": "op_host/strided_slice_grad_tiling.cpp",
+      "sha256_raw": "26f9ab9b2dc6736039503828863a271d9b1f104b0c67ddd61c3918696dd55bb3",
+      "sha256_lf": "26f9ab9b2dc6736039503828863a271d9b1f104b0c67ddd61c3918696dd55bb3"
+    },
+    {
+      "path": "op_kernel/strided_slice_grad.cpp",
+      "sha256_raw": "1f8a8db97c023e1e67a238987ce4892f4def70f8e5022ae3a7dcb5f29ac9db0c",
+      "sha256_lf": "1f8a8db97c023e1e67a238987ce4892f4def70f8e5022ae3a7dcb5f29ac9db0c"
+    },
+    {
+      "path": "op_kernel/strided_slice_grad.h",
+      "sha256_raw": "b4cfa49764108aa0598d4a5ed9bb6a2a25fe57a623d51242d4b93fd50037a109",
+      "sha256_lf": "b4cfa49764108aa0598d4a5ed9bb6a2a25fe57a623d51242d4b93fd50037a109"
+    },
+    {
+      "path": "op_kernel/strided_slice_grad_tiling_data.h",
+      "sha256_raw": "5b54050f7305d4b65e6e1ebf24b4884f0ef483e731035335432b8c30a5b639ab",
+      "sha256_lf": "5b54050f7305d4b65e6e1ebf24b4884f0ef483e731035335432b8c30a5b639ab"
+    },
+    {
+      "path": "op_kernel/strided_slice_grad_tiling_key.h",
+      "sha256_raw": "286332be2a1768637d21078080d9dc05a28769882db2b9e2b7c7d18aa48521df",
+      "sha256_lf": "286332be2a1768637d21078080d9dc05a28769882db2b9e2b7c7d18aa48521df"
+    }
+  ],
+  "checks": [
+    {
+      "check": "seven_source_slots",
+      "passed": true,
+      "detail": "7"
+    },
+    {
+      "check": "source_match:op_host/strided_slice_grad_def.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_host/strided_slice_grad_def.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_match:op_host/strided_slice_grad_infershape.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_host/strided_slice_grad_infershape.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_host/strided_slice_grad_tiling.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_match:op_kernel/strided_slice_grad.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_kernel/strided_slice_grad.cpp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_match:op_kernel/strided_slice_grad.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_kernel/strided_slice_grad.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_match:op_kernel/strided_slice_grad_tiling_data.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_kernel/strided_slice_grad_tiling_data.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_match:op_kernel/strided_slice_grad_tiling_key.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_printf:op_kernel/strided_slice_grad_tiling_key.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "inline_parse_no_extra_include",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "inline_normalizer_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "tiling_body_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_ValueDepend_call",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_unknown_dim_write",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "infer_shape_only_dependency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "workspace_16MiB",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local_include:op_host\\strided_slice_grad_tiling.cpp:../op_kernel/strided_slice_grad_tiling_data.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local_include:op_host\\strided_slice_grad_tiling.cpp:../op_kernel/strided_slice_grad_tiling_key.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local_include:op_kernel\\strided_slice_grad.cpp:strided_slice_grad.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local_include:op_kernel\\strided_slice_grad.h:strided_slice_grad_tiling_data.h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "local_include:op_kernel\\strided_slice_grad.h:strided_slice_grad_tiling_key.h",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

@@ -59,3 +59,16 @@
 - 根因：ValueDepend → aclnn 要 IntArray，平台样例仍 Tensor
 - 修：去掉 ValueDepend；样例回 Tensor；刷新上传包；EXP_G001d
 - 下一闸：重传 7 文件
+
+## 2026-12-02（G001e InferShape）
+
+- 去 ValueDepend 后平台仍 RE
+- 修：InferShape 不写 -1、只依赖 shape；tiling workspace 16MB
+- 请重传；若仍挂请贴执行 log / 下载工程
+
+## 2026-12-02（G002b 独立对拍与证据纠偏）
+
+- 编译实际 Normalize/tiling 打包/MapDyToY，对比 NumPy 原生坐标：14,421 例无差异；明确不包含设备执行或 BF16 验证。
+- 修 NumPy golden：负步长空切片哨兵、new_axis 错删原有 singleton；同集 ERROR 1,784→0，旧 self-test 197/197；修前失败已无损归档。
+- G001e 七文件 26/26 静态核对；保留既有补丁，无新增正式 Host/Kernel 修改；用户说明已重传，结果待归档。
+- 性能：旧设备样例日志无 μs；交接的 3.45–3.72 μs 为最优范围，未当本实现用时；下一闸取 G001e 原日志，不开 G003。

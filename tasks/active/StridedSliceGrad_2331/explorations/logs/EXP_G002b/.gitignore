@@ -1,0 +1,4 @@
+**/harness.exe
+**/harness
+# Lossless, verified results.json.gz is tracked for each phase.
+**/results.json

@@ -1,0 +1,41 @@
+{
+  "recorded_at": "2026-12-02T14:08:36.166903+08:00",
+  "base_commit": "716e762683af3c837d83e75258c6244a93d25539",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.24.4",
+  "tensorflow_available": false,
+  "compiler": "g++ (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0",
+  "probe_sha256": "78c6ab81154b93276f5f55f9228cc4b0f76428ddf50d03adc4bc96d89a1d6ff5",
+  "returncodes": {
+    "cpu_oracle": 1,
+    "after_negative_start": 0,
+    "after_both_fixes": 0,
+    "legacy_selftest_after": 0
+  },
+  "utf16_shell_logs_converted_losslessly_to_utf8": [
+    "after_both_fixes.log",
+    "after_negative_start.log",
+    "legacy_selftest_after.log",
+    "probe_full.log"
+  ],
+  "scope": "CPU C++/NumPy coordinate comparison. 5 large cases sampled at 65 points; 14416 cases full coordinate comparison. Not NPU timing or ACLNN verification.",
+  "log_sha256": {
+    "after_both_fixes.log": "aa81eaa03bbc47c2a0fa52cbd4c4ac02fe2655ad8a8df36a69641eff3f2c7043",
+    "after_negative_start.log": "62460c830bd02ff801140f4b3774f48f51ce33f4b16c72a2d6d53a425c83c2dc",
+    "legacy_selftest_after.log": "8900c9e2e60c9764f58ec01fb3dca57612fac4ee90969fc648505a114bd70ab4",
+    "probe_full.log": "e97cd8990fb47febf9ad1d89e7813e05acf2a2d8c573e54cc569821e580ac91f",
+    "after_both_fixes/compile.log": "0539f436cd6ccb520652c2598210b59aaad35859da0f6e8553ba1554f82753f6",
+    "after_both_fixes/cpp_stderr.log": "5391eae9bcd289aa4008b7a4d3f190c7bd854ac9fbe0585f7c912e1ebfc97ead",
+    "after_both_fixes/cpp_stdout.log": "e34ee1454d7c1cc697bcda0e01aa5dbd69cc83d3469fb9c0de0890037fc6edd8",
+    "after_both_fixes/results.json.gz": "24c29c08d29762bfcff2b2e9d29d0cd730a31bf47261e5d80193f009f7a24f23",
+    "after_negative_start/compile.log": "efbcb3e49322f5a5d2b0ccf263242a50f56bfeaf827f2521f236b1e5505c49a0",
+    "after_negative_start/cpp_stderr.log": "5391eae9bcd289aa4008b7a4d3f190c7bd854ac9fbe0585f7c912e1ebfc97ead",
+    "after_negative_start/cpp_stdout.log": "1fe65ccb092c940f0beedef1e64e7b54395243bf50cd4de6cad7427fcf137369",
+    "after_negative_start/results.json.gz": "efe4c78e1cf4a5357af74f2eca834b89d6f64e8e0b6612e905dc9e71d63a1794",
+    "cpu_oracle/compile.log": "20656e439b5f9ed70a12b55233bdfa33237a913ec4660a2c62830691f679efe7",
+    "cpu_oracle/cpp_stderr.log": "5391eae9bcd289aa4008b7a4d3f190c7bd854ac9fbe0585f7c912e1ebfc97ead",
+    "cpu_oracle/cpp_stdout.log": "e34ee1454d7c1cc697bcda0e01aa5dbd69cc83d3469fb9c0de0890037fc6edd8",
+    "cpu_oracle/results.json.gz": "c1f4de6abaa456053b64817d85bc1414e3dcada1dac639c07a802682b6aabe3f"
+  },
+  "log_encoding": "UTF-8 with LF newlines; normalized shell text only, no records removed"
+}

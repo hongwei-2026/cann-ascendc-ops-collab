@@ -1,0 +1,3 @@
+["D:\\mingw64\\bin\\g++.EXE", "-std=c++17", "-O2", "-Wall", "-Wextra", "tasks\\active\\StridedSliceGrad_2331\\explorations\\logs\\EXP_G002b\\cpu_oracle\\harness.cpp", "-ID:\\华为算子比赛\\StridedSliceGrad_2331_work\\people\\yuhongming-2026\\StridedSliceGrad_2331\\workdir\\code\\op_host", "-ID:\\华为算子比赛\\StridedSliceGrad_2331_work\\people\\yuhongming-2026\\StridedSliceGrad_2331\\workdir\\code\\op_kernel", "-o", "tasks\\active\\StridedSliceGrad_2331\\explorations\\logs\\EXP_G002b\\cpu_oracle\\harness.exe"]
+
+returncode=0

@@ -150,21 +150,17 @@ def _numpy_impl(shape, begin, end, strides, dy, begin_mask=0, end_mask=0, ellips
             b = final_begin[i]
             e = final_end[i]
             s = final_stride[i]
+            # A normalized -1 start means before axis 0, not the last element.
+            if s < 0 and b < 0:
+                b = -shape[i] - 1
             # numpy 对负 stride 的 stop=-1 会得到空切片，需改成 None
             if s < 0 and e < 0:
                 e = None
             slices.append(slice(b, e, s))
-    # new_axis：dy 可能多出 size=1 维，squeeze 掉再赋值
+    # new_axis only inserts size-1 axes; preserve the destination's real axes.
     dy_use = dy_np
     if new_axis_mask != 0:
-        squeeze_axes = []
-        # 粗略：把所有长度为 1 且超秩的维挤掉到与非 shrink 维数一致
-        target_rank = sum(1 for s in is_shrink if not s)
-        while dy_use.ndim > target_rank:
-            axis = next((a for a, sz in enumerate(dy_use.shape) if sz == 1), None)
-            if axis is None:
-                break
-            dy_use = np.squeeze(dy_use, axis=axis)
+        dy_use = dy_np.reshape(result[tuple(slices)].shape)
     result[tuple(slices)] = dy_use
     return result
 

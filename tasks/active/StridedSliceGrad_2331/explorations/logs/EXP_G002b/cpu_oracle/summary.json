@@ -1,0 +1,49 @@
+{
+  "cases": 14421,
+  "seed": 2331,
+  "oracle_errors": 0,
+  "groups": {
+    "legacy": {
+      "cpp": {
+        "PASS": 197,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      },
+      "reference": {
+        "PASS": 197,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      }
+    },
+    "boundary": {
+      "cpp": {
+        "PASS": 4224,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      },
+      "reference": {
+        "PASS": 4012,
+        "FAIL": 0,
+        "ERROR": 212,
+        "REJECTED": 0
+      }
+    },
+    "random": {
+      "cpp": {
+        "PASS": 10000,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      },
+      "reference": {
+        "PASS": 8428,
+        "FAIL": 0,
+        "ERROR": 1572,
+        "REJECTED": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "path": "op_host/strided_slice_grad_def.cpp",
+    "raw_bytes_equal": false,
+    "sha256_original": "db4d418c538ca20a86f4884ac8a5d2d494b22e814c8b721c7539aae372a3db8b",
+    "sha256_worktree": "fb67dc12921aa5cb04d211858a0356a54eb852067f71c38d28cecf8ef7353487",
+    "lf_bytes_equal": true
+  },
+  {
+    "path": "op_host/strided_slice_grad_infershape.cpp",
+    "raw_bytes_equal": true,
+    "sha256_original": "672ef0104ad0ab304896a81c1abcf9e86e3f82715dca6c44239bc3652a9c2e51",
+    "sha256_worktree": "672ef0104ad0ab304896a81c1abcf9e86e3f82715dca6c44239bc3652a9c2e51",
+    "lf_bytes_equal": true
+  },
+  {
+    "path": "op_host/strided_slice_grad_tiling.cpp",
+    "raw_bytes_equal": true,
+    "sha256_original": "26f9ab9b2dc6736039503828863a271d9b1f104b0c67ddd61c3918696dd55bb3",
+    "sha256_worktree": "26f9ab9b2dc6736039503828863a271d9b1f104b0c67ddd61c3918696dd55bb3",
+    "lf_bytes_equal": true
+  },
+  {
+    "path": "op_kernel/strided_slice_grad.cpp",
+    "raw_bytes_equal": false,
+    "sha256_original": "1f8a8db97c023e1e67a238987ce4892f4def70f8e5022ae3a7dcb5f29ac9db0c",
+    "sha256_worktree": "29d351742d2bb4775a50765895d842dd507079288433fa535956e802137b0d5a",
+    "lf_bytes_equal": true
+  },
+  {
+    "path": "op_kernel/strided_slice_grad.h",
+    "raw_bytes_equal": false,
+    "sha256_original": "b4cfa49764108aa0598d4a5ed9bb6a2a25fe57a623d51242d4b93fd50037a109",
+    "sha256_worktree": "255251c21764f6848a17521107bba98950434b6f61e472f04a5b1f059081ebd2",
+    "lf_bytes_equal": true
+  },
+  {
+    "path": "op_kernel/strided_slice_grad_tiling_data.h",
+    "raw_bytes_equal": false,
+    "sha256_original": "5b54050f7305d4b65e6e1ebf24b4884f0ef483e731035335432b8c30a5b639ab",
+    "sha256_worktree": "ca55c6f5c75a00025bf0e38d5410a282e152f09a843843f799f11be5c496aff3",
+    "lf_bytes_equal": true
+  },
+  {
+    "path": "op_kernel/strided_slice_grad_tiling_key.h",
+    "raw_bytes_equal": false,
+    "sha256_original": "286332be2a1768637d21078080d9dc05a28769882db2b9e2b7c7d18aa48521df",
+    "sha256_worktree": "ace1dc1104bac27cdf4ecf26a747a42b6af68ede21d81dc6a1018e5471e100db",
+    "lf_bytes_equal": true
+  }
+]

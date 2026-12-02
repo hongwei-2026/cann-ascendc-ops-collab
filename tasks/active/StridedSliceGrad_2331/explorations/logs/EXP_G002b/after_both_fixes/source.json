@@ -1,0 +1,12 @@
+{
+  "seed": 2331,
+  "sources": {
+    "op_host\\strided_slice_grad_parse.h": "e70af6dfc5cde4bfc971b9fc932bb50d3103b888acfca080d6b029df4a25aa06",
+    "op_host\\strided_slice_grad_tiling.cpp": "5a551120d5d6ea831c12dbc9b480e2da594818a40f12c39017f47cf6d76b5262",
+    "op_kernel\\strided_slice_grad.h": "255251c21764f6848a17521107bba98950434b6f61e472f04a5b1f059081ebd2",
+    "op_kernel\\strided_slice_grad_tiling_data.h": "ca55c6f5c75a00025bf0e38d5410a282e152f09a843843f799f11be5c496aff3",
+    "samples\\reference.py": "ddf977baad2de21ceeba4bb037a25566909e71c11d6a71f3f517821102f2c972",
+    "tests\\ssg_probe_matrix.py": "635ae932b77d0c1b16fb3f0912dd240986f1e2afe14f221636adf53cd8176c4a"
+  },
+  "scope": "CPU compiled production normalization/map; independent NumPy indexing; no NPU timing"
+}

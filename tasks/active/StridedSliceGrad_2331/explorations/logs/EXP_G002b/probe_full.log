@@ -1,0 +1,62 @@
+{
+  "cases": 14421,
+  "seed": 2331,
+  "oracle_errors": 0,
+  "groups": {
+    "legacy": {
+      "cpp": {
+        "PASS": 197,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      },
+      "reference": {
+        "PASS": 197,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      }
+    },
+    "boundary": {
+      "cpp": {
+        "PASS": 4224,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      },
+      "reference": {
+        "PASS": 4012,
+        "FAIL": 0,
+        "ERROR": 212,
+        "REJECTED": 0
+      }
+    },
+    "random": {
+      "cpp": {
+        "PASS": 10000,
+        "FAIL": 0,
+        "ERROR": 0,
+        "REJECTED": 0
+      },
+      "reference": {
+        "PASS": 8428,
+        "FAIL": 0,
+        "ERROR": 1572,
+        "REJECTED": 0
+      }
+    }
+  }
+}
+COUNTEREXAMPLE {"case": {"name": "boundary_256", "shape": [1], "begin": [-4], "end": [-4], "strides": [-3], "begin_mask": 0, "end_mask": 0, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_257", "shape": [1], "begin": [-4], "end": [-4], "strides": [-3], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_260", "shape": [1], "begin": [-4], "end": [-4], "strides": [-1], "begin_mask": 0, "end_mask": 0, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_261", "shape": [1], "begin": [-4], "end": [-4], "strides": [-1], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_273", "shape": [1], "begin": [-4], "end": [-1], "strides": [-3], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_277", "shape": [1], "begin": [-4], "end": [-1], "strides": [-1], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_289", "shape": [1], "begin": [-4], "end": [0], "strides": [-3], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_293", "shape": [1], "begin": [-4], "end": [0], "strides": [-1], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_305", "shape": [1], "begin": [-4], "end": [4], "strides": [-3], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_309", "shape": [1], "begin": [-4], "end": [4], "strides": [-1], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_320", "shape": [1], "begin": [-2], "end": [-4], "strides": [-3], "begin_mask": 0, "end_mask": 0, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+COUNTEREXAMPLE {"case": {"name": "boundary_321", "shape": [1], "begin": [-2], "end": [-4], "strides": [-3], "begin_mask": 0, "end_mask": 1, "ellipsis_mask": 0, "new_axis_mask": 0, "shrink_axis_mask": 0}, "group": "boundary", "oracle_shape": [0], "oracle_count": 0, "cpp_metadata": {"rank": 1, "totalY": 1, "totalDy": 0, "samples": 0}, "cpp": "PASS", "reference": "ERROR", "reference_error": "ValueError('could not broadcast input array from shape (0,) into shape (1,)')"}
+SUMMARY cases=14421 cpp_fail=0 reference_fail=1784 oracle_errors=0
