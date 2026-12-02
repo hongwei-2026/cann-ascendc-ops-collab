@@ -1,6 +1,6 @@
 /*!
  * \file strided_slice_grad_infershape.cpp
- * \brief 输出 shape = 输入 shape 张量的取值。
+ * \brief 输出 shape = shape 张量取值；禁止在无常量时填 -1（ACLNN 易 bad_alloc）。
  */
 
 #include "register/op_impl_registry.h"
@@ -11,9 +11,6 @@ using namespace ge;
 namespace ops {
 
 static constexpr size_t kInShape = 0;
-static constexpr size_t kInBegin = 1;
-static constexpr size_t kInEnd = 2;
-static constexpr size_t kInStrides = 3;
 
 template <typename T>
 static void ReadShapeTensor(const gert::Tensor* tensor, gert::Shape& out)
@@ -26,12 +23,27 @@ static void ReadShapeTensor(const gert::Tensor* tensor, gert::Shape& out)
     }
 }
 
+static bool ShapeFullyKnown(const gert::Shape& shape)
+{
+    const size_t n = shape.GetDimNum();
+    if (n == 0) {
+        return true; // scalar ok
+    }
+    for (size_t i = 0; i < n; ++i) {
+        if (shape.GetDim(i) < 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
 static ge::graphStatus InferShapeStridedSliceGrad(gert::InferShapeContext* context)
 {
     gert::Shape* yShape = context->GetOutputShape(0);
     if (yShape == nullptr) {
         return ge::GRAPH_FAILED;
     }
+
     const gert::Tensor* shapeTensor = context->GetInputTensor(kInShape);
     if (shapeTensor != nullptr && shapeTensor->GetData<uint8_t>() != nullptr) {
         const auto* desc = context->GetInputDesc(kInShape);
@@ -47,30 +59,18 @@ static ge::graphStatus InferShapeStridedSliceGrad(gert::InferShapeContext* conte
         }
     }
 
-    // shape 非常量：用 shape 张量长度填未知维
-    const gert::Shape* shapeMeta = context->GetInputShape(kInShape);
-    if (shapeMeta == nullptr) {
-        return ge::GRAPH_FAILED;
-    }
-    const int64_t rank = shapeMeta->IsScalar() ? 1 : shapeMeta->GetDim(0);
-    if (rank < 0) {
-        yShape->SetDimNum(1);
-        yShape->SetDim(0, -2);
+    // ACLNN 常已带上 out 的静态 shape：保留之，切勿改成全 -1（会触发 Host bad_alloc）
+    if (ShapeFullyKnown(*yShape) && (yShape->GetDimNum() > 0 || yShape->IsScalar())) {
         return ge::GRAPH_SUCCESS;
     }
-    if (rank == 0) {
-        yShape->SetDimNum(0);
-        return ge::GRAPH_SUCCESS;
-    }
-    yShape->SetDimNum(static_cast<size_t>(rank));
-    for (int64_t i = 0; i < rank; ++i) {
-        yShape->SetDim(static_cast<size_t>(i), -1);
-    }
-    return ge::GRAPH_SUCCESS;
+
+    // 无常量且 out 未知：失败，避免写 -1 维
+    return ge::GRAPH_FAILED;
 }
 
+// 仅 shape 值依赖 InferShape；begin/end/strides 交给 TilingInputsDataDependency
 IMPL_OP_INFERSHAPE(StridedSliceGrad)
     .InferShape(InferShapeStridedSliceGrad)
-    .InputsDataDependency({kInShape, kInBegin, kInEnd, kInStrides});
+    .InputsDataDependency({kInShape});
 
 } // namespace ops

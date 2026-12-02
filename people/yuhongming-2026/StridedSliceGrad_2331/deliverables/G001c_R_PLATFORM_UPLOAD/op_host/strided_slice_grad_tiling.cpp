@@ -387,7 +387,7 @@ static ge::graphStatus StridedSliceGradTilingFunc(gert::TilingContext* context)
 
     size_t* workspace = context->GetWorkspaceSizes(1);
     OP_CHECK_NULL_WITH_CONTEXT(context, workspace);
-    workspace[0] = 0;
+    workspace[0] = static_cast<size_t>(16) * 1024 * 1024;
 
     auto* rawTiling = context->GetRawTilingData();
     OP_CHECK_NULL_WITH_CONTEXT(context, rawTiling);
