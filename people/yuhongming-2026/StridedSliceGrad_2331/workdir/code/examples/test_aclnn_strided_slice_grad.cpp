@@ -5,10 +5,11 @@ int main(int argc, char** argv) {
     try {
         std::string root = argc > 1 ? argv[1] : "../samples/build";
         int device = argc > 2 ? std::stoi(argv[2]) : 0;
-        check(aclInit(nullptr));
-        check(aclrtSetDevice(device));
+        std::cerr << "[ssg-sample] aclInit device=" << device << std::endl;
+        check(aclInit(nullptr), "aclInit");
+        check(aclrtSetDevice(device), "aclrtSetDevice");
         aclrtStream stream;
-        check(aclrtCreateStream(&stream));
+        check(aclrtCreateStream(&stream), "aclrtCreateStream");
         {
             Tensor input_0_0({4}, ACL_INT32, 16, "shape.bin", true, false, root);
             Tensor input_1_0({4}, ACL_INT32, 16, "begin.bin", true, false, root);
@@ -23,6 +24,7 @@ int main(int argc, char** argv) {
             int64_t attr_4 = 0LL;
             uint64_t size = 0;
             aclOpExecutor* executor = nullptr;
+            std::cerr << "[ssg-sample] GetWorkspaceSize..." << std::endl;
             check(aclnnStridedSliceGradGetWorkspaceSize(
                 input_0_0.tensor,
                 input_1_0.tensor,
@@ -36,19 +38,23 @@ int main(int argc, char** argv) {
                 attr_4,
                 output_0_0.tensor,
                 &size,
-                &executor));
+                &executor), "aclnnStridedSliceGradGetWorkspaceSize");
+            std::cerr << "[ssg-sample] workspaceBytes=" << size << " executor=" << (void*)executor << std::endl;
             void* workspace = nullptr;
             if (size)
-                check(aclrtMalloc(&workspace, size, ACL_MEM_MALLOC_HUGE_FIRST));
-            check(aclnnStridedSliceGrad(workspace, size, executor, stream));
-            check(aclrtSynchronizeStream(stream));
+                check(aclrtMalloc(&workspace, size, ACL_MEM_MALLOC_HUGE_FIRST), "aclrtMalloc workspace");
+            std::cerr << "[ssg-sample] aclnnStridedSliceGrad..." << std::endl;
+            check(aclnnStridedSliceGrad(workspace, size, executor, stream), "aclnnStridedSliceGrad");
+            std::cerr << "[ssg-sample] synchronize..." << std::endl;
+            check(aclrtSynchronizeStream(stream), "aclrtSynchronizeStream");
             output_0_0.save(root);
             if (workspace)
-                check(aclrtFree(workspace));
+                check(aclrtFree(workspace), "aclrtFree workspace");
+            std::cerr << "[ssg-sample] done" << std::endl;
         }
-        check(aclrtDestroyStream(stream));
-        check(aclrtResetDevice(device));
-        check(aclFinalize());
+        check(aclrtDestroyStream(stream), "aclrtDestroyStream");
+        check(aclrtResetDevice(device), "aclrtResetDevice");
+        check(aclFinalize(), "aclFinalize");
         return 0;
     } catch (const std::exception& e) {
         std::cerr << e.what() << std::endl;

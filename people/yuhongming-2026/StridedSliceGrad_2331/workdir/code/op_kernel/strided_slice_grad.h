@@ -119,8 +119,15 @@ __aicore__ inline void StridedSliceGrad<T>::ScatterDy()
     if (totalDy_ <= 0 || GetBlockIdx() != 0) {
         return;
     }
+    // ClearY 的 MTE3 写 GM 与后续标量 SetValue 之间需要 MTE3→S 同步
+    event_t evt = static_cast<event_t>(GetTPipePtr()->FetchEventID(HardEvent::MTE3_S));
+    SetFlag<HardEvent::MTE3_S>(evt);
+    WaitFlag<HardEvent::MTE3_S>(evt);
     for (int64_t i = 0; i < totalDy_; ++i) {
         const int64_t yIndex = MapDyToY(i);
+        if (yIndex < 0 || yIndex >= totalY_) {
+            continue;
+        }
         yGm_.SetValue(yIndex, dyGm_.GetValue(i));
     }
 }

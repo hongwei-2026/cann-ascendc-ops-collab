@@ -9,3 +9,10 @@
 - `tests/ssg_probe_matrix.py` 71 例 CPU PASS
 - 经验升格：`people/shared-lessons/general/hidden-case-probe-and-perf.md`（G03）
 - 下一闸：云 `CLOUD-G001.md`
+
+## 2026-12-02（G001b 云样例 segfault）
+
+- 云：编译 PASS；`sample` Segmentation fault（数据已生成）
+- 修：`TilingInputsDataDependency` + `SetDataSize`；kernel MTE3_S；sample 阶段日志
+- 台账：`explorations/EXP_G001.md`；path-ledger G001b
+- 下一闸：云复跑 `-e`；绿后再探测

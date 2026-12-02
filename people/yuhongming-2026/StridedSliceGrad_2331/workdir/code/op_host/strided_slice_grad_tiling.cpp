@@ -193,6 +193,10 @@ static ge::graphStatus StridedSliceGradTilingFunc(gert::TilingContext* context)
     OP_CHECK_NULL_WITH_CONTEXT(context, workspace);
     workspace[0] = 0;
 
+    auto* rawTiling = context->GetRawTilingData();
+    OP_CHECK_NULL_WITH_CONTEXT(context, rawTiling);
+    rawTiling->SetDataSize(sizeof(StridedSliceGradTilingData));
+
     context->SetBlockDim(1);
     uint64_t tilingKey = GET_TPL_TILING_KEY(STRIDEDSLICEGRAD_TPL_SCH_MODE_1);
     if (dyDt == ge::DT_FLOAT16) {
@@ -213,7 +217,9 @@ static ge::graphStatus TilingParseForStridedSliceGrad([[maybe_unused]] gert::Til
 
 struct StridedSliceGradCompileInfo {};
 
+// shape/begin/end/strides 为常量依赖：tiling 必须声明，否则 GetData 为空 → 失败/崩溃
 IMPL_OP_OPTILING(StridedSliceGrad)
+    .TilingInputsDataDependency({kInShape, kInBegin, kInEnd, kInStrides})
     .Tiling(StridedSliceGradTilingFunc)
     .TilingParse<StridedSliceGradCompileInfo>(TilingParseForStridedSliceGrad);
 

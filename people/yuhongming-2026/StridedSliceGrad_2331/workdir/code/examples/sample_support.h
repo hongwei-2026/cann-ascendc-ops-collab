@@ -10,9 +10,13 @@
 #include <algorithm>
 #include <cstdlib>
 
-inline void check(int rc) {
-    if (rc)
-        throw std::runtime_error("ACL error " + std::to_string(rc));
+inline void check(int rc, const char* what = "ACL call") {
+    if (rc) {
+        const char* detail = aclGetRecentErrMsg();
+        throw std::runtime_error(
+            std::string(what) + " failed rc=" + std::to_string(rc) +
+            (detail ? std::string(" detail=") + detail : std::string()));
+    }
 }
 inline std::vector<char> read_file(const std::string& name, size_t size) {
     std::ifstream file(name, std::ios::binary | std::ios::ate);
@@ -41,9 +45,9 @@ struct Tensor {
                 throw std::runtime_error("scalar creation failed");
             return;
         }
-        check(aclrtMalloc(&device, std::max(size_t(1), size), ACL_MEM_MALLOC_HUGE_FIRST));
+        check(aclrtMalloc(&device, std::max(size_t(1), size), ACL_MEM_MALLOC_HUGE_FIRST), "aclrtMalloc");
         if (size)
-            check(aclrtMemcpy(device, size, host.data(), size, ACL_MEMCPY_HOST_TO_DEVICE));
+            check(aclrtMemcpy(device, size, host.data(), size, ACL_MEMCPY_HOST_TO_DEVICE), "aclrtMemcpy H2D");
         std::vector<int64_t> strides(shape.size(), 1);
         for (size_t i = shape.size(); i > 1; --i)
             strides[i - 2] = strides[i - 1] * shape[i - 1];
@@ -54,7 +58,7 @@ struct Tensor {
     }
     void save(const std::string& root) {
         if (bytes)
-            check(aclrtMemcpy(host.data(), bytes, device, bytes, ACL_MEMCPY_DEVICE_TO_HOST));
+            check(aclrtMemcpy(host.data(), bytes, device, bytes, ACL_MEMCPY_DEVICE_TO_HOST), "aclrtMemcpy D2H");
         std::ofstream out(root + "/output/" + file, std::ios::binary);
         if (!out || (bytes && !out.write(host.data(), bytes)))
             throw std::runtime_error("write: " + file);

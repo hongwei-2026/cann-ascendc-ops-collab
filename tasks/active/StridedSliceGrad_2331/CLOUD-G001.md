@@ -34,7 +34,8 @@ export DEVICE_ID=0
 mkdir -p /tmp/ssg2331_g001
 bash build.sh --make_clean
 bash build.sh -j8 -e 2>&1 | tee /tmp/ssg2331_g001/build_e.log
-# 期望：Sample data generated + PASS: y.bin
+# 期望：Sample data generated + [ssg-sample] done + PASS: y.bin
+# 若仍崩：看 [ssg-sample] 停在哪一步；把 stderr 一并贴回
 ```
 
 ## 3. CPU 探测（可不占 NPU）
