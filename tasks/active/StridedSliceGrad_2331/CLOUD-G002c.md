@@ -1,5 +1,7 @@
 # G002c — 真实 Tensor ACLNN 云端探测
 
+2026-12-02 已收到首次云结果：构建通过，6 RUNTIME_ERROR / 132 BLOCKED；详见 `explorations/EXP_G002c_cloud_20261202.md`。当前优先执行 `CLOUD-G002d.md` 复用现场取栈，以下保留原完整矩阵的复现方法。
+
 当前仍是平台精度阶段。此工具不修改正式 Host/Kernel 或 G001e 七文件；它补齐 CPU 对拍没有执行过的设备路径。默认完整集 670 例，smoke 集 138 例。
 
 ## 在 910B 云机直接运行

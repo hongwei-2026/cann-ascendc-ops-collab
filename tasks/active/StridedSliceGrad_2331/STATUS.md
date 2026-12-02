@@ -2,16 +2,17 @@
 
 | 项 | 内容 |
 |----|------|
-| 状态 | **`实现中`（G001e 已重传，等待平台结果归档）** |
+| 状态 | **`实现中`（真实云 Tensor 入口失败，G002d 待取栈）** |
 | 平台 | 去 ValueDepend 后仍点1 Runtime Error；InferShape / workspace 假设尚未证实 |
 | 上传包 | `deliverables/G001c_R_PLATFORM_UPLOAD/`（G001e） |
-| 下一闸 | 按 CLOUD-G002c 跑真实设备矩阵并回传 tar.gz；同时归档 G001e 平台结果 |
+| 下一闸 | 按 CLOUD-G002d 复用现有失败构建，回传六例详情/库绑定/调用栈；同时归档 G001e 平台结果 |
 | G002b | C++/NumPy 14,421 例无差异；Python golden 两类错误已修、同集全绿 |
-| G002c | 真实设备工具已备：670 例，14 项本地工具测试通过；CANN/NPU 未跑 |
+| G002c | 6aa8678 云 CANN/runner 编译 PASS；真实 smoke：6 RUNTIME_ERROR / 132 BLOCKED；旧样例 GetWorkspaceSize SIGSEGV |
+| G002d | 取证工具已备，本地 9/9 工具测试通过；云具体栈与运行库绑定未取回 |
 | 性能时间 | 本实现无可追溯 NPU μs；3.45–3.72 μs 仅为交接转述的平台最优范围 |
 
 ## 一句话
 
-精度阶段未结束；G002b 对拍与上传包静态检查通过，不能替代平台 Tensor 路径验证。
+精度阶段未结束；G001e 在此次云端构建仍未打通 Tensor 路径，先取具体故障栈，再按证据修复。
 
-本次证据与局限见 `explorations/EXP_G002b_cpp_oracle.md`。旧 A_/D_ 日志属于 CPU 参考执行，不是设备矩阵。
+最新真实云证据与局限见 `explorations/EXP_G002c_cloud_20261202.md`。旧 A_/D_ 日志属于 CPU 参考执行，不是设备矩阵；132 BLOCKED 也没有执行结果。

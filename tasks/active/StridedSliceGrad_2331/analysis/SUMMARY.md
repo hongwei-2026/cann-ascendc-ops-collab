@@ -1,5 +1,11 @@
 # SUMMARY — StridedSliceGrad_2331
 
+## 2026-12-02 真实云结果补充（G002c / G002d）
+
+- 6aa8678：CANN 9.1.0 正式构建和真实 Tensor runner 编译成功；旧样例 GetWorkspaceSize SIGSEGV；6 个公开 dtype/index 入口 RUNTIME_ERROR，132 BLOCKED。后者未执行，不能作语义通过或失败判断。
+- G001e 在该云构建未打通 Tensor 路径；平台重传结果仍待归档。六例具体信号/阶段、库绑定和栈尚未回传，不能凭汇总推根因。
+- 下一闸 CLOUD-G002d 复用原失败现场取证；不修改正式 Host/Kernel，不恢复 ValueDepend，不开性能。仍无本实现真实核 μs。
+
 ## 2026-12-02 证据补充（G002b）
 
 - 原 197 例与 A_/D_ 都只调用 Python 参考函数，不是 C++ 或设备矩阵；G001c 只有单个 IntArray 样例设备 PASS。

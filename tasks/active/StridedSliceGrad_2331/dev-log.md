@@ -79,3 +79,11 @@
 - 完整集 670 例生成成功；14 项本地工具测试通过。C++ 仅 stub 头语法检查，尚未 CANN 编译或运行 NPU。
 - 精度全绿后可选 msprof，严格区分真实核耗时与 Host wall time；失败自动打包原始证据。
 - 下一闸：CLOUD-G002c 一段云命令，回传 EVIDENCE_ARCHIVE；正式 Host/Kernel 与七文件不变。
+
+## 2026-12-02（G002c 真实云失败 / G002d 取证工具）
+
+- 原样归档用户云终端粘贴与来源 SHA256：6aa8678，CANN/runner 编译成功；旧 Tensor 样例 GetWorkspaceSize SIGSEGV；矩阵 6 RUNTIME_ERROR / 132 BLOCKED，未采时。
+- 明确 G001e 在该云构建未解决入口崩溃；六例具体信号/阶段与平台重传结果尚未取得，不推断同因或隐藏点位置。
+- 先登记 G002d 假设与判据，再写独立取证脚本；复用原 runner/vendor，打印六例详情，保留库绑定、生成源、SHA256、gdb 栈和完整归档。
+- 本地 9/9 工具测试通过，含真实本机合成 C++ SIGSEGV 的 gdb 命令验证；不属于 NPU 精度。正式 Host/Kernel 与七文件无新增修改。
+- 下一闸 CLOUD-G002d 云取栈；拿具体帧后再登记最小补丁，继续关闭 G003。

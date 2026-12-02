@@ -1,0 +1,14 @@
+test_crash_stack_archive_and_original_bytes_unchanged (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_gdb_commands_capture_a_real_synthetic_cpp_crash (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_missing_gdb_does_not_claim_a_stack_or_precision (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_missing_original_is_archived_as_collection_error (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_process_failure_and_timeout_keep_logs_and_codes (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_refuse_existing_directory_or_archive (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_refuse_output_inside_original (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_unavailable_command_is_explicit (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+test_zero_replay_returncode_still_cannot_be_precision_pass (test_ssg_diagnose_host.HostDiagnosticTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.546s
+
+OK

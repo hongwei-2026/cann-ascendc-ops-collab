@@ -1,0 +1,13 @@
+{
+  "kind": "LOCAL_TOOL_VALIDATION_NOT_CANN_OR_NPU",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "unit_tests": 9,
+  "unit_returncode": 0,
+  "bash_syntax_returncode": 0,
+  "compiler": "D:\\mingw64\\bin\\g++.EXE",
+  "debugger": "D:\\mingw64\\bin\\gdb.EXE",
+  "verbatim_cloud_console_sha256": "702ed6df66de4696081c616918f7f3a001e4d04973fd3660edebdb2b590dc81e",
+  "precision_passed": false,
+  "kernel_time_us": null
+}
