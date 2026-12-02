@@ -7,7 +7,7 @@
 | 更新日期 | 2026-12-02 |
 | tip | `people/yuhongming-2026/StridedSliceGrad_2331/workdir/code` |
 | 探测 | 云/本地 **197 PASS**；A_/D_ 绿 |
-| 云 | `-e` PASS；log 在云机 commit `29c902b`（待 push 到 origin） |
+| 云 | `-e` PASS；log 已由本机归档 push（云贴结果约定） |
 | 平台 | **未交** ← 下一闸 |
 | 下一闸 | 同步 log push → **平台精度试交** → 绿后才性能 |
 

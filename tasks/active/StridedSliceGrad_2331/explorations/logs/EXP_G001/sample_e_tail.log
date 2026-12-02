@@ -1,0 +1,14 @@
+# Tail of successful cloud `bash build.sh -j8 -e` after G001c (5fc2163)
+# Full build log lived on cloud: /tmp/ssg2331_g001/build_e.log (push auth failed)
+[INFO] Build completed successfully!
+[INFO] Running examples...
+Sample data generated.
+[ssg-sample] aclInit device=0
+[ssg-sample] GetWorkspaceSize (IntArray)...
+[ssg-sample] workspaceBytes=0 executor=0xaaaaf9827e80
+[ssg-sample] aclnnStridedSliceGrad...
+[ssg-sample] synchronize...
+[ssg-sample] done
+PASS: y.bin, mismatched=0/240
+PASSED
+[INFO] Example completed successfully!

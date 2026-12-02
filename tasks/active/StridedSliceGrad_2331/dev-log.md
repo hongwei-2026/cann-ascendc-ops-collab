@@ -40,3 +40,9 @@
 - 云 self-test：`cases=197 PASS=197`
 - 云归档 commit `29c902b`（build_e + probe_A/D）；`git push` 鉴权失败
 - 下一闸：把该 commit 弄上 origin；平台精度试交
+
+## 2026-12-02（协作约定：云贴结果 / 本地 push）
+
+- 云机无 GitHub 写权限；约定：人贴终端结果 → AI 落盘 `explorations/logs/` → 本机 push main
+- 已用粘贴归档 EXP_G001：SOURCE.json + sample_e_tail + probe_A/D + selftest_197
+- 云上可：`git fetch origin && git rebase origin/main` 对齐；不必再 push

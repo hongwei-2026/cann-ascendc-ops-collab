@@ -1,0 +1,9 @@
+# Note: captured on cloud BEFORE pull to 197-case matrix (still 71-case tip).
+PASS     D_shrink0 out=[4, 5, 6]
+PASS     D_shrink1 out=[4, 5, 6]
+PASS     D_shrink_last out=[3, 4, 5]
+PASS     D_ellipsis out=[2, 3, 4, 5]
+PASS     D_ellipsis_mid out=[2, 3, 4, 5]
+PASS     D_newaxis out=[4, 5]
+PASS     D_shrink_neg out=[8, 8]
+SUMMARY PASS=7/7

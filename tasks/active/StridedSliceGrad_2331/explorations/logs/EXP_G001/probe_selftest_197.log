@@ -1,0 +1,4 @@
+# cloud after git pull to de20781/e8f1245 tip
+# cwd: people/yuhongming-2026/StridedSliceGrad_2331/workdir/code
+$ python3 tests/ssg_probe_matrix.py --self-test
+self-test cases=197 PASS=197 FAIL=0 ERROR=0

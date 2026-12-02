@@ -1,0 +1,20 @@
+{
+  "exp": "EXP_G001",
+  "task": "StridedSliceGrad_2331",
+  "seat": "yuhongming-2026",
+  "cloud_host": "developer@dfdd97f8c4e84acbaa54982714e4d993",
+  "tip": "people/yuhongming-2026/StridedSliceGrad_2331/workdir/code",
+  "commits": {
+    "g001c_fix": "5fc2163",
+    "probe_197": "e8f1245",
+    "cloud_local_archive_unpushed": "29c902b"
+  },
+  "results": {
+    "compile": "PASS",
+    "sample_e": "PASS: y.bin, mismatched=0/240",
+    "probe_self_test": "cases=197 PASS=197 FAIL=0 ERROR=0",
+    "probe_A_stale71": "SUMMARY PASS=21/21",
+    "probe_D_stale71": "SUMMARY PASS=7/7"
+  },
+  "notes": "Cloud git push auth failed; logs archived from user paste by local agent. Full build_e on cloud was at /tmp/ssg2331_g001/build_e.log."
+}
