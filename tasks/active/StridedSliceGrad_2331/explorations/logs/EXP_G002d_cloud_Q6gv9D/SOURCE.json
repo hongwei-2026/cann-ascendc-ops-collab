@@ -1,0 +1,35 @@
+{
+  "source": "C:/Users/yuhon/.codex/attachments/9ee4d70b-c9f2-4672-b071-aca18b8147cd/Pasted text.txt",
+  "copy": "diagnostic_tail_user_paste.log",
+  "sha256": "152f532d441860d21a1d7fccc51ee1ce4a870ffb4dcb529d41e3965f111ec745",
+  "excerpt": true,
+  "starts_mid_throw_stack": true,
+  "full_archive_cloud": "/tmp/ssg2331_G002d_Q6gv9D/evidence.tar.gz",
+  "full_archive_downloaded": false,
+  "observed": {
+    "gates": 6,
+    "returncodes": [
+      -11,
+      -11,
+      -11,
+      -11,
+      -11,
+      -11
+    ],
+    "last_stages": [
+      "[stage] GetWorkspaceSize Tensor",
+      "[stage] GetWorkspaceSize Tensor",
+      "[stage] GetWorkspaceSize Tensor",
+      "[stage] GetWorkspaceSize Tensor",
+      "[stage] GetWorkspaceSize Tensor",
+      "[stage] GetWorkspaceSize Tensor"
+    ],
+    "fault_helper": "optiling::ReadInts<int>",
+    "fault_pc": "0xffffd86a5f38",
+    "instruction": "ldr w2, [x0]",
+    "x0": "0x12c0c0015040",
+    "crash_stack_for_first_case_only": true,
+    "precision_passed": false,
+    "kernel_time_us": null
+  }
+}

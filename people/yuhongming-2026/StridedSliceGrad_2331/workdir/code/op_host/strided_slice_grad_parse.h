@@ -8,11 +8,16 @@
 
 #include <cstdint>
 
+#ifndef SSG_PARSE_SCOPE
+#define SSG_PARSE_SCOPE
+#endif
+
 namespace ops {
 
 constexpr int64_t kSsgMaxRank = 8;
 
 struct SsgNorm {
+    SSG_PARSE_SCOPE inline SsgNorm() {}
     int64_t rank = 0;
     int64_t outShape[kSsgMaxRank] = {};
     int64_t begin[kSsgMaxRank] = {};
@@ -23,7 +28,7 @@ struct SsgNorm {
     int64_t totalDy = 0;
 };
 
-inline int64_t SsgCeilDiv(int64_t a, int64_t b)
+SSG_PARSE_SCOPE inline int64_t SsgCeilDiv(int64_t a, int64_t b)
 {
     if (b == 0) {
         return 0;
@@ -31,7 +36,7 @@ inline int64_t SsgCeilDiv(int64_t a, int64_t b)
     return (a + b - 1) / b;
 }
 
-inline int64_t SsgClamp(int64_t v, int64_t lo, int64_t hi)
+SSG_PARSE_SCOPE inline int64_t SsgClamp(int64_t v, int64_t lo, int64_t hi)
 {
     if (v < lo) {
         return lo;
@@ -42,7 +47,7 @@ inline int64_t SsgClamp(int64_t v, int64_t lo, int64_t hi)
     return v;
 }
 
-inline bool NormalizeStridedSlice(
+SSG_PARSE_SCOPE inline bool NormalizeStridedSlice(
     const int64_t* shape, int64_t inputRank, const int64_t* beginIn, const int64_t* endIn, const int64_t* stridesIn,
     int64_t numSpecs, int64_t beginMask, int64_t endMask, int64_t ellipsisMask, int64_t newAxisMask,
     int64_t shrinkAxisMask, SsgNorm& out)

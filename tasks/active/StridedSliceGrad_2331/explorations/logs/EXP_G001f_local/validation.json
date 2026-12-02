@@ -1,0 +1,22 @@
+{
+  "kind": "LOCAL_CPU_SOURCE_AND_TOOL_CHECKS_NOT_NPU",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "unit_tests": 32,
+  "targeted_tests": 5,
+  "host_metadata_assertions": 15,
+  "unit_returncode": 0,
+  "cpp_cases": 15091,
+  "cpp_int64_initializations": 15091,
+  "cpp_int32_initializations": 15079,
+  "cpp_fully_mapped": 15080,
+  "cpp_sampled_mapping": 11,
+  "cpp_small_scatter_cases": 15054,
+  "cpp_failures": 0,
+  "reference_failures": 0,
+  "oracle_errors": 0,
+  "cloud_command_syntax_returncode": 0,
+  "cann_compiled": false,
+  "npu_precision_passed": false,
+  "kernel_time_us": null
+}

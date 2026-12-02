@@ -94,3 +94,11 @@
 - 先补登记，再消除旧命令固定 150300 的配对风险：默认从原 runner 的 CMakeCache 解析对应 vendor；显式目录冲突即拒绝，构建记录随归档保留。
 - 当前 13/13 本地工具测试通过；正式 Host/Kernel 与七文件未变。
 - 下一闸执行修订 CLOUD-G002d，回传 RESOLVED_CODE、六例详细错误、loader 绑定和 gdb 栈；不再重复全量构建获取相同汇总。
+
+## 2026-12-02（G002d 取到真实栈 / G001f 修复候选）
+
+- 诊断尾部原样归档：六入口均 GetWorkspaceSize / -11；首例在自定义 ReadInts<int> 对设备地址0x12c0c0015040执行ldr时SIGSEGV。内部JSON throw后仍继续，不能当最终根因。
+- 先登记G001f，再移除Host输入值解引用，设备按真实INT32/INT64读取原始Tensor并运行原归一化；保留Tensor ABI、单核清零/scatter及16MiB workspace。
+- 本地实际kernel头+CPU API桩15,091例无差异；32项工具测试通过（G001f针对性5项、Host15断言）。原Normalize/Map/Clear/Scatter函数体未变；原始和逐例压缩证据均保留。
+- 新G001f七文件候选同源，旧G001e包不动。InferShape要求调用者给定完整已知输出形状；未做CANN/NPU或平台通过声明，无核μs。
+- 下一闸CLOUD-G001f新构建+真实670例，SSG_PROFILE=0；回传完整日志/归档，未绿不开G003。

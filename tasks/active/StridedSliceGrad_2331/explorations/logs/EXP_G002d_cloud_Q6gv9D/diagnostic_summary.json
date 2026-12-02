@@ -1,0 +1,167 @@
+{
+  "mode": "HOST_CRASH_DIAGNOSTIC_ONLY",
+  "precision_passed": false,
+  "kernel_time_us": null,
+  "original_gates": [
+    {
+      "name": "P_public_f32_i32",
+      "status": "RUNTIME_ERROR",
+      "returncode": -11,
+      "last_stage": "[stage] GetWorkspaceSize Tensor",
+      "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0000_P_public_f32_i32"
+    },
+    {
+      "name": "P_public_f32_i64",
+      "status": "RUNTIME_ERROR",
+      "returncode": -11,
+      "last_stage": "[stage] GetWorkspaceSize Tensor",
+      "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0001_P_public_f32_i64"
+    },
+    {
+      "name": "P_public_f16_i32",
+      "status": "RUNTIME_ERROR",
+      "returncode": -11,
+      "last_stage": "[stage] GetWorkspaceSize Tensor",
+      "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0002_P_public_f16_i32"
+    },
+    {
+      "name": "P_public_f16_i64",
+      "status": "RUNTIME_ERROR",
+      "returncode": -11,
+      "last_stage": "[stage] GetWorkspaceSize Tensor",
+      "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0003_P_public_f16_i64"
+    },
+    {
+      "name": "P_public_bf16_i32",
+      "status": "RUNTIME_ERROR",
+      "returncode": -11,
+      "last_stage": "[stage] GetWorkspaceSize Tensor",
+      "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0004_P_public_bf16_i32"
+    },
+    {
+      "name": "P_public_bf16_i64",
+      "status": "RUNTIME_ERROR",
+      "returncode": -11,
+      "last_stage": "[stage] GetWorkspaceSize Tensor",
+      "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0005_P_public_bf16_i64"
+    }
+  ],
+  "steps": {
+    "git_revision": {
+      "command": [
+        "git",
+        "-C",
+        "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code",
+        "rev-parse",
+        "HEAD"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.0048171840608119965
+    },
+    "runner_ldd": {
+      "command": [
+        "ldd",
+        "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.016838689800351858
+    },
+    "runner_dynamic": {
+      "command": [
+        "readelf",
+        "-d",
+        "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.004770724102854729
+    },
+    "vendor_symbols_0": {
+      "command": [
+        "nm",
+        "-a",
+        "-C",
+        "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.008739031851291656
+    },
+    "vendor_symbols_1": {
+      "command": [
+        "nm",
+        "-a",
+        "-C",
+        "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.032863873057067394
+    },
+    "vendor_symbols_2": {
+      "command": [
+        "nm",
+        "-a",
+        "-C",
+        "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.032891292590647936
+    },
+    "vendor_symbols_3": {
+      "command": [
+        "nm",
+        "-a",
+        "-C",
+        "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so"
+      ],
+      "timeout_s": 15,
+      "status": "EXITED",
+      "returncode": 0,
+      "elapsed_s": 0.0329882032237947
+    },
+    "loader_replay": {
+      "command": [
+        "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner",
+        "/tmp/ssg2331_G002d_Q6gv9D/evidence/loader_case",
+        "0"
+      ],
+      "timeout_s": 45,
+      "status": "EXITED",
+      "returncode": -11,
+      "signal": 11,
+      "elapsed_s": 1.4668569159694016
+    },
+    "gdb_backtrace": {
+      "command": [
+        "/usr/bin/gdb",
+        "--batch",
+        "--nx",
+        "--quiet",
+        "--return-child-result",
+        "-x",
+        "/tmp/ssg2331_G002d_Q6gv9D/evidence/backtrace.gdb",
+        "--args",
+        "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner",
+        "/tmp/ssg2331_G002d_Q6gv9D/evidence/gdb_case",
+        "0"
+      ],
+      "timeout_s": 45,
+      "status": "EXITED",
+      "returncode": 255,
+      "elapsed_s": 12.885984695982188
+    }
+  },
+  "crash_stack_observed": true,
+  "cxx_throw_stack_observed": true,
+  "note": "A completed replay or debugger exit code is not an NPU precision pass. No root cause inferred."
+}

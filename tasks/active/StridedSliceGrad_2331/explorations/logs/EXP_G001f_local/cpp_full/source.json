@@ -1,0 +1,15 @@
+{
+  "seed": 2331,
+  "sources": {
+    "op_host\\strided_slice_grad_parse.h": "5034566f196cbdad44e52b5b1f5c1bc63927d5ff0b578e6ccf10a4cace71fc3f",
+    "op_host\\strided_slice_grad_tiling.cpp": "e5a592302aa4a93a97142ba4e4ff0ecf4b1b271b0d4f345e02f10cc3db41ce4e",
+    "op_kernel\\strided_slice_grad.h": "a8892131fc263ecc577d4284d0d9907289fa5211a34227d276fa2578c85e0ac2",
+    "op_kernel\\strided_slice_grad_tiling_data.h": "fc34ea0dcc89f86928e840ea97de2af98d7c81cd4e8459d1df4f901ca820cc77",
+    "samples\\reference.py": "ddf977baad2de21ceeba4bb037a25566909e71c11d6a71f3f517821102f2c972",
+    "tests\\ssg_probe_matrix.py": "635ae932b77d0c1b16fb3f0912dd240986f1e2afe14f221636adf53cd8176c4a",
+    "tests\\ssg_cloud_probe.py": "bfdc0138efef0a011fbedc3dcbcb465fd6ee44e8c17f25288a2dba152cbc2502",
+    "tests\\ssg_g001f_cpu_harness.cpp": "aff0056ac72900cad9f1aa6a6c5d848e25d4d5163cf6a389aac8cebf0cc9e535",
+    "tests\\cpu_stubs\\kernel_operator.h": "82ec7dc0236ec325afe7a155f4092a0eb4571cb68bb897a34ae547f0d6411f5e"
+  },
+  "scope": "CPU API stubs: actual kernel Init, both index widths, normalization/map, small clear/scatter; independent NumPy; no NPU"
+}

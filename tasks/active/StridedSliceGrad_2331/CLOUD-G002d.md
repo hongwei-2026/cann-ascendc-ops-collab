@@ -1,5 +1,7 @@
 # G002d — 复用 G002c 失败现场，定位 Tensor Host 崩溃
 
+已取得首例最终故障栈，见 `explorations/EXP_G002d_cloud_Q6gv9D.md`。当前下一步改用 `CLOUD-G001f.md` 测修复候选；以下保留原取证复现步骤。
+
 G002c 的真实结果是：CANN 构建成功、Tensor runner 编译链接成功；6 个公开交叉入口 RUNTIME_ERROR，132 例 BLOCKED。旧样例明确在 GetWorkspaceSize 阶段 SIGSEGV。六例各自的信号和阶段尚未回传，不能认定原因相同。
 
 本次只读取旧日志并重放首例，不重新编译/安装算子，不跑性能，不更改 G001e 七文件。取证脚本只用 Python 标准库；gdb 不存在会明确记录 UNAVAILABLE，不安装依赖。

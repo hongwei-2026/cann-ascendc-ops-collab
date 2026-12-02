@@ -22,6 +22,7 @@ CODE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(CODE / "samples"))
 import reference
 import ssg_probe_matrix
+import ssg_cloud_probe
 
 MASKS = ("begin_mask", "end_mask", "ellipsis_mask", "new_axis_mask", "shrink_axis_mask")
 
@@ -101,79 +102,15 @@ def random_cases(seed, count):
     return rows
 
 
-def function_body(source, signature):
-    start = source.index(signature)
-    brace = source.index("{", start)
-    depth = 1
-    end = brace + 1
-    while depth:
-        depth += (source[end] == "{") - (source[end] == "}")
-        end += 1
-    return source[brace:end]
-
-
 def build_harness(output, compiler):
-    kernel = (CODE / "op_kernel/strided_slice_grad.h").read_text(encoding="utf-8")
-    tiling = (CODE / "op_host/strided_slice_grad_tiling.cpp").read_text(encoding="utf-8")
-    map_body = function_body(kernel, "StridedSliceGrad<T>::MapDyToY(int64_t dyIndex) const")
-    packing = tiling[tiling.index("    tiling->rank = norm.rank;"):
-                    tiling.index("    const auto* dyDesc = context->GetInputDesc(kInDy);")]
-    source = r'''
-#include <cstdint>
-#include <iostream>
-#include <vector>
-#include "strided_slice_grad_parse.h"
-#include "strided_slice_grad_tiling_data.h"
-constexpr int64_t kUbElems = 2048;
-struct MapState {
-    int64_t rank_ = 0;
-    int64_t outStride_[8]{}, begin_[8]{}, stride_[8]{}, selStride_[8]{}, isShrink_[8]{};
-    int64_t MapDyToY(int64_t dyIndex) const;
-};
-int64_t MapState::MapDyToY(int64_t dyIndex) const
-''' + map_body + r'''
-int main() {
-    int64_t id, rank, specs, bm, em, ell, na, sh;
-    while (std::cin >> id >> rank >> specs >> bm >> em >> ell >> na >> sh) {
-        int64_t shape[8]{}, begin[8]{}, end[8]{}, strides[8]{};
-        for (int64_t i=0;i<rank;++i) std::cin >> shape[i];
-        for (int64_t i=0;i<specs;++i) std::cin >> begin[i];
-        for (int64_t i=0;i<specs;++i) std::cin >> end[i];
-        for (int64_t i=0;i<specs;++i) std::cin >> strides[i];
-        if (!std::cin) return 3;
-        ops::SsgNorm norm;
-        if (!ops::NormalizeStridedSlice(shape,rank,begin,end,strides,specs,bm,em,ell,na,sh,norm)) {
-            std::cout << "CASE " << id << " 0\n";
-            continue;
-        }
-        StridedSliceGradTilingData data;
-        auto* tiling = &data;
-''' + packing + r'''
-        MapState state;
-        state.rank_ = data.rank;
-        for (int i=0;i<8;++i) {
-            state.outStride_[i]=data.outStride[i]; state.begin_[i]=data.begin[i];
-            state.stride_[i]=data.stride[i]; state.selStride_[i]=data.selStride[i];
-            state.isShrink_[i]=data.isShrink[i];
-        }
-        std::vector<int64_t> samples;
-        if (norm.totalDy <= 4096) {
-            for (int64_t i=0;i<norm.totalDy;++i) samples.push_back(i);
-        } else {
-            for (int64_t i=0;i<65;++i) samples.push_back(i*(norm.totalDy-1)/64);
-        }
-        std::cout << "CASE " << id << " 1 " << data.rank << ' ' << data.totalY << ' '
-                  << data.totalDy << ' ' << samples.size();
-        for (auto i:samples) std::cout << ' ' << i << ' ' << state.MapDyToY(i);
-        std::cout << '\n';
-    }
-}
-'''
+    # Compile the actual production kernel header against explicitly CPU-only API stubs.
+    source = (CODE / "tests/ssg_g001f_cpu_harness.cpp").read_text(encoding="utf-8")
     harness = output / "harness.cpp"
     harness.write_text(source, encoding="utf-8")
     exe = output / ("harness.exe" if sys.platform == "win32" else "harness")
     command = [compiler, "-std=c++17", "-O2", "-Wall", "-Wextra", str(harness),
-               "-I" + str(CODE / "op_host"), "-I" + str(CODE / "op_kernel"), "-o", str(exe)]
+               "-I" + str(CODE / "tests/cpu_stubs"), "-I" + str(CODE / "op_host"),
+               "-I" + str(CODE / "op_kernel"), "-o", str(exe)]
     result = subprocess.run(command, capture_output=True, text=True, encoding="utf-8", errors="replace")
     (output / "compile.log").write_text(json.dumps(command, ensure_ascii=False) + "\n" + result.stdout
                                        + result.stderr + f"\nreturncode={result.returncode}\n", encoding="utf-8")
@@ -193,14 +130,15 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     sources = [CODE / p for p in ("op_host/strided_slice_grad_parse.h",
                 "op_host/strided_slice_grad_tiling.cpp", "op_kernel/strided_slice_grad.h",
-                "op_kernel/strided_slice_grad_tiling_data.h", "samples/reference.py", "tests/ssg_probe_matrix.py")]
+                "op_kernel/strided_slice_grad_tiling_data.h", "samples/reference.py", "tests/ssg_probe_matrix.py",
+                "tests/ssg_cloud_probe.py", "tests/ssg_g001f_cpu_harness.cpp", "tests/cpu_stubs/kernel_operator.h")]
     provenance = {str(p.relative_to(CODE)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sources}
     (args.output / "source.json").write_text(json.dumps(dict(seed=args.seed, sources=provenance,
-        scope="CPU compiled production normalization/map; independent NumPy indexing; no NPU timing"),
+        scope="CPU API stubs: actual kernel Init, both index widths, normalization/map, small clear/scatter; independent NumPy; no NPU"),
         ensure_ascii=False, indent=2), encoding="utf-8")
     exe = build_harness(args.output, args.compiler)
     groups = [("legacy", ssg_probe_matrix.cases()), ("boundary", boundary_cases()),
-              ("random", random_cases(args.seed, args.random))]
+              ("random", random_cases(args.seed, args.random)), ("cloud_matrix", ssg_cloud_probe.cases("full"))]
     rows, request, oracle_errors = [], [], []
     for group, cases in groups:
         for case in cases:
@@ -217,6 +155,7 @@ def main():
             fields = [len(rows)-1, len(case["shape"]), len(case["begin"])]
             fields += [case[k] for k in MASKS]
             fields += case["shape"] + case["begin"] + case["end"] + case["strides"]
+            fields += [row["oracle_count"]]
             request.append(" ".join(map(str, fields)))
     result = subprocess.run([str(exe)], input="\n".join(request)+"\n", capture_output=True, text=True)
     (args.output / "cpp_stdout.log").write_text(result.stdout, encoding="utf-8")

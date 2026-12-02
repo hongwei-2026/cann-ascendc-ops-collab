@@ -9,9 +9,10 @@
 | G001c_R | 2026-12-02 | yuhongming-2026 | 平台精度 | G001c+ValueDepend 冻结上传 | 七文件上传 | 1 天 | 点1 Runtime Error / std::bad_alloc | **废弃（包）** | ValueDepend 与平台 Tensor 样例冲突；见 EXP_G001d |
 | G001d | 2026-12-02 | yuhongming-2026 | 平台精度 | 去 ValueDepend，aclnn 保持 Tensor 契约即可消 bad_alloc | 改 def；样例回 Tensor；刷新上传包 | 0.5 天 | 重传后仍点1 RE | **部分采纳** | 消 ValueDepend 错配；RE 仍在 |
 | G001e | 2026-12-02 | yuhongming-2026 | 平台精度 | InferShape 填 -1 致 ACLNN bad_alloc；依赖面过大 | InferShape 禁 -1、仅依赖 shape；workspace 16MB | 0.5 天 | 平台重传结果待归档；本地包 26/26；6aa8678 云 Tensor 样例仍 GetWorkspaceSize SIGSEGV | 当前补丁未消云崩溃；根因假设未证实 | EXP_G001e / EXP_G002b / EXP_G002c_cloud_20261202 |
+| G001f | 2026-12-02 | yuhongming-2026 | Tensor Host 修复 | 首例取栈证实 Host ReadInts<int> 对设备输入数据执行 ldr 导致 SIGSEGV | Host 仅形状/属性；设备读原始 INT32/INT64 索引并执行原 Normalize；保留单核 scatter / Tensor ABI | 本会话补丁与本地验证 | CPU实际源码15,091例无差异；5项针对性工具检查通过，Host桩15断言；新七文件候选同源 | 候选完成，CANN/设备/平台精度待测；不是 G003 | EXP_G001f / CLOUD-G001f |
 | G002b | 2026-12-02 | yuhongming-2026 | 独立探测 | 旧 197 例只执行 Python golden，不能证实 C++ Host/Kernel 语义 | 编译现有归一化与实际 MapDyToY 函数体，对比原始 NumPy 索引；修 golden 两个已复现错误 | 本会话 | C++ 14,421 例无差异；golden ERROR 1,784→0；旧 self-test 197/197；NPU μs 未取到 | 采纳（CPU 对拍与 golden 修复）；设备/平台待测 | EXP_G002b_cpp_oracle；修前失败全文保留 |
 | G002c | 2026-12-02 | yuhongming-2026 | 云设备探测工具 | CPU 映射对拍未覆盖 Tensor ACLNN、真实 dtype、空/标量、GM 边界与连续性 | 新增真实 ACLNN runner、独立 golden、逐例隔离、guard 与完整日志；精度绿后可选 msprof 采时 | 本会话交付代码/命令 | 670 例本地准备、14 工具测试通过；6aa8678 两轮 CANN/runner 编译 PASS；每轮 smoke 6 RUNTIME_ERROR / 132 BLOCKED | 真实 Tensor 入口未通；未取得设备精度或核时间 | EXP_G002c_cloud_20261202；两轮原文分存；云 evidence 路径已复用 |
-| G002d | 2026-12-02 | yuhongming-2026 | Host 崩溃取证 | 需用调用栈/绑定证据区分库冲突与 Host 内部错误；当前不可选定根因 | 归档两轮云输出；取六例详情、生成源、loader 绑定及 gdb 栈；自动按 runner CMakeCache 配对 | 本会话工具交付 | 本地 13/13 工具测试通过；新附件仍是 G002c 重跑（152154），没有云诊断栈 | 工具交付，云根因未定；不恢复 ValueDepend，不开 G003 | AI_SESSION_G002d / CLOUD-G002d / EXP_G002d_host_diagnostic |
+| G002d | 2026-12-02 | yuhongming-2026 | Host 崩溃取证 | 需用调用栈/绑定证据区分库冲突与 Host 内部错误 | 自动配对；取六例结果、库与 gdb 栈 | 本会话工具交付 | 六例 GetWorkspaceSize / -11；首例自定义 ReadInts<int> 的 ldr 读取设备地址 SIGSEGV；诊断尾部已归档 | 取栈完成，首例故障点已定位；转 G001f | EXP_G002d_cloud_Q6gv9D；完整tar仍在云端 |
 | G003 | 待开 | yuhongming-2026 | 性能 | 精度绿后多核清零/连续尾轴拷 | path-ledger+DEC 后再改 | — | | 禁提前开 | 见 02-perf-gate |
 
 ## 废弃清单

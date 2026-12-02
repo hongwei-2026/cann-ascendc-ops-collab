@@ -1,5 +1,12 @@
 # SUMMARY — StridedSliceGrad_2331
 
+## 最新：G002d 已取栈，G001f 修复候选待云验证
+
+- 六入口的原始返回码均 -11，最后阶段均 GetWorkspaceSize；首例最终栈明确位于自定义 ReadInts<int> 的 `ldr w2,[x0]`，x0=设备输入地址0x12c0c0015040。API/tiling来自对应152154构建，前面的内部JSON throw不能当最终根因。
+- G001f 改为 Host 仅形状/属性，设备读取原始 INT32/INT64 Tensor 并执行原 Normalize，保持单核清零/scatter和Tensor契约。原算法函数体哈希逐一核对未变，只有设备注解及参数装载位置变化。
+- 实际 kernel 头在 CPU API 桩下对拍15,091例，无映射差异；15,080例全部坐标、11例抽65坐标；15,054例另执行小规模CPU清零/scatter/guard。32项本地工具测试通过，其中5项针对G001f。均不替代 CANN/NPU 精度。
+- 下一闸 CLOUD-G001f，新构建及真实670例，关闭性能。新七文件候选G001f与旧G001e分存；无已知输出形状的GE动态推导不在本候选支持范围，平台结果仍待实测。
+
 ## 2026-12-02 真实云结果补充（G002c / G002d）
 
 - 6aa8678：CANN 9.1.0 正式构建和真实 Tensor runner 编译成功；旧样例 GetWorkspaceSize SIGSEGV；6 个公开 dtype/index 入口 RUNTIME_ERROR，132 BLOCKED。后者未执行，不能作语义通过或失败判断。
@@ -18,8 +25,8 @@
 
 1. **功能**：把 `dy` 按 StridedSlice 规则散射回 `shape` 尺寸的零张量（TF 语义）。
 2. **dtype（本题模板+样例）**：索引 INT32/INT64；值域 FP16/FP32/BF16。
-3. **Host 职责**：读 shape/begin/end/strides 常量 + 五 mask → 每维 `begin/stride/size/isShrink`；InferShape 输出 = shape 张量值。
-4. **Kernel 基线（G001）**：单核清零 + 标量 scatter；正确优先，性能后续多核/连续拷。
+3. **Host 职责（G001f 候选）**：只读取输入/输出形状元数据、索引位宽和五 mask；InferShape 保留调用者给定的完整已知输出形状。不得解引用设备Tensor值。
+4. **Kernel 基线（G001f 候选）**：按位宽读取原始四个索引Tensor，原Normalize与MapDyToY，再单核清零+标量scatter；正确性修复，未开性能。
 5. **对标**：ops-math arch35 有 NDDMA/SIMT，**不能**直接用于 910B 赛题包。
 
 ## P0 / P1 / P2

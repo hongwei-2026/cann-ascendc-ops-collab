@@ -1,0 +1,26 @@
+{
+  "int64_t SsgCeilDiv(": {
+    "body_unchanged": true,
+    "sha256": "33020c2dfe619741187f679ab6000db84f221cfaf9800dc4ba6129aaffaeb054"
+  },
+  "int64_t SsgClamp(": {
+    "body_unchanged": true,
+    "sha256": "3901fdbf1650d891db5ae86de605579382227006e151d01d49141e613a6cab0a"
+  },
+  "bool NormalizeStridedSlice(": {
+    "body_unchanged": true,
+    "sha256": "f24695adb8b8f5d4180a5ca77248644671ce796f2ce175543a85df3b835e184c"
+  },
+  "StridedSliceGrad<T>::MapDyToY(": {
+    "body_unchanged": true,
+    "sha256": "323ec82150c553b1467a10a05a68b9131c76d8c3db26e5f65386e2828b99b528"
+  },
+  "StridedSliceGrad<T>::ClearY(": {
+    "body_unchanged": true,
+    "sha256": "bbc69ad565b47b572c75a9dbd6ab8af75e2eee900c001f8b3ed68a11e9d038f7"
+  },
+  "StridedSliceGrad<T>::ScatterDy(": {
+    "body_unchanged": true,
+    "sha256": "3f573d978142b0036d03978ef3ffd3799dd4efcf2a67912440611e98d338197d"
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "path": "cpp_initial\\results.json",
+    "archive": "cpp_initial\\results.json.gz",
+    "sha256": "0d5392d7998f6846975dc03ceca735a7ec3a8dedf42a2ecc5229adbb13882c7b",
+    "bytes": 3596425,
+    "compressed_bytes": 58051
+  },
+  {
+    "path": "cpp_initial\\cpp_stdout.log",
+    "archive": "cpp_initial\\cpp_stdout.log.gz",
+    "sha256": "d3531c2fde1670e3ef94c28a45f2ab0f9bb607e5393584f04ec593d677c31481",
+    "bytes": 1004645,
+    "compressed_bytes": 83753
+  },
+  {
+    "path": "cpp_full\\results.json",
+    "archive": "cpp_full\\results.json.gz",
+    "sha256": "404140d00473c084f32f2523fabaa98d818e2710fb92fba73137ba03ace041b1",
+    "bytes": 12521867,
+    "compressed_bytes": 420045
+  },
+  {
+    "path": "cpp_full\\cpp_stdout.log",
+    "archive": "cpp_full\\cpp_stdout.log.gz",
+    "sha256": "cb44ada9570d0166c27f7294b59ef6708cc3b2930ff27a398264a735863793a4",
+    "bytes": 1343332,
+    "compressed_bytes": 165739
+  },
+  {
+    "path": "cpp_final\\results.json",
+    "archive": "cpp_final\\results.json.gz",
+    "sha256": "404140d00473c084f32f2523fabaa98d818e2710fb92fba73137ba03ace041b1",
+    "bytes": 12521867,
+    "compressed_bytes": 420045
+  },
+  {
+    "path": "cpp_final\\cpp_stdout.log",
+    "archive": "cpp_final\\cpp_stdout.log.gz",
+    "sha256": "cb44ada9570d0166c27f7294b59ef6708cc3b2930ff27a398264a735863793a4",
+    "bytes": 1343332,
+    "compressed_bytes": 165739
+  },
+  {
+    "path": "cpp_final_normalized\\results.json",
+    "archive": "cpp_final_normalized\\results.json.gz",
+    "sha256": "404140d00473c084f32f2523fabaa98d818e2710fb92fba73137ba03ace041b1",
+    "bytes": 12521867,
+    "compressed_bytes": 420045
+  },
+  {
+    "path": "cpp_final_normalized\\cpp_stdout.log",
+    "archive": "cpp_final_normalized\\cpp_stdout.log.gz",
+    "sha256": "cb44ada9570d0166c27f7294b59ef6708cc3b2930ff27a398264a735863793a4",
+    "bytes": 1343332,
+    "compressed_bytes": 165739
+  }
+]

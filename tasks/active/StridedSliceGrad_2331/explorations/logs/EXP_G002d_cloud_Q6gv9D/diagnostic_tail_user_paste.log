@@ -1,0 +1,841 @@
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff75e6da0 in void ascend_nlohmann::json_abi_v3_11_3::detail::from_json<ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>, unsigned int, 0>(ascend_nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::string, bool, long, unsigned long, double, std::allocator, ascend_nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, unsigned int&) () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76817b8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff7683dfc in NnopbaseCollecterReadDynamicKernelOpInfoConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff7684b20 in NnopbaseCollecterGetDynamicKernelPathAndReadConfig () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff7687cb8 in NnopbaseCollecterWork () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763eca4 in NnopbaseInit () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7643278 in NnopbaseCreateExecutorSpace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4e3b8 in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff766de24 in NnopbaseReadKernelJsonFile () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff76984cc in NnopbaseKernelRegister () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff76a3168 in NnopbaseExecutorTilingAndUpdateBinInfo () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff76a4a8c in NnopbaseExecutorMatchCache () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff76a4ffc in NnopbaseExecutorRunForWorkspace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763f530 in NnopbaseRunForWorkspace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7f4eb8c in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#8  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#9  0x0000aaaaaaaa6eb4 in main ()
+
+SSG_CXX_THROW_BACKTRACE
+#0  0x0000fffff71f63dc in __cxa_throw () from /lib/aarch64-linux-gnu/libstdc++.so.6
+#1  0x0000fffff76679a4 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#2  0x0000fffff766dcc0 in NnopbaseReadKernelJsonFile () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#3  0x0000fffff76984cc in NnopbaseKernelRegister () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff76a3168 in NnopbaseExecutorTilingAndUpdateBinInfo () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff76a4a8c in NnopbaseExecutorMatchCache () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff76a4ffc in NnopbaseExecutorRunForWorkspace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff763f530 in NnopbaseRunForWorkspace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#8  0x0000fffff7f4eb8c in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#9  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#10 0x0000aaaaaaaa6eb4 in main ()
+
+Thread 1 "ssg_npu_runner" received signal SIGSEGV, Segmentation fault.
+0x0000ffffd86a5f38 in bool optiling::ReadInts<int>(gert::Tensor const*, long*, long, long&) () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+
+SSG_STOP_BACKTRACE
+
+Thread 9 (Thread 0xffffd15e2e60 (LWP 7748)):
+#0  futex_abstimed_wait_cancelable (private=0, abstime=0x0, clockid=0, expected=0, futex_word=0xaaaaab29ab78) at ../sysdeps/nptl/futex-internal.h:320
+#1  do_futex_wait (sem=sem@entry=0xaaaaab29ab78, abstime=0x0, clockid=0) at sem_waitcommon.c:112
+#2  0x0000fffff6f8239c in __new_sem_wait_slow (sem=0xaaaaab29ab78, abstime=0x0, clockid=0) at sem_waitcommon.c:184
+#3  0x0000fffff61bc5e0 in mmSemWait () from /home/developer/Ascend/cann-9.1.0/lib64/libmmpa.so
+#4  0x0000ffffd9818380 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#5  0x0000ffffd97c29d8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#6  0x0000fffff6f78624 in start_thread (arg=0xffffd97c2978) at pthread_create.c:477
+#7  0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 8 (Thread 0xffffd1de3e60 (LWP 7747)):
+#0  ioctl () at ../sysdeps/unix/sysv/linux/aarch64/ioctl.S:25
+#1  0x0000fffff5d8f760 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#2  0x0000fffff5d90308 in DmsIoctl () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#3  0x0000fffff5d9147c in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#4  0x0000fffff5d95b30 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#5  0x0000fffff5d96014 in halReadFaultEvent () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#6  0x0000ffffd9a311bc in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#7  0x0000ffffd97a4ff0 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#8  0x0000ffffd97a54c0 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#9  0x0000ffffd97c29d8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#10 0x0000fffff6f78624 in start_thread (arg=0xffffd97c2978) at pthread_create.c:477
+#11 0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 7 (Thread 0xffffd25e4e60 (LWP 7746)):
+#0  0x0000fffff704060c in __GI___clock_nanosleep (clock_id=<optimized out>, clock_id@entry=0, flags=flags@entry=0, req=req@entry=0xffffd25e4428, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:78
+#1  0x0000fffff7045f94 in __GI___nanosleep (requested_time=requested_time@entry=0xffffd25e4428, remaining=remaining@entry=0x0) at nanosleep.c:27
+#2  0x0000fffff706d090 in usleep (useconds=<optimized out>) at ../sysdeps/posix/usleep.c:32
+#3  0x0000fffff61bfe50 in mmSleep () from /home/developer/Ascend/cann-9.1.0/lib64/libmmpa.so
+#4  0x0000ffffd9822a88 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#5  0x0000ffffd97c29d8 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+#6  0x0000fffff6f78624 in start_thread (arg=0xffffd97c2978) at pthread_create.c:477
+#7  0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 6 (Thread 0xffffd3fe6e60 (LWP 7745)):
+#0  ioctl () at ../sysdeps/unix/sysv/linux/aarch64/ioctl.S:25
+#1  0x0000fffff5dca684 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#2  0x0000fffff5dcad84 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#3  0x0000fffff5dcbdb4 in HdcPcieRecvPeek () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#4  0x0000fffff5dc1f28 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#5  0x0000fffff5dc23ec in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#6  0x0000fffff5dc5e8c in halHdcRecvEx () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#7  0x0000fffff5dc6078 in halHdcRecv () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#8  0x0000fffff43f36e4 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#9  0x0000fffff43edbe0 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#10 0x0000fffff43efa48 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#11 0x0000fffff43ec538 in AdxRecvMsg () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#12 0x0000fffff43eb5ac in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#13 0x0000fffff43e9b94 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#14 0x0000fffff6f78624 in start_thread (arg=0xfffff43e992c) at pthread_create.c:477
+#15 0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 5 (Thread 0xffffd8f56e60 (LWP 7744)):
+#0  ioctl () at ../sysdeps/unix/sysv/linux/aarch64/ioctl.S:25
+#1  0x0000fffff5dca684 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#2  0x0000fffff5dcad84 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#3  0x0000fffff5dcbdb4 in HdcPcieRecvPeek () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#4  0x0000fffff5dc1f28 in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#5  0x0000fffff5dc23ec in ?? () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#6  0x0000fffff5dc5e8c in halHdcRecvEx () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#7  0x0000fffff5dc6078 in halHdcRecv () from /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+#8  0x0000fffff57f2140 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libunified_dlog.so
+#9  0x0000fffff57ed010 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libunified_dlog.so
+#10 0x0000fffff6f78624 in start_thread (arg=0xfffff57ecd48) at pthread_create.c:477
+#11 0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 4 (Thread 0xfffff2f33e60 (LWP 7743)):
+#0  0x0000fffff704060c in __GI___clock_nanosleep (clock_id=<optimized out>, clock_id@entry=0, flags=flags@entry=0, req=req@entry=0xfffff2f335e8, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:78
+#1  0x0000fffff7045f94 in __GI___nanosleep (requested_time=requested_time@entry=0xfffff2f335e8, remaining=remaining@entry=0x0) at nanosleep.c:27
+#2  0x0000fffff706d090 in usleep (useconds=<optimized out>) at ../sysdeps/posix/usleep.c:32
+#3  0x0000fffff57ec57c in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libunified_dlog.so
+#4  0x0000fffff57ee0e0 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libunified_dlog.so
+#5  0x0000fffff6f78624 in start_thread (arg=0xfffff57ee01c) at pthread_create.c:477
+#6  0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 3 (Thread 0xfffff3764e60 (LWP 7742)):
+#0  0x0000fffff704060c in __GI___clock_nanosleep (clock_id=<optimized out>, clock_id@entry=0, flags=flags@entry=0, req=req@entry=0xfffff37645c8, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:78
+#1  0x0000fffff7045f94 in __GI___nanosleep (requested_time=requested_time@entry=0xfffff37645c8, remaining=remaining@entry=0x0) at nanosleep.c:27
+#2  0x0000fffff706d090 in usleep (useconds=<optimized out>) at ../sysdeps/posix/usleep.c:32
+#3  0x0000fffff4defa6c in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_watchdog.so
+#4  0x0000fffff6f78624 in start_thread (arg=0xfffff4def8d8) at pthread_create.c:477
+#5  0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 2 (Thread 0xfffff3f65e60 (LWP 7741)):
+#0  0x0000fffff704060c in __GI___clock_nanosleep (clock_id=<optimized out>, clock_id@entry=0, flags=flags@entry=0, req=req@entry=0xfffff3f655f8, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:78
+#1  0x0000fffff7045f94 in __GI___nanosleep (requested_time=requested_time@entry=0xfffff3f655f8, remaining=remaining@entry=0x0) at nanosleep.c:27
+#2  0x0000fffff706d090 in usleep (useconds=<optimized out>) at ../sysdeps/posix/usleep.c:32
+#3  0x0000fffff43e4c98 in ?? () from /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+#4  0x0000fffff6f78624 in start_thread (arg=0xfffff43e4c2c) at pthread_create.c:477
+#5  0x0000fffff707366c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone.S:78
+
+Thread 1 (Thread 0xfffff43ae020 (LWP 7738)):
+#0  0x0000ffffd86a5f38 in bool optiling::ReadInts<int>(gert::Tensor const*, long*, long, long&) () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+#1  0x0000ffffd86a3ee8 in optiling::ReadIndexTensor(gert::TilingContext*, long, long*, long, long&) () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+#2  0x0000ffffd86a44b8 in optiling::StridedSliceGradTilingFunc(gert::TilingContext*) () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+#3  0x0000fffff76a35a8 in NnopbaseExecutorTilingAndUpdateBinInfo () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#4  0x0000fffff76a4a8c in NnopbaseExecutorMatchCache () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#5  0x0000fffff76a4ffc in NnopbaseExecutorRunForWorkspace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#6  0x0000fffff763f530 in NnopbaseRunForWorkspace () from /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+#7  0x0000fffff7f4eb8c in aclnnStridedSliceGradGetWorkspaceSize () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+#8  0x0000aaaaaaaa6798 in (anonymous namespace)::Run(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) ()
+#9  0x0000aaaaaaaa6eb4 in main ()
+From                To                  Syms Read   Shared Object Library
+0x0000fffff7fcd0c0  0x0000fffff7fe5648  Yes         /lib/ld-linux-aarch64.so.1
+0x0000fffff7f70360  0x0000fffff7faa400  Yes (*)     /lib/aarch64-linux-gnu/libgomp.so.1
+0x0000fffff7f4e110  0x0000fffff7f50ca0  Yes (*)     /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+0x0000fffff7eff6e0  0x0000fffff7f2032c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libascendcl.so
+0x0000fffff746bc30  0x0000fffff77499c0  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libnnopbase.so
+0x0000fffff73d3f50  0x0000fffff73d4d8c  Yes         /lib/aarch64-linux-gnu/libdl.so.2
+0x0000fffff71ec000  0x0000fffff732255c  Yes (*)     /lib/aarch64-linux-gnu/libstdc++.so.6
+0x0000fffff7118480  0x0000fffff71303e8  Yes (*)     /lib/aarch64-linux-gnu/libgcc_s.so.1
+0x0000fffff6fc2900  0x0000fffff70b23c0  Yes         /lib/aarch64-linux-gnu/libc.so.6
+0x0000fffff6f76ad0  0x0000fffff6f86990  Yes         /lib/aarch64-linux-gnu/libpthread.so.0
+0x0000fffff6f45b60  0x0000fffff6f52ea4  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libmsprofiler.so
+0x0000fffff6dd06d0  0x0000fffff6e63730  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libascend_dump.so
+0x0000fffff6ce2af0  0x0000fffff6d305a8  Yes         /lib/aarch64-linux-gnu/libm.so.6
+0x0000fffff6c6c990  0x0000fffff6ca2664  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libexe_graph.so
+0x0000fffff6c489c0  0x0000fffff6c4e304  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libacl_rt.so
+0x0000fffff68d7cb0  0x0000fffff6b77748  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libregister.so
+0x0000fffff67f9810  0x0000fffff67f9a58  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libdummy_tls.so
+0x0000fffff6713fd0  0x0000fffff67b4b00  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libruntime.so
+0x0000fffff6644170  0x0000fffff66cb11c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libopp_registry.so
+0x0000fffff643e7c0  0x0000fffff65a7f08  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libgraph.so
+0x0000fffff62f7740  0x0000fffff63a730c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libmetadef.so
+0x0000fffff62aba20  0x0000fffff62b8384  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libc_sec.so
+0x0000fffff6271dd0  0x0000fffff628a2c4  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libprofapi.so
+0x0000fffff621f190  0x0000fffff62481ac  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/liberror_manager.so
+0x0000fffff61da750  0x0000fffff61e71f8  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libascendalog.so
+0x0000fffff61bc340  0x0000fffff61c03b8  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libmmpa.so
+0x0000fffff5d542c0  0x0000fffff5e78cd0  Yes (*)     /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+0x0000fffff58d5800  0x0000fffff5b76984  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libascend_protobuf.so.3.13.0.0
+0x0000fffff57e7360  0x0000fffff57f36c4  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libunified_dlog.so
+0x0000fffff57cdf00  0x0000fffff57d1144  Yes         /lib/aarch64-linux-gnu/librt.so.1
+0x0000fffff56d5a80  0x0000fffff5777d3c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libacl_rt_impl.so
+0x0000fffff5652520  0x0000fffff568767c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libplatform.so
+0x0000fffff55dfcb0  0x0000fffff5606ce0  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libruntime_common.so
+0x0000fffff4fdbf70  0x0000fffff54518f8  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libgraph_base.so
+0x0000fffff4deee30  0x0000fffff4df0ab0  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libascend_watchdog.so
+0x0000fffff43db8c0  0x0000fffff43fa960  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libascend_trace.so
+0x0000fffff4385450  0x0000fffff438bc7c  Yes         /lib/aarch64-linux-gnu/libnss_files.so.2
+0x0000ffffd9cc9490  0x0000ffffd9e1e3c4  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libprofimpl.so
+0x0000ffffd9591d20  0x0000ffffd9a53344  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libruntime_v100.so
+0x0000ffffd951a9c0  0x0000ffffd952801c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libxpu_tprt.so
+0x0000ffffd8fe3de0  0x0000ffffd925345c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libtsdclient.so
+0x0000ffffd868c8c0  0x0000ffffd86c634c  Yes (*)     /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+0x0000ffffd86116d0  0x0000ffffd86496bc  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/vendors/p_relu_grad_update_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+0x0000ffffd8378740  0x0000ffffd84f8cc0  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_oam.so
+0x0000ffffd821f020  0x0000ffffd82fe71c  Yes (*)     /home/developer/Ascend/cann-9.1.0/lib64/libops_base.so
+0x0000ffffb9baa310  0x0000ffffbb1fbf44  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_legacy.so
+0x0000ffffd08bb8d0  0x0000ffffd0cad6ac  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_math.so
+0x0000ffffb73d1560  0x0000ffffb86e61ec  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_transformer.so
+0x0000ffffd035d5d0  0x0000ffffd0667638  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_comm_legacy.so
+0x0000ffffc3d89940  0x0000ffffc3f2b34c  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_cv.so
+0x0000ffffb55876d0  0x0000ffffb67b0454  Yes (*)     /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_nn.so
+(*): Shared library is missing debugging information.
+process 7738
+Mapped address spaces:
+
+          Start Addr           End Addr       Size     Offset objfile
+       0x70000000000      0x80000000000 0x10000000000        0x0 /dev/davinci_manager
+       0xe0000000000      0xe0000001000     0x1000        0x0 
+       0xe0000040000      0xe0000041000     0x1000        0x0 
+       0xe0000080000      0xe0000081000     0x1000        0x0 
+       0xe00000c0000      0xe00000c1000     0x1000        0x0 
+       0xe0000100000      0xe0000101000     0x1000        0x0 
+       0xe0000140000      0xe0000141000     0x1000        0x0 
+       0xe0000180000      0xe0000181000     0x1000        0x0 
+       0xe00001c0000      0xe00001c1000     0x1000        0x0 
+       0xe0000200000      0xe0000201000     0x1000        0x0 
+       0xe0000240000      0xe0000241000     0x1000        0x0 
+       0xe0000380000      0xe0000381000     0x1000        0x0 
+       0xe00003c0000      0xe00003c1000     0x1000        0x0 
+      0x100000000000     0x180000000000 0x80000000000        0x0 /dev/davinci_manager
+      0xaaaaaaaa0000     0xaaaaaaaae000     0xe000        0x0 /tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner
+      0xaaaaaaabd000     0xaaaaaaabe000     0x1000     0xd000 /tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner
+      0xaaaaaaabe000     0xaaaaaaabf000     0x1000     0xe000 /tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner
+      0xaaaaaaabf000     0xaaaabcf8c000 0x124cd000        0x0 [heap]
+      0xffffb54db000     0xffffb6bb7000  0x16dc000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_nn.so
+      0xffffb6bb7000     0xffffb6bbe000     0x7000  0x16dc000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_nn.so
+      0xffffb6bbe000     0xffffb6beb000    0x2d000  0x16e3000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_nn.so
+      0xffffb6beb000     0xffffb6bec000     0x1000  0x1710000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_nn.so
+      0xffffb6bec000     0xffffb72e3000   0x6f7000        0x0 
+      0xffffb72e3000     0xffffb8c1d000  0x193a000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_transformer.so
+      0xffffb8c1d000     0xffffb8c28000     0xb000  0x193a000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_transformer.so
+      0xffffb8c28000     0xffffb8c63000    0x3b000  0x1945000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_transformer.so
+      0xffffb8c63000     0xffffb8c64000     0x1000  0x1980000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_transformer.so
+      0xffffb8c64000     0xffffb9b4e000   0xeea000        0x0 
+      0xffffb9b4e000     0xffffbb89a000  0x1d4c000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_legacy.so
+      0xffffbb89a000     0xffffbb8a9000     0xf000  0x1d4c000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_legacy.so
+      0xffffbb8a9000     0xffffbb8be000    0x15000  0x1d5b000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_legacy.so
+      0xffffbb8be000     0xffffbb8bf000     0x1000  0x1d70000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_legacy.so
+      0xffffbb8bf000     0xffffbc000000   0x741000        0x0 
+      0xffffbc000000     0xffffbc021000    0x21000        0x0 
+      0xffffbc021000     0xffffc0000000  0x3fdf000        0x0 
+      0xffffc051e000     0xffffc228f000  0x1d71000        0x0 
+      0xffffc3d72000     0xffffc3f85000   0x213000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_cv.so
+      0xffffc3f85000     0xffffc3f9f000    0x1a000   0x213000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_cv.so
+      0xffffc3f9f000     0xffffc3fa2000     0x3000   0x21d000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_cv.so
+      0xffffc3fa2000     0xffffc3fa3000     0x1000   0x220000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_cv.so
+      0xffffc3fa3000     0xffffc4000000    0x5d000        0x0 
+      0xffffc4000000     0xffffc4021000    0x21000        0x0 
+      0xffffc4021000     0xffffc8000000  0x3fdf000        0x0 
+      0xffffc8000000     0xffffc8021000    0x21000        0x0 
+      0xffffc8021000     0xffffcc000000  0x3fdf000        0x0 
+      0xffffcc000000     0xffffcc083000    0x83000        0x0 
+      0xffffcc083000     0xffffd0000000  0x3f7d000        0x0 
+      0xffffd0237000     0xffffd0838000   0x601000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_comm_legacy.so
+      0xffffd0838000     0xffffd0851000    0x19000   0x601000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_comm_legacy.so
+      0xffffd0851000     0xffffd0877000    0x26000   0x60a000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_comm_legacy.so
+      0xffffd0877000     0xffffd0878000     0x1000   0x630000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_comm_legacy.so
+      0xffffd0878000     0xffffd089a000    0x22000        0x0 
+      0xffffd089a000     0xffffd0d40000   0x4a6000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_math.so
+      0xffffd0d40000     0xffffd0d56000    0x16000   0x4a6000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_math.so
+      0xffffd0d56000     0xffffd0d5a000     0x4000   0x4ac000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_math.so
+      0xffffd0d5a000     0xffffd0d5b000     0x1000   0x4b0000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_math.so
+      0xffffd0d5b000     0xffffd0dfb000    0xa0000        0x0 
+      0xffffd0dfb000     0xffffd0dfc000     0x1000        0x0 
+      0xffffd0dfc000     0xffffd15fc000   0x800000        0x0 
+      0xffffd15fc000     0xffffd15fd000     0x1000        0x0 
+      0xffffd15fd000     0xffffd1dfd000   0x800000        0x0 
+      0xffffd1dfd000     0xffffd1dfe000     0x1000        0x0 
+      0xffffd1dfe000     0xffffd37ff000  0x1a01000        0x0 
+      0xffffd37ff000     0xffffd3800000     0x1000        0x0 
+      0xffffd3800000     0xffffd4000000   0x800000        0x0 
+      0xffffd4000000     0xffffd4021000    0x21000        0x0 
+      0xffffd4021000     0xffffd8000000  0x3fdf000        0x0 
+      0xffffd8202000     0xffffd8340000   0x13e000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libops_base.so
+      0xffffd8340000     0xffffd834f000     0xf000   0x13e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libops_base.so
+      0xffffd834f000     0xffffd8352000     0x3000   0x13d000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libops_base.so
+      0xffffd8352000     0xffffd8353000     0x1000   0x140000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libops_base.so
+      0xffffd8353000     0xffffd8364000    0x11000        0x0 
+      0xffffd8364000     0xffffd8560000   0x1fc000        0x0 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_oam.so
+      0xffffd8560000     0xffffd8570000    0x10000   0x1fc000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_oam.so
+      0xffffd8570000     0xffffd8574000     0x4000   0x1fc000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_oam.so
+      0xffffd8574000     0xffffd8575000     0x1000   0x200000 /home/developer/Ascend/cann-9.1.0/opp/built-in/op_impl/ai_core/tbe/op_host/lib/linux/aarch64/libophost_oam.so
+      0xffffd8575000     0xffffd85f8000    0x83000        0x0 
+      0xffffd85f8000     0xffffd865d000    0x65000        0x0 /home/developer/Ascend/cann-9.1.0/opp/vendors/p_relu_grad_update_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd865d000     0xffffd866d000    0x10000    0x65000 /home/developer/Ascend/cann-9.1.0/opp/vendors/p_relu_grad_update_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd866d000     0xffffd8670000     0x3000    0x65000 /home/developer/Ascend/cann-9.1.0/opp/vendors/p_relu_grad_update_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd8670000     0xffffd8671000     0x1000    0x68000 /home/developer/Ascend/cann-9.1.0/opp/vendors/p_relu_grad_update_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd8671000     0xffffd8673000     0x2000        0x0 
+      0xffffd8673000     0xffffd86da000    0x67000        0x0 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd86da000     0xffffd86ea000    0x10000    0x67000 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd86ea000     0xffffd86ed000     0x3000    0x67000 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd86ed000     0xffffd86ee000     0x1000    0x6a000 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+      0xffffd86ee000     0xffffd86f0000     0x2000        0x0 
+      0xffffd86f0000     0xffffd8714000    0x24000        0x0 /dev/davinci_manager
+      0xffffd8714000     0xffffd8738000    0x24000        0x0 /dev/davinci_manager
+      0xffffd8738000     0xffffd875c000    0x24000        0x0 /dev/davinci_manager
+      0xffffd875c000     0xffffd876f000    0x13000        0x0 
+      0xffffd876f000     0xffffd8770000     0x1000        0x0 
+      0xffffd8770000     0xffffd8fa0000   0x830000        0x0 
+      0xffffd8fa0000     0xffffd93b5000   0x415000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libtsdclient.so
+      0xffffd93b5000     0xffffd93c7000    0x12000   0x415000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libtsdclient.so
+      0xffffd93c7000     0xffffd93d0000     0x9000   0x417000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libtsdclient.so
+      0xffffd93d0000     0xffffd93d5000     0x5000   0x420000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libtsdclient.so
+      0xffffd93d5000     0xffffd950d000   0x138000        0x0 
+      0xffffd950d000     0xffffd952f000    0x22000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libxpu_tprt.so
+      0xffffd952f000     0xffffd954c000    0x1d000    0x22000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libxpu_tprt.so
+      0xffffd954c000     0xffffd954d000     0x1000    0x2f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libxpu_tprt.so
+      0xffffd954d000     0xffffd954e000     0x1000    0x30000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libxpu_tprt.so
+      0xffffd954e000     0xffffd9bbd000   0x66f000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_v100.so
+      0xffffd9bbd000     0xffffd9bbe000     0x1000   0x66f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_v100.so
+      0xffffd9bbe000     0xffffd9bce000    0x10000   0x670000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_v100.so
+      0xffffd9bce000     0xffffd9bcf000     0x1000   0x680000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_v100.so
+      0xffffd9bcf000     0xffffd9c04000    0x35000        0x0 
+      0xffffd9c04000     0xffffd9ead000   0x2a9000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofimpl.so
+      0xffffd9ead000     0xffffd9eba000     0xd000   0x2a9000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofimpl.so
+      0xffffd9eba000     0xffffd9ec4000     0xa000   0x2b6000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofimpl.so
+      0xffffd9ec4000     0xffffd9ec5000     0x1000   0x2c0000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofimpl.so
+      0xffffd9ec5000     0xfffff274c000 0x18887000        0x0 
+      0xfffff274c000     0xfffff274d000     0x1000        0x0 
+      0xfffff274d000     0xfffff2f7d000   0x830000        0x0 
+      0xfffff2f7d000     0xfffff2f7e000     0x1000        0x0 
+      0xfffff2f7e000     0xfffff377e000   0x800000        0x0 
+      0xfffff377e000     0xfffff377f000     0x1000        0x0 
+      0xfffff377f000     0xfffff4383000   0xc04000        0x0 
+      0xfffff4383000     0xfffff438e000     0xb000        0x0 /usr/lib/aarch64-linux-gnu/libnss_files-2.31.so
+      0xfffff438e000     0xfffff439e000    0x10000     0xb000 /usr/lib/aarch64-linux-gnu/libnss_files-2.31.so
+      0xfffff439e000     0xfffff439f000     0x1000     0xb000 /usr/lib/aarch64-linux-gnu/libnss_files-2.31.so
+      0xfffff439f000     0xfffff43a0000     0x1000     0xc000 /usr/lib/aarch64-linux-gnu/libnss_files-2.31.so
+      0xfffff43a0000     0xfffff43cd000    0x2d000        0x0 
+      0xfffff43cd000     0xfffff440c000    0x3f000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_trace.so
+      0xfffff440c000     0xfffff441b000     0xf000    0x3f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_trace.so
+      0xfffff441b000     0xfffff441d000     0x2000    0x3e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_trace.so
+      0xfffff441d000     0xfffff441f000     0x2000    0x40000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_trace.so
+      0xfffff441f000     0xfffff4dee000   0x9cf000        0x0 
+      0xfffff4dee000     0xfffff4df2000     0x4000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_watchdog.so
+      0xfffff4df2000     0xfffff4e0d000    0x1b000     0x4000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_watchdog.so
+      0xfffff4e0d000     0xfffff4e0e000     0x1000     0xf000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_watchdog.so
+      0xfffff4e0e000     0xfffff4e0f000     0x1000    0x10000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_watchdog.so
+      0xfffff4e0f000     0xfffff4e11000     0x2000        0x0 
+      0xfffff4e11000     0xfffff5578000   0x767000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph_base.so
+      0xfffff5578000     0xfffff5588000    0x10000   0x767000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph_base.so
+      0xfffff5588000     0xfffff55a1000    0x19000   0x767000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph_base.so
+      0xfffff55a1000     0xfffff55b2000    0x11000   0x780000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph_base.so
+      0xfffff55b2000     0xfffff55d3000    0x21000        0x0 
+      0xfffff55d3000     0xfffff5615000    0x42000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_common.so
+      0xfffff5615000     0xfffff5631000    0x1c000    0x42000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_common.so
+      0xfffff5631000     0xfffff5633000     0x2000    0x4e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_common.so
+      0xfffff5633000     0xfffff5634000     0x1000    0x50000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime_common.so
+      0xfffff5634000     0xfffff5637000     0x3000        0x0 
+      0xfffff5637000     0xfffff5695000    0x5e000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libplatform.so
+      0xfffff5695000     0xfffff56a5000    0x10000    0x5e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libplatform.so
+      0xfffff56a5000     0xfffff56a7000     0x2000    0x5e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libplatform.so
+      0xfffff56a7000     0xfffff56a8000     0x1000    0x60000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libplatform.so
+      0xfffff56a8000     0xfffff56aa000     0x2000        0x0 
+      0xfffff56aa000     0xfffff57b0000   0x106000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt_impl.so
+      0xfffff57b0000     0xfffff57c4000    0x14000   0x106000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt_impl.so
+      0xfffff57c4000     0xfffff57ca000     0x6000   0x10a000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt_impl.so
+      0xfffff57ca000     0xfffff57cb000     0x1000   0x110000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt_impl.so
+      0xfffff57cb000     0xfffff57cc000     0x1000        0x0 
+      0xfffff57cc000     0xfffff57d3000     0x7000        0x0 /usr/lib/aarch64-linux-gnu/librt-2.31.so
+      0xfffff57d3000     0xfffff57e2000     0xf000     0x7000 /usr/lib/aarch64-linux-gnu/librt-2.31.so
+      0xfffff57e2000     0xfffff57e3000     0x1000     0x6000 /usr/lib/aarch64-linux-gnu/librt-2.31.so
+      0xfffff57e3000     0xfffff57e4000     0x1000     0x7000 /usr/lib/aarch64-linux-gnu/librt-2.31.so
+      0xfffff57e4000     0xfffff57fb000    0x17000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libunified_dlog.so
+      0xfffff57fb000     0xfffff5813000    0x18000    0x17000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libunified_dlog.so
+      0xfffff5813000     0xfffff5814000     0x1000    0x1f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libunified_dlog.so
+      0xfffff5814000     0xfffff5815000     0x1000    0x20000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libunified_dlog.so
+      0xfffff5815000     0xfffff5d1a000   0x505000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_protobuf.so.3.13.0.0
+      0xfffff5d1a000     0xfffff5d2c000    0x12000   0x505000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_protobuf.so.3.13.0.0
+      0xfffff5d2c000     0xfffff5d35000     0x9000   0x507000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_protobuf.so.3.13.0.0
+      0xfffff5d35000     0xfffff5d39000     0x4000   0x510000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_protobuf.so.3.13.0.0
+      0xfffff5d39000     0xfffff5d3d000     0x4000        0x0 
+      0xfffff5d3d000     0xfffff5ef4000   0x1b7000        0x0 /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+      0xfffff5ef4000     0xfffff5f0c000    0x18000   0x1b7000 /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+      0xfffff5f0c000     0xfffff5f0d000     0x1000   0x1bf000 /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+      0xfffff5f0d000     0xfffff5f13000     0x6000   0x1c0000 /usr/local/Ascend/driver/lib64/driver/libascend_hal.so
+      0xfffff5f13000     0xfffff61b6000   0x2a3000        0x0 
+      0xfffff61b6000     0xfffff61c4000     0xe000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmmpa.so
+      0xfffff61c4000     0xfffff61d5000    0x11000     0xe000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmmpa.so
+      0xfffff61d5000     0xfffff61d6000     0x1000     0xf000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmmpa.so
+      0xfffff61d6000     0xfffff61d7000     0x1000    0x10000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmmpa.so
+      0xfffff61d7000     0xfffff61ef000    0x18000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendalog.so
+      0xfffff61ef000     0xfffff6206000    0x17000    0x18000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendalog.so
+      0xfffff6206000     0xfffff6207000     0x1000    0x1f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendalog.so
+      0xfffff6207000     0xfffff6208000     0x1000    0x20000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendalog.so
+      0xfffff6208000     0xfffff6257000    0x4f000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/liberror_manager.so
+      0xfffff6257000     0xfffff6266000     0xf000    0x4f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/liberror_manager.so
+      0xfffff6266000     0xfffff6268000     0x2000    0x4e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/liberror_manager.so
+      0xfffff6268000     0xfffff6269000     0x1000    0x50000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/liberror_manager.so
+      0xfffff6269000     0xfffff6299000    0x30000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofapi.so
+      0xfffff6299000     0xfffff62a8000     0xf000    0x30000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofapi.so
+      0xfffff62a8000     0xfffff62a9000     0x1000    0x3f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofapi.so
+      0xfffff62a9000     0xfffff62aa000     0x1000    0x40000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libprofapi.so
+      0xfffff62aa000     0xfffff62bb000    0x11000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libc_sec.so
+      0xfffff62bb000     0xfffff62d9000    0x1e000    0x11000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libc_sec.so
+      0xfffff62d9000     0xfffff62da000     0x1000    0x1f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libc_sec.so
+      0xfffff62da000     0xfffff62db000     0x1000    0x20000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libc_sec.so
+      0xfffff62db000     0xfffff62dd000     0x2000        0x0 
+      0xfffff62dd000     0xfffff63ca000    0xed000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmetadef.so
+      0xfffff63ca000     0xfffff63db000    0x11000    0xed000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmetadef.so
+      0xfffff63db000     0xfffff63dd000     0x2000    0xee000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmetadef.so
+      0xfffff63dd000     0xfffff63de000     0x1000    0xf0000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmetadef.so
+      0xfffff63de000     0xfffff63ef000    0x11000        0x0 
+      0xfffff63ef000     0xfffff65f4000   0x205000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph.so
+      0xfffff65f4000     0xfffff660b000    0x17000   0x205000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph.so
+      0xfffff660b000     0xfffff660f000     0x4000   0x20c000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph.so
+      0xfffff660f000     0xfffff6610000     0x1000   0x210000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libgraph.so
+      0xfffff6610000     0xfffff661c000     0xc000        0x0 
+      0xfffff661c000     0xfffff66ea000    0xce000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libopp_registry.so
+      0xfffff66ea000     0xfffff66fa000    0x10000    0xce000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libopp_registry.so
+      0xfffff66fa000     0xfffff66fc000     0x2000    0xce000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libopp_registry.so
+      0xfffff66fc000     0xfffff66fd000     0x1000    0xd0000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libopp_registry.so
+      0xfffff66fd000     0xfffff6704000     0x7000        0x0 
+      0xfffff6704000     0xfffff67d7000    0xd3000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime.so
+      0xfffff67d7000     0xfffff67f3000    0x1c000    0xd3000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime.so
+      0xfffff67f3000     0xfffff67f4000     0x1000    0xdf000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime.so
+      0xfffff67f4000     0xfffff67f9000     0x5000    0xe0000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libruntime.so
+      0xfffff67f9000     0xfffff67fa000     0x1000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libdummy_tls.so
+      0xfffff67fa000     0xfffff6818000    0x1e000     0x1000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libdummy_tls.so
+      0xfffff6818000     0xfffff6819000     0x1000     0xf000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libdummy_tls.so
+      0xfffff6819000     0xfffff681a000     0x1000        0x0 
+      0xfffff681a000     0xfffff6bfd000   0x3e3000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libregister.so
+      0xfffff6bfd000     0xfffff6c12000    0x15000   0x3e3000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libregister.so
+      0xfffff6c12000     0xfffff6c1a000     0x8000   0x3e8000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libregister.so
+      0xfffff6c1a000     0xfffff6c1c000     0x2000   0x3f0000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libregister.so
+      0xfffff6c1c000     0xfffff6c39000    0x1d000        0x0 
+      0xfffff6c39000     0xfffff6c54000    0x1b000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt.so
+      0xfffff6c54000     0xfffff6c67000    0x13000    0x1b000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt.so
+      0xfffff6c67000     0xfffff6c69000     0x2000    0x1e000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt.so
+      0xfffff6c69000     0xfffff6c6a000     0x1000    0x20000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libacl_rt.so
+      0xfffff6c6a000     0xfffff6cac000    0x42000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libexe_graph.so
+      0xfffff6cac000     0xfffff6cc9000    0x1d000    0x42000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libexe_graph.so
+      0xfffff6cc9000     0xfffff6cca000     0x1000    0x4f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libexe_graph.so
+      0xfffff6cca000     0xfffff6ccb000     0x1000    0x50000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libexe_graph.so
+      0xfffff6ccb000     0xfffff6cd7000     0xc000        0x0 
+      0xfffff6cd7000     0xfffff6d70000    0x99000        0x0 /usr/lib/aarch64-linux-gnu/libm-2.31.so
+      0xfffff6d70000     0xfffff6d80000    0x10000    0x99000 /usr/lib/aarch64-linux-gnu/libm-2.31.so
+      0xfffff6d80000     0xfffff6d81000     0x1000    0x99000 /usr/lib/aarch64-linux-gnu/libm-2.31.so
+      0xfffff6d81000     0xfffff6d82000     0x1000    0x9a000 /usr/lib/aarch64-linux-gnu/libm-2.31.so
+      0xfffff6d82000     0xfffff6ea7000   0x125000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_dump.so
+      0xfffff6ea7000     0xfffff6ebd000    0x16000   0x125000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_dump.so
+      0xfffff6ebd000     0xfffff6ec2000     0x5000   0x12b000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_dump.so
+      0xfffff6ec2000     0xfffff6ec5000     0x3000   0x130000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascend_dump.so
+      0xfffff6ec5000     0xfffff6f3e000    0x79000        0x0 
+      0xfffff6f3e000     0xfffff6f5a000    0x1c000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmsprofiler.so
+      0xfffff6f5a000     0xfffff6f6d000    0x13000    0x1c000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmsprofiler.so
+      0xfffff6f6d000     0xfffff6f6e000     0x1000    0x1f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmsprofiler.so
+      0xfffff6f6e000     0xfffff6f6f000     0x1000    0x20000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libmsprofiler.so
+      0xfffff6f6f000     0xfffff6f71000     0x2000        0x0 
+      0xfffff6f71000     0xfffff6f8d000    0x1c000        0x0 /usr/lib/aarch64-linux-gnu/libpthread-2.31.so
+      0xfffff6f8d000     0xfffff6f9c000     0xf000    0x1c000 /usr/lib/aarch64-linux-gnu/libpthread-2.31.so
+      0xfffff6f9c000     0xfffff6f9d000     0x1000    0x1b000 /usr/lib/aarch64-linux-gnu/libpthread-2.31.so
+      0xfffff6f9d000     0xfffff6f9e000     0x1000    0x1c000 /usr/lib/aarch64-linux-gnu/libpthread-2.31.so
+      0xfffff6f9e000     0xfffff6fa2000     0x4000        0x0 
+      0xfffff6fa2000     0xfffff70fd000   0x15b000        0x0 /usr/lib/aarch64-linux-gnu/libc-2.31.so
+      0xfffff70fd000     0xfffff710c000     0xf000   0x15b000 /usr/lib/aarch64-linux-gnu/libc-2.31.so
+      0xfffff710c000     0xfffff7110000     0x4000   0x15a000 /usr/lib/aarch64-linux-gnu/libc-2.31.so
+      0xfffff7110000     0xfffff7112000     0x2000   0x15e000 /usr/lib/aarch64-linux-gnu/libc-2.31.so
+      0xfffff7112000     0xfffff7115000     0x3000        0x0 
+      0xfffff7115000     0xfffff7134000    0x1f000        0x0 /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+      0xfffff7134000     0xfffff7143000     0xf000    0x1f000 /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+      0xfffff7143000     0xfffff7144000     0x1000    0x1e000 /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+      0xfffff7144000     0xfffff7145000     0x1000    0x1f000 /usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+      0xfffff7145000     0xfffff73ac000   0x267000        0x0 /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.35
+      0xfffff73ac000     0xfffff73bc000    0x10000   0x267000 /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.35
+      0xfffff73bc000     0xfffff73cb000     0xf000   0x267000 /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.35
+      0xfffff73cb000     0xfffff73ce000     0x3000   0x276000 /usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.35
+      0xfffff73ce000     0xfffff73d3000     0x5000        0x0 
+      0xfffff73d3000     0xfffff73d6000     0x3000        0x0 /usr/lib/aarch64-linux-gnu/libdl-2.31.so
+      0xfffff73d6000     0xfffff73e5000     0xf000     0x3000 /usr/lib/aarch64-linux-gnu/libdl-2.31.so
+      0xfffff73e5000     0xfffff73e6000     0x1000     0x2000 /usr/lib/aarch64-linux-gnu/libdl-2.31.so
+      0xfffff73e6000     0xfffff73e7000     0x1000     0x3000 /usr/lib/aarch64-linux-gnu/libdl-2.31.so
+      0xfffff73e7000     0xfffff73e9000     0x2000        0x0 
+      0xfffff73e9000     0xfffff77fa000   0x411000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libnnopbase.so
+      0xfffff77fa000     0xfffff7810000    0x16000   0x411000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libnnopbase.so
+      0xfffff7810000     0xfffff7819000     0x9000   0x417000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libnnopbase.so
+      0xfffff7819000     0xfffff781a000     0x1000   0x420000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libnnopbase.so
+      0xfffff781a000     0xfffff7ef6000   0x6dc000        0x0 
+      0xfffff7ef6000     0xfffff7f36000    0x40000        0x0 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendcl.so
+      0xfffff7f36000     0xfffff7f45000     0xf000    0x40000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendcl.so
+      0xfffff7f45000     0xfffff7f46000     0x1000    0x4f000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendcl.so
+      0xfffff7f46000     0xfffff7f47000     0x1000    0x50000 /home/developer/Ascend/cann-9.1.0/aarch64-linux/lib64/libascendcl.so
+      0xfffff7f47000     0xfffff7f49000     0x2000        0x0 
+      0xfffff7f49000     0xfffff7f53000     0xa000        0x0 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+      0xfffff7f53000     0xfffff7f63000    0x10000     0xa000 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+      0xfffff7f63000     0xfffff7f64000     0x1000     0xa000 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+      0xfffff7f64000     0xfffff7f65000     0x1000     0xb000 /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+      0xfffff7f65000     0xfffff7fba000    0x55000        0x0 /usr/lib/aarch64-linux-gnu/libgomp.so.1.0.0
+      0xfffff7fba000     0xfffff7fca000    0x10000    0x55000 /usr/lib/aarch64-linux-gnu/libgomp.so.1.0.0
+      0xfffff7fca000     0xfffff7fcb000     0x1000    0x55000 /usr/lib/aarch64-linux-gnu/libgomp.so.1.0.0
+      0xfffff7fcb000     0xfffff7fcc000     0x1000    0x56000 /usr/lib/aarch64-linux-gnu/libgomp.so.1.0.0
+      0xfffff7fcc000     0xfffff7fed000    0x21000        0x0 /usr/lib/aarch64-linux-gnu/ld-2.31.so
+      0xfffff7ff2000     0xfffff7ff4000     0x2000        0x0 /dev/davinci_manager
+      0xfffff7ff4000     0xfffff7ff6000     0x2000        0x0 /dev/davinci_manager
+      0xfffff7ff6000     0xfffff7ff8000     0x2000        0x0 /dev/davinci_manager
+      0xfffff7ff8000     0xfffff7ffa000     0x2000        0x0 
+      0xfffff7ffa000     0xfffff7ffc000     0x2000        0x0 [vvar]
+      0xfffff7ffc000     0xfffff7ffd000     0x1000        0x0 [vdso]
+      0xfffff7ffd000     0xfffff7ffe000     0x1000    0x21000 /usr/lib/aarch64-linux-gnu/ld-2.31.so
+      0xfffff7ffe000     0xfffff8000000     0x2000    0x22000 /usr/lib/aarch64-linux-gnu/ld-2.31.so
+      0xfffffffdd000    0x1000000000000    0x23000        0x0 [stack]
+#0  0x0000ffffd86a5f38 in bool optiling::ReadInts<int>(gert::Tensor const*, long*, long, long&) () from /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+No symbol table info available.
+No symbol table info available.
+x0             0x12c0c0015040      20619064332352
+x1             0x12c0c0015040      20619064332352
+x2             0x0                 0
+x3             0x0                 0
+x4             0x4                 4
+x5             0x0                 0
+x6             0x0                 0
+x7             0x0                 0
+x8             0x101010101010101   72340172838076673
+x9             0x5                 5
+x10            0xa                 10
+x11            0xffffffffffffffff  -1
+x12            0x420               1056
+x13            0xaaaabb3bfb08      187650262432520
+x14            0x420               1056
+x15            0xaaaab7d7ce30      187650205535792
+x16            0xfffff73ccd58      281474829700440
+x17            0xfffff701ba18      281474825828888
+x18            0x0                 0
+x19            0xaaaab7bf81a0      187650203943328
+x20            0x0                 0
+x21            0xfffff7818000      281474834202624
+x22            0xfffff7818000      281474834202624
+x23            0xaaaabb3ccd70      187650262486384
+x24            0x5                 5
+x25            0x0                 0
+x26            0x0                 0
+x27            0x0                 0
+x28            0x0                 0
+x29            0xffffffffc2e0      281474976695008
+x30            0xffffd86a5ef8      281474312593144
+sp             0xffffffffc2e0      0xffffffffc2e0
+pc             0xffffd86a5f38      0xffffd86a5f38 <bool optiling::ReadInts<int>(gert::Tensor const*, long*, long, long&)+180>
+cpsr           0x80001000          [ EL=0 SSBS N ]
+fpsr           0x10                16
+fpcr           0x0                 0
+=> 0xffffd86a5f38 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+180>:       ldr     w2, [x0]
+   0xffffd86a5f3c <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+184>:       ldr     x0, [sp, #48]
+   0xffffd86a5f40 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+188>:       lsl     x0, x0, #3
+   0xffffd86a5f44 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+192>:       ldr     x1, [sp, #32]
+   0xffffd86a5f48 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+196>:       add     x0, x1, x0
+   0xffffd86a5f4c <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+200>:       sxtw    x1, w2
+   0xffffd86a5f50 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+204>:       str     x1, [x0]
+   0xffffd86a5f54 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+208>:       ldr     x0, [sp, #48]
+   0xffffd86a5f58 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+212>:       add     x0, x0, #0x1
+   0xffffd86a5f5c <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+216>:       str     x0, [sp, #48]
+   0xffffd86a5f60 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+220>:       b       0xffffd86a5f14 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+144>
+   0xffffd86a5f64 <_ZN8optilingL8ReadIntsIiEEbPKN4gert6TensorEPllRl+224>:       mov     w0, #0x1                        // #1
+
+DIAGNOSTIC_SUMMARY {"mode": "HOST_CRASH_DIAGNOSTIC_ONLY", "precision_passed": false, "kernel_time_us": null, "original_gates": [{"name": "P_public_f32_i32", "status": "RUNTIME_ERROR", "returncode": -11, "last_stage": "[stage] GetWorkspaceSize Tensor", "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0000_P_public_f32_i32"}, {"name": "P_public_f32_i64", "status": "RUNTIME_ERROR", "returncode": -11, "last_stage": "[stage] GetWorkspaceSize Tensor", "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0001_P_public_f32_i64"}, {"name": "P_public_f16_i32", "status": "RUNTIME_ERROR", "returncode": -11, "last_stage": "[stage] GetWorkspaceSize Tensor", "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0002_P_public_f16_i32"}, {"name": "P_public_f16_i64", "status": "RUNTIME_ERROR", "returncode": -11, "last_stage": "[stage] GetWorkspaceSize Tensor", "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0003_P_public_f16_i64"}, {"name": "P_public_bf16_i32", "status": "RUNTIME_ERROR", "returncode": -11, "last_stage": "[stage] GetWorkspaceSize Tensor", "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0004_P_public_bf16_i32"}, {"name": "P_public_bf16_i64", "status": "RUNTIME_ERROR", "returncode": -11, "last_stage": "[stage] GetWorkspaceSize Tensor", "case_directory": "/tmp/ssg2331_G002c_live/matrix/cases/0005_P_public_bf16_i64"}], "steps": {"git_revision": {"command": ["git", "-C", "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code", "rev-parse", "HEAD"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.0048171840608119965}, "runner_ldd": {"command": ["ldd", "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.016838689800351858}, "runner_dynamic": {"command": ["readelf", "-d", "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.004770724102854729}, "vendor_symbols_0": {"command": ["nm", "-a", "-C", "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.008739031851291656}, "vendor_symbols_1": {"command": ["nm", "-a", "-C", "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.032863873057067394}, "vendor_symbols_2": {"command": ["nm", "-a", "-C", "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.032891292590647936}, "vendor_symbols_3": {"command": ["nm", "-a", "-C", "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so"], "timeout_s": 15, "status": "EXITED", "returncode": 0, "elapsed_s": 0.0329882032237947}, "loader_replay": {"command": ["/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner", "/tmp/ssg2331_G002d_Q6gv9D/evidence/loader_case", "0"], "timeout_s": 45, "status": "EXITED", "returncode": -11, "signal": 11, "elapsed_s": 1.4668569159694016}, "gdb_backtrace": {"command": ["/usr/bin/gdb", "--batch", "--nx", "--quiet", "--return-child-result", "-x", "/tmp/ssg2331_G002d_Q6gv9D/evidence/backtrace.gdb", "--args", "/tmp/ssg2331_G002c_live/runner_build/ssg_npu_runner", "/tmp/ssg2331_G002d_Q6gv9D/evidence/gdb_case", "0"], "timeout_s": 45, "status": "EXITED", "returncode": 255, "elapsed_s": 12.885984695982188}}, "crash_stack_observed": true, "cxx_throw_stack_observed": true, "note": "A completed replay or debugger exit code is not an NPU precision pass. No root cause inferred."}
+DIAGNOSTIC_ARCHIVE=/tmp/ssg2331_G002d_Q6gv9D/evidence.tar.gz
+DIAGNOSTIC_RETURNCODE=0
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ 
