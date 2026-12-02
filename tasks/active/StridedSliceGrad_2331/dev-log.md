@@ -52,3 +52,10 @@
 - 冻结 `deliverables/G001c_R_PLATFORM_UPLOAD/`（host4+kernel4，含 parse.h）
 - 清单：`tasks/.../deliverables/SUBMIT_LINKS_G001c_R.md`
 - 等人上传后贴总评+公开 5 点；未绿不开性能
+
+## 2026-12-02（G001d 平台 bad_alloc）
+
+- 平台：Runtime Error，`std::bad_alloc`，点1 挂、2–5 Skip
+- 根因：ValueDepend → aclnn 要 IntArray，平台样例仍 Tensor
+- 修：去掉 ValueDepend；样例回 Tensor；刷新上传包；EXP_G001d
+- 下一闸：重传 7 文件

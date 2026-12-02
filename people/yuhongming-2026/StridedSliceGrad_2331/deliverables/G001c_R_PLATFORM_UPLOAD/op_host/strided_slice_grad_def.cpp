@@ -1,6 +1,11 @@
 /*!
  * \file strided_slice_grad_def.cpp
- * \brief INT32/INT64 × FP16/FP32/BF16；shape/begin/end/strides 为 ValueDepend → aclnn 走 aclIntArray。
+ * \brief INT32/INT64 × FP16/FP32/BF16。
+ *
+ * 注意：不要对 shape/begin/end/strides 使用 ValueDepend。
+ * ValueDepend 会使 aclnn GetWorkspaceSize 主接口变为 aclIntArray*，
+ * 而平台模板样例仍传 aclTensor* → std::bad_alloc（G001c_R 平台 Runtime Error）。
+ * 常量依赖改由 InferShape InputsDataDependency + TilingInputsDataDependency 承担。
  */
 #include "register/op_def_registry.h"
 
@@ -9,10 +14,8 @@ class StridedSliceGrad : public OpDef {
 public:
     explicit StridedSliceGrad(const char* name) : OpDef(name)
     {
-        // ValueDepend：Host InferShape/Tiling 读常量值；aclnn 主接口变为 aclIntArray*
         this->Input("shape")
             .ParamType(REQUIRED)
-            .ValueDepend(OPTIONAL)
             .DataType({ge::DT_INT32, ge::DT_INT32, ge::DT_INT32, ge::DT_INT64, ge::DT_INT64, ge::DT_INT64})
             .Format({ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND})
             .UnknownShapeFormat(
@@ -20,7 +23,6 @@ public:
             .AutoContiguous();
         this->Input("begin")
             .ParamType(REQUIRED)
-            .ValueDepend(OPTIONAL)
             .DataType({ge::DT_INT32, ge::DT_INT32, ge::DT_INT32, ge::DT_INT64, ge::DT_INT64, ge::DT_INT64})
             .Format({ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND})
             .UnknownShapeFormat(
@@ -28,7 +30,6 @@ public:
             .AutoContiguous();
         this->Input("end")
             .ParamType(REQUIRED)
-            .ValueDepend(OPTIONAL)
             .DataType({ge::DT_INT32, ge::DT_INT32, ge::DT_INT32, ge::DT_INT64, ge::DT_INT64, ge::DT_INT64})
             .Format({ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND})
             .UnknownShapeFormat(
@@ -36,7 +37,6 @@ public:
             .AutoContiguous();
         this->Input("strides")
             .ParamType(REQUIRED)
-            .ValueDepend(OPTIONAL)
             .DataType({ge::DT_INT32, ge::DT_INT32, ge::DT_INT32, ge::DT_INT64, ge::DT_INT64, ge::DT_INT64})
             .Format({ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND, ge::FORMAT_ND})
             .UnknownShapeFormat(
