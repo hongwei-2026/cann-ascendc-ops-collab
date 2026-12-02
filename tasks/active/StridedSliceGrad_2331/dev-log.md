@@ -72,3 +72,10 @@
 - 修 NumPy golden：负步长空切片哨兵、new_axis 错删原有 singleton；同集 ERROR 1,784→0，旧 self-test 197/197；修前失败已无损归档。
 - G001e 七文件 26/26 静态核对；保留既有补丁，无新增正式 Host/Kernel 修改；用户说明已重传，结果待归档。
 - 性能：旧设备样例日志无 μs；交接的 3.45–3.72 μs 为最优范围，未当本实现用时；下一闸取 G001e 原日志，不开 G003。
+
+## 2026-12-02（G002c 云设备探测工具）
+
+- 写真实 Tensor ACLNN runner：三值类型×两索引类型、真实 BF16/宽 INT64、空/标量、非连续 dy、GM guard，逐例隔离保留崩溃现场。
+- 完整集 670 例生成成功；14 项本地工具测试通过。C++ 仅 stub 头语法检查，尚未 CANN 编译或运行 NPU。
+- 精度全绿后可选 msprof，严格区分真实核耗时与 Host wall time；失败自动打包原始证据。
+- 下一闸：CLOUD-G002c 一段云命令，回传 EVIDENCE_ARCHIVE；正式 Host/Kernel 与七文件不变。

@@ -1,0 +1,30 @@
+{
+  "mode": "PREPARE_ONLY_NO_DEVICE",
+  "total": 670,
+  "counts": {
+    "PREPARED_NO_DEVICE": 670
+  },
+  "oracle": "numpy_raw_index",
+  "precision_passed": false,
+  "dtype_index_counts": {
+    "f32/i32": 159,
+    "f32/i64": 163,
+    "f16/i32": 86,
+    "f16/i64": 90,
+    "bf16/i32": 84,
+    "bf16/i64": 88
+  },
+  "categories": {
+    "P": 6,
+    "R": 12,
+    "S": 18,
+    "E": 12,
+    "N": 12,
+    "V": 6,
+    "I64": 12,
+    "T": 102,
+    "L": 394,
+    "F": 96
+  },
+  "note": "Local preparation only; C++ syntax test uses stub declarations. No CANN compilation, TensorFlow run or NPU execution."
+}

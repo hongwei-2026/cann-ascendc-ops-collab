@@ -1,0 +1,29 @@
+{
+  "mode": "PREPARE_ONLY_NO_DEVICE",
+  "total": 658,
+  "counts": {
+    "PREPARED_NO_DEVICE": 658
+  },
+  "oracle": "numpy_raw_index",
+  "precision_passed": false,
+  "dtype_index_counts": {
+    "f32/i32": 159,
+    "f32/i64": 159,
+    "f16/i32": 86,
+    "f16/i64": 86,
+    "bf16/i32": 84,
+    "bf16/i64": 84
+  },
+  "categories": {
+    "P": 6,
+    "R": 12,
+    "S": 18,
+    "E": 12,
+    "N": 12,
+    "V": 6,
+    "T": 102,
+    "L": 394,
+    "F": 96
+  },
+  "note": "Preparation and local tool checks only. No CANN compilation or NPU execution."
+}

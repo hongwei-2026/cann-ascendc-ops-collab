@@ -1,0 +1,21 @@
+test_bf16_actual_bits_round_to_even_and_special_values (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_cpp_runner_syntax_with_stub_declarations_only (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_failed_gate_blocks_following_cases (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_full_suite_has_true_type_cross_and_nonempty_dense_cases (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_int64_probe_keeps_values_wider_than_int32 (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_negative_empty_has_zero_output_and_empty_dy (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_newaxis_preserves_original_singleton_position (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_noncontiguous_dy_storage_and_strides (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_profile_requires_known_units_and_filters_other_operators (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_shell_logging_preserves_actual_failure_returncode (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_timeout_and_signal_are_failures_with_logs (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_verify_rejects_missing_wrong_size_and_wrong_values (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_wrong_library_is_not_pass_even_when_output_matches (test_ssg_cloud_probe.CloudToolTests) ... ok
+test_zero_returncode_without_runner_marker_is_not_pass (test_ssg_cloud_probe.CloudToolTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.061s
+
+OK
+
+returncode=0

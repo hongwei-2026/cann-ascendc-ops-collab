@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-12-02T14:29:51.971745+08:00",
+  "base_commit": "d6c5a39c206c39e4cbcfc7188e8dfd5c78f8c74d",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "checked": "14 local tool tests; 670 prepared cases; bash syntax; stub-header C++ syntax. Not a CANN/NPU/TF run.",
+  "production_host_kernel_upload_unchanged": true,
+  "source_sha256": {
+    "tests\\ssg_cloud_probe.py": "bfdc0138efef0a011fbedc3dcbcb465fd6ee44e8c17f25288a2dba152cbc2502",
+    "tests\\ssg_collect_profile.py": "c7967c3f51e5dffc7fddc1ae9b67b70b8a6ffc7da291eef3742f9fa0cb6016bf",
+    "tests\\run_ssg_cloud_probe.sh": "99c2a611b08e8d87330552463d085628de5319a070651228d0d40cb14392c31b",
+    "tests\\test_ssg_cloud_probe.py": "5fbcf751b02f38b075274c15b53beeed3227bce4d629db7254abb5439afd2d95",
+    "tests\\npu_runner\\CMakeLists.txt": "58e25528ab786be9e401278d4d9a85dcb34874ae5e5b1d057008114ddeb41d9a",
+    "tests\\npu_runner\\ssg_npu_runner.cpp": "11f66708265f58231cf0509bd586c475b0dc2d8a777bee2c3c9a9fce9dcfebdf"
+  },
+  "logs_sha256": {
+    "prepare_full.log": "8975d9ef88c115a398d897a3adca836f97222942ad90d106cd67b45444f7bb0e",
+    "prepare_full_670.log": "b34afaf4b354a4e8aa7a39b09fd8156d333ceb5ad7a121b2752f72310c00294c",
+    "shell_syntax.log": "5391eae9bcd289aa4008b7a4d3f190c7bd854ac9fbe0585f7c912e1ebfc97ead",
+    "tool_unit_tests.log": "de63250ccc4f8ddc5d9d06ecff6800560f369edf8fdb055e252caead3bb25198",
+    "tool_unit_tests_final.log": "b4fb83982d41bbcb61da349048a9e6ec046e6df667c18017d524998d4f49b85f"
+  }
+}

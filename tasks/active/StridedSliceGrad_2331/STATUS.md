@@ -5,8 +5,9 @@
 | 状态 | **`实现中`（G001e 已重传，等待平台结果归档）** |
 | 平台 | 去 ValueDepend 后仍点1 Runtime Error；InferShape / workspace 假设尚未证实 |
 | 上传包 | `deliverables/G001c_R_PLATFORM_UPLOAD/`（G001e） |
-| 下一闸 | 归档 G001e 总评、公开 1–5 与执行 log；再按证据修最小补丁 |
+| 下一闸 | 按 CLOUD-G002c 跑真实设备矩阵并回传 tar.gz；同时归档 G001e 平台结果 |
 | G002b | C++/NumPy 14,421 例无差异；Python golden 两类错误已修、同集全绿 |
+| G002c | 真实设备工具已备：670 例，14 项本地工具测试通过；CANN/NPU 未跑 |
 | 性能时间 | 本实现无可追溯 NPU μs；3.45–3.72 μs 仅为交接转述的平台最优范围 |
 
 ## 一句话
