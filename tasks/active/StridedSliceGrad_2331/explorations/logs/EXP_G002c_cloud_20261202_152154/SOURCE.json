@@ -1,0 +1,21 @@
+{
+  "source": "C:/Users/yuhon/.codex/attachments/e632e591-7d90-4ec9-91f6-2868b067ae01/Pasted text.txt",
+  "copy": "console_user_paste.log",
+  "sha256": "98e006c32e0111697750711cfac65608b7ab19da2ef764c0635ea6464331b6a0",
+  "copy_policy": "verbatim bytes, including interleaved terminal prompts and CRLF",
+  "head": "6aa86785505655bb3115d8df92ae80535a6affcf",
+  "cloud_worktree": "/mnt/workspace/ssg2331_g002c_20261202_152154",
+  "package_sha256_from_console": "aa89fb8be4860dfe0ffe9b0837330e6ab68232637809824f49d0efa4531d858c",
+  "cloud_evidence_path": "/tmp/ssg2331_G002c_live",
+  "observed": {
+    "mode": "G002c_REPEAT_NOT_G002d_DIAGNOSTIC",
+    "production_build": "PASS",
+    "real_tensor_runner_build": "PASS",
+    "legacy_sample": "SIGSEGV after GetWorkspaceSize (Tensor) stage",
+    "matrix": {"total": 138, "RUNTIME_ERROR": 6, "BLOCKED": 132},
+    "precision_passed": false,
+    "kernel_time_us": null,
+    "pipeline_returncode": 1
+  },
+  "limits": "No ORIGINAL_GATE, LOADER_BINDINGS, GDB_BACKTRACE, or DIAGNOSTIC_ARCHIVE markers. Individual runner stderr, loaded symbol paths, and crash stacks remain unavailable. This rerun reused the previous output path; do not pair its runner with a timestamp chosen from the previous console."
+}

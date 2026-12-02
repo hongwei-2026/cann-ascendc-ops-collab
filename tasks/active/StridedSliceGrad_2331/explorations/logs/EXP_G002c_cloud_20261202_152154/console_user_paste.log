@@ -1,0 +1,438 @@
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ cd /mnt/workspace/cann-ascendc-ops-collab
+ch 过就不用再 fetch；确认远端 tip
+git log -1 --oneline origin/main   # 应是 6aa8678
+
+SSG_RUN="/mnt/workspace/ssgdeveloper@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ 
+2331_g002c_$(date +%Y%m%d_%H%M%S)"
+git worktree addeveloper@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ # 已 fetch 过就不用再 fetch；确认远端 tip
+d --detach "$SSG_RUN" origin/main
+
+cd "$SSG_RUN/people/yuhongming-2026/StridedSliceGrad_2331/workdirdeveloper@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ git log -1 --oneline origin/main   # 应是 6aa8678
+/code"
+ls -l tests/run_ssg_cloud_probe.sh   # 必须存在
+6aa8678 (origin/main, origin/HEAD) test(StridedSliceGrad_2331): add real Tensor ACLNN cloud probes and evidence capture
+8developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ 
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ SSG_RUN="/mnt/workspace/ssg2331_g002c_$(date +%Y%m%d_%H%M%S)"
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ git worktree add --detach "$SSG_RUN" origin/main
+Preparing worktree (detached HEAD 6aa8678)
+HEAD is now at 6aa8678 test(StridedSliceGrad_2331): add real Tensor ACLNN cloud probes and evidence capture
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ 
+developer@dfdd97f8c4e84acbaa54982714e4d993:/mnt/workspace/cann-ascendc-ops-collab$ cd "$SSG_RUN/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code"
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ ls -l tests/run_ssg_cloud_probe.sh   # 必须存在
+-rw-r--r-- 1 developer developer 5023 Dec  2 15:21 tests/run_ssg_cloud_probe.sh
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ git rev-parse --short HEAD            # 应是 6aa8678
+6aa8678
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ echo "ASCEND_HOME_PATH=${ASCEND_HOME_PATH-}"
+ASCEND_HOME_PATH=/home/developer/Ascend/cann-9.1.0
+/usr/local /home -name 'set_env.sh' 2>/dev/null | head -20
+# 找到后：source <那个路径>
+# 若 ASCEND_HOME_PATH developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ find /usr/local /home -name 'set_env.sh' 2>/dev/null | head -20
+已有值，可先试直接跑/home/developer/Ascend/cann-9.1.0/share/info/ascendnpu-ir/bin/set_env.sh
+/home/developer/Ascend/cann-9.1.0/tools/msmemscope/set_env.sh
+/home/developer/Ascend/cann-9.1.0/set_env.sh
+/home/developer/Ascend/nnal/asdsip/set_env.sh
+/home/developer/Ascend/nnal/atb/9.1.0/atb/set_env.sh
+/home/developer/Ascend/nnal/atb/set_env.sh
+/home/developer/Ascend/ascend-toolkit/set_env.sh
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ # 找到后：source <那个路径>
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ # 若 ASCEND_HOME_PATH 已有值，可先试直接跑
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ export DEVICE_ID=0
+SG_PROFILE=0
+export SSG_PROBE_OUT=/tmp/ssg2331_G002c_live
+rm -rf "$SSG_PROBE_OUT"
+
+stdbuf -oL -eL badeveloper@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ export SSG_SUITE=smoke
+sh tests/run_ssg_cloud_probe.sh 2>&1 | tee /tmp/ssg2331_G002c_console.logdeveloper@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ export SSG_PROFILE=0
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ export SSG_PROBE_OUT=/tmp/ssg2331_G002c_live
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ rm -rf "$SSG_PROBE_OUT"
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ 
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ stdbuf -oL -eL bash tests/run_ssg_cloud_probe.sh 2>&1 | tee /tmp/ssg2331_G002c_console.log
+numpy=1.26.4
+----------------------------------------------------------------
+[INFO] Configuring project...
+[INFO] CMAKE_ARGS: -DASCEND_COMPUTE_UNIT=ascend910b -DCANNJUDGE_COMPILE_JOBS=8
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- set package config: INSTALL_PATH;/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build
+-- Opbuild generating sources
+-- Opbuild generating sources - done
+INFO target name: cust_optiling
+INFO target name: cust_op_proto
+INFO target name: cust_opapi
+INFO target name: ascendc_kernels
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build
+----------------------------------------------------------------
+[INFO] Building project with 8 threads...
+[  6%] Generating scripts/install.sh, scripts/upgrade.sh, scripts/uninstall.sh
+[ 13%] Building CXX object op_host/CMakeFiles/cust_opapi.dir/__/autogen/aclnn_strided_slice_grad.cpp.o
+[ 20%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/strided_slice_grad_def.cpp.o
+[ 26%] Generating ../autogen/copy_kernel_src.timestamp
+[ 40%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 40%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/strided_slice_grad_def.cpp.o
+[ 46%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/strided_slice_grad_infershape.cpp.o
+[ 46%] Built target gen_version_info
+/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/autogen /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core
+[ 53%] Building CXX object op_host/CMakeFiles/cust_optiling.dir/strided_slice_grad_tiling.cpp.o
+[ 53%] Built target modify_vendor
+[ 60%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/strided_slice_grad_infershape.cpp.o
+[INFO] Succeeded generated /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/op_kernel/ascendc_kernels/tbe/op_info_cfg/ai_core/npu_supported_ops.json
+[ 60%] Built target strided_slice_grad_custom_npu_supported_ops
+[ 60%] Built target ascendc_kernels_copy_kernel_srcs
+[ 66%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/strided_slice_grad_tiling.cpp.o
+[ 66%] Built target strided_slice_grad_custom_update_so_names
+[ 73%] Generating ascendc_kernels/tbe/op_info_cfg/ai_core/ascend910b/aic-ascend910b-ops-info.json
+
+
+==============check valid for ops info start==============
+==============check valid for ops info end================
+
+
+Compile op info cfg successfully.
+[ 73%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 80%] Building CXX object op_host/CMakeFiles/cust_op_proto.dir/__/autogen/op_proto.cc.o
+[ 80%] Built target cust_opapi
+[ 86%] Linking CXX shared library libcust_opapi.so
+[ 86%] Built target strided_slice_grad_custom_ascendc_cust_opapi
+[ 86%] Built target cust_optiling
+[ 93%] Linking CXX shared library libcust_opmaster_rt2.0.so
+[ 93%] Built target cust_op_proto
+[100%] Linking CXX shared library libcust_opsproto_rt2.0.so
+[100%] Built target strided_slice_grad_custom_ascendc_cust_optiling
+[100%] Built target strided_slice_grad_custom_ascendc_cust_op_proto
+[100%] Built target optiling_compat
+Consolidate compiler generated dependencies of target cust_optiling
+[ 16%] Built target ascendc_kernels_copy_kernel_srcs
+[ 66%] Built target cust_optiling
+[ 83%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[100%] Built target strided_slice_grad_custom_ascendc_cust_optiling
+[ascend910b] Generating StridedSliceGrad_57081652add7146e4fb4db421a2c85e7 ...
+[ascend910b] Generating StridedSliceGrad_9dc842a8ad6002a733e6144927494b94 ...
+[ascend910b] Generating StridedSliceGrad_d6fa59220276a22a027045e1b27390da ...
+[ascend910b] Generating StridedSliceGrad_203c4255fa99d551c2c216acce0814a8 ...
+[ascend910b] Generating StridedSliceGrad_2fe3635182735eae1c253be26ff03734 ...
+[ascend910b] Generating StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401 ...
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating StridedSliceGrad_203c4255fa99d551c2c216acce0814a8 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating StridedSliceGrad_d6fa59220276a22a027045e1b27390da Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating StridedSliceGrad_57081652add7146e4fb4db421a2c85e7 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating StridedSliceGrad_2fe3635182735eae1c253be26ff03734 Done
+Opc tool start working now, please wait for a moment.
+[ascend910b] Generating StridedSliceGrad_9dc842a8ad6002a733e6144927494b94 Done
+[100%] Built target StridedSliceGrad_ascend910b
+[100%] Built target ascendc_kernels_ascendc_bin_ascend910b_gen_ops_config
+[100%] Built target binary
+Consolidate compiler generated dependencies of target cust_opapi
+Consolidate compiler generated dependencies of target cust_op_proto
+[ 13%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target strided_slice_grad_custom_npu_supported_ops
+[ 20%] Built target modify_vendor
+[ 26%] Built target cust_opapi
+[ 46%] Built target cust_optiling
+[ 46%] Built target gen_version_info
+[ 73%] Built target cust_op_proto
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target strided_slice_grad_custom_ascendc_cust_opapi
+[ 93%] Built target strided_slice_grad_custom_ascendc_cust_optiling
+[100%] Built target strided_slice_grad_custom_ascendc_cust_op_proto
+[100%] Built target strided_slice_grad_custom_update_so_names
+[100%] Built target optiling_compat
+Run CPack packaging tool...
+CPack: Create package using External
+CPack: Install projects
+CPack: - Run preinstall target for: strided_slice_grad_op_prj
+CPack: - Install project: strided_slice_grad_op_prj []
+CPack: Create package
+
+About to compress 1692 KB of data...
+Adding files to archive named "custom_opp_ubuntu_aarch64.run"...
+./help.info
+./install.sh
+./packages/vendors/strided_slice_grad_custom/framework/tensorflow/npu_supported_ops.json
+./packages/vendors/strided_slice_grad_custom/op_api/include/aclnn_strided_slice_grad.h
+./packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_203c4255fa99d551c2c216acce0814a8.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_203c4255fa99d551c2c216acce0814a8.o
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_2fe3635182735eae1c253be26ff03734.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_2fe3635182735eae1c253be26ff03734.o
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401.o
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_57081652add7146e4fb4db421a2c85e7.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_57081652add7146e4fb4db421a2c85e7.o
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_9dc842a8ad6002a733e6144927494b94.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_9dc842a8ad6002a733e6144927494b94.o
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_d6fa59220276a22a027045e1b27390da.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/ascend910b/strided_slice_grad/StridedSliceGrad_d6fa59220276a22a027045e1b27390da.o
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/binary_info_config.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/kernel/config/ascend910b/strided_slice_grad.json
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic/strided_slice_grad.cpp
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic/strided_slice_grad.h
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic/strided_slice_grad.py
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic/strided_slice_grad_tiling_data.h
+./packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic/strided_slice_grad_tiling_key.h
+./packages/vendors/strided_slice_grad_custom/op_proto/inc/op_proto.h
+./packages/vendors/strided_slice_grad_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+./packages/vendors/strided_slice_grad_custom/version.info
+./uninstall.sh
+./upgrade.sh
+CRC: 4058649967
+SHA256: aa89fb8be4860dfe0ffe9b0837330e6ab68232637809824f49d0efa4531d858c
+Skipping md5sum at user request
+
+Self-extractable archive "custom_opp_ubuntu_aarch64.run" successfully created.
+Copy /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/_CPack_Packages/Linux/External/custom_opp_ubuntu_aarch64.run/custom_opp_ubuntu_aarch64.run to /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/
+CPack: - package: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/custom_opp_ubuntu_aarch64.run.json generated.
+CPack: - package: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/custom_opp_ubuntu_aarch64.run generated.
+[  6%] Built target ascendc_kernels_copy_kernel_srcs
+[ 13%] Built target strided_slice_grad_custom_npu_supported_ops
+[ 20%] Built target cust_opapi
+[ 26%] Built target modify_vendor
+[ 46%] Built target cust_optiling
+[ 73%] Built target cust_op_proto
+[ 73%] Built target gen_version_info
+[ 80%] Built target ascendc_kernels_ops_info_gen_ascend910b
+[ 86%] Built target strided_slice_grad_custom_ascendc_cust_opapi
+[100%] Built target strided_slice_grad_custom_ascendc_cust_op_proto
+[100%] Built target strided_slice_grad_custom_ascendc_cust_optiling
+[100%] Built target strided_slice_grad_custom_update_so_names
+[100%] Built target optiling_compat
+Install the project...
+-- Install configuration: ""
+-- Up-to-date: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/.
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/./help.info
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/./uninstall.sh
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/./install.sh
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/./upgrade.sh
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/version.info
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so
+-- Set runtime path of "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64/libcust_opmaster_rt2.0.so" to ""
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/op_tiling/liboptiling.so
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so
+-- Set runtime path of "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_proto/lib/linux/aarch64/libcust_opsproto_rt2.0.so" to ""
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_proto/inc/op_proto.h
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so
+-- Set runtime path of "/mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/lib/libcust_opapi.so" to ""
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_api/include/aclnn_strided_slice_grad.h
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic/
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic//strided_slice_grad_tiling_data.h
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic//strided_slice_grad.py
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic//strided_slice_grad_tiling_key.h
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic//strided_slice_grad.cpp
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/strided_slice_grad_custom_impl/dynamic//strided_slice_grad.h
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b/
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401.o
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_2fe3635182735eae1c253be26ff03734.o
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_2fe3635182735eae1c253be26ff03734.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_d6fa59220276a22a027045e1b27390da.o
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_57081652add7146e4fb4db421a2c85e7.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_d6fa59220276a22a027045e1b27390da.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_203c4255fa99d551c2c216acce0814a8.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_9dc842a8ad6002a733e6144927494b94.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_57081652add7146e4fb4db421a2c85e7.o
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_203c4255fa99d551c2c216acce0814a8.o
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_9dc842a8ad6002a733e6144927494b94.o
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/ascend910b//strided_slice_grad/StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/config/
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/config//ascend910b
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/binary_info_config.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe//kernel/config//ascend910b/strided_slice_grad.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/op_impl/ai_core/tbe/config/ascend910b/aic-ascend910b-ops-info.json
+-- Installing: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/packages/vendors/strided_slice_grad_custom/framework/tensorflow/npu_supported_ops.json
+----------------------------------------------------------------
+[INFO] Build completed successfully!
+[INFO] Kernel binary: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/op_kernel/ascendc_kernels/binary/ascend910b/strided_slice_grad/StridedSliceGrad_301c58a37952e6b4160797b9dc9bb401.o
+[INFO] Package: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/build/custom_opp_ubuntu_aarch64.run
+----------------------------------------------------------------
+[INFO] Running examples...
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/workspace/ssg2331_g002c_20261202_152154/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/examples/build
+[ 50%] Building CXX object CMakeFiles/sample.dir/test_aclnn_strided_slice_grad.cpp.o
+[100%] Linking CXX executable sample
+[100%] Built target sample
+Sample data generated.
+[ssg-sample] aclInit device=0
+[ssg-sample] GetWorkspaceSize (Tensor)...
+./run.sh: line 10:  7167 Segmentation fault      "$ROOT/examples/build/sample" "$ROOT/samples/build" "${DEVICE_ID:-0}"
+Legacy sample failed after a successful build; running the six Tensor ABI cases for diagnosis.
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/ssg2331_G002c_live/runner_build
+[ 50%] Building CXX object CMakeFiles/ssg_npu_runner.dir/ssg_npu_runner.cpp.o
+[100%] Linking CXX executable ssg_npu_runner
+[100%] Built target ssg_npu_runner
+RUNTIME_ERROR            P_public_f32_i32
+RUNTIME_ERROR            P_public_f32_i64
+RUNTIME_ERROR            P_public_f16_i32
+RUNTIME_ERROR            P_public_f16_i64
+RUNTIME_ERROR            P_public_bf16_i32
+RUNTIME_ERROR            P_public_bf16_i64
+BLOCKED                  R_negative_empty_f32_i32
+BLOCKED                  R_negative_empty_f32_i64
+BLOCKED                  R_negative_empty_f16_i32
+BLOCKED                  R_negative_empty_f16_i64
+BLOCKED                  R_negative_empty_bf16_i32
+BLOCKED                  R_negative_empty_bf16_i64
+BLOCKED                  R_newaxis_singleton_f32_i32
+BLOCKED                  R_newaxis_singleton_f32_i64
+BLOCKED                  R_newaxis_singleton_f16_i32
+BLOCKED                  R_newaxis_singleton_f16_i64
+BLOCKED                  R_newaxis_singleton_bf16_i32
+BLOCKED                  R_newaxis_singleton_bf16_i64
+BLOCKED                  S_rank0_f32_i32
+BLOCKED                  S_rank0_f32_i64
+BLOCKED                  S_rank0_f16_i32
+BLOCKED                  S_rank0_f16_i64
+BLOCKED                  S_rank0_bf16_i32
+BLOCKED                  S_rank0_bf16_i64
+BLOCKED                  S_all_shrink_f32_i32
+BLOCKED                  S_all_shrink_f32_i64
+BLOCKED                  S_all_shrink_f16_i32
+BLOCKED                  S_all_shrink_f16_i64
+BLOCKED                  S_all_shrink_bf16_i32
+BLOCKED                  S_all_shrink_bf16_i64
+BLOCKED                  S_negative_shrink_f32_i32
+BLOCKED                  S_negative_shrink_f32_i64
+BLOCKED                  S_negative_shrink_f16_i32
+BLOCKED                  S_negative_shrink_f16_i64
+BLOCKED                  S_negative_shrink_bf16_i32
+BLOCKED                  S_negative_shrink_bf16_i64
+BLOCKED                  E_zero_middle_f32_i32
+BLOCKED                  E_zero_middle_f32_i64
+BLOCKED                  E_zero_middle_f16_i32
+BLOCKED                  E_zero_middle_f16_i64
+BLOCKED                  E_zero_middle_bf16_i32
+BLOCKED                  E_zero_middle_bf16_i64
+BLOCKED                  E_positive_empty_f32_i32
+BLOCKED                  E_positive_empty_f32_i64
+BLOCKED                  E_positive_empty_f16_i32
+BLOCKED                  E_positive_empty_f16_i64
+BLOCKED                  E_positive_empty_bf16_i32
+BLOCKED                  E_positive_empty_bf16_i64
+BLOCKED                  N_padded_dy_full_f32_i32
+BLOCKED                  N_padded_dy_full_f32_i64
+BLOCKED                  N_padded_dy_full_f16_i32
+BLOCKED                  N_padded_dy_full_f16_i64
+BLOCKED                  N_padded_dy_full_bf16_i32
+BLOCKED                  N_padded_dy_full_bf16_i64
+BLOCKED                  N_padded_dy_reverse_f32_i32
+BLOCKED                  N_padded_dy_reverse_f32_i64
+BLOCKED                  N_padded_dy_reverse_f16_i32
+BLOCKED                  N_padded_dy_reverse_f16_i64
+BLOCKED                  N_padded_dy_reverse_bf16_i32
+BLOCKED                  N_padded_dy_reverse_bf16_i64
+BLOCKED                  V_special_values_f32_i32
+BLOCKED                  V_special_values_f32_i64
+BLOCKED                  V_special_values_f16_i32
+BLOCKED                  V_special_values_f16_i64
+BLOCKED                  V_special_values_bf16_i32
+BLOCKED                  V_special_values_bf16_i64
+BLOCKED                  I64_positive_clamp_f32_i64
+BLOCKED                  I64_positive_clamp_f16_i64
+BLOCKED                  I64_positive_clamp_bf16_i64
+BLOCKED                  I64_negative_clamp_f32_i64
+BLOCKED                  I64_negative_clamp_f16_i64
+BLOCKED                  I64_negative_clamp_bf16_i64
+BLOCKED                  I64_large_stride_f32_i64
+BLOCKED                  I64_large_stride_f16_i64
+BLOCKED                  I64_large_stride_bf16_i64
+BLOCKED                  I64_large_negative_stride_f32_i64
+BLOCKED                  I64_large_negative_stride_f16_i64
+BLOCKED                  I64_large_negative_stride_bf16_i64
+BLOCKED                  T_clear_boundary_0_f32_i32
+BLOCKED                  T_clear_boundary_0_f32_i64
+BLOCKED                  T_clear_boundary_0_f16_i32
+BLOCKED                  T_clear_boundary_0_f16_i64
+BLOCKED                  T_clear_boundary_0_bf16_i32
+BLOCKED                  T_clear_boundary_0_bf16_i64
+BLOCKED                  T_clear_boundary_1_f32_i32
+BLOCKED                  T_clear_boundary_1_f32_i64
+BLOCKED                  T_clear_boundary_1_f16_i32
+BLOCKED                  T_clear_boundary_1_f16_i64
+BLOCKED                  T_clear_boundary_1_bf16_i32
+BLOCKED                  T_clear_boundary_1_bf16_i64
+BLOCKED                  T_clear_boundary_15_f32_i32
+BLOCKED                  T_clear_boundary_15_f32_i64
+BLOCKED                  T_clear_boundary_15_f16_i32
+BLOCKED                  T_clear_boundary_15_f16_i64
+BLOCKED                  T_clear_boundary_15_bf16_i32
+BLOCKED                  T_clear_boundary_15_bf16_i64
+BLOCKED                  T_clear_boundary_16_f32_i32
+BLOCKED                  T_clear_boundary_16_f32_i64
+BLOCKED                  T_clear_boundary_16_f16_i32
+BLOCKED                  T_clear_boundary_16_f16_i64
+BLOCKED                  T_clear_boundary_16_bf16_i32
+BLOCKED                  T_clear_boundary_16_bf16_i64
+BLOCKED                  T_clear_boundary_17_f32_i32
+BLOCKED                  T_clear_boundary_17_f32_i64
+BLOCKED                  T_clear_boundary_17_f16_i32
+BLOCKED                  T_clear_boundary_17_f16_i64
+BLOCKED                  T_clear_boundary_17_bf16_i32
+BLOCKED                  T_clear_boundary_17_bf16_i64
+BLOCKED                  T_clear_boundary_2047_f32_i32
+BLOCKED                  T_clear_boundary_2047_f32_i64
+BLOCKED                  T_clear_boundary_2047_f16_i32
+BLOCKED                  T_clear_boundary_2047_f16_i64
+BLOCKED                  T_clear_boundary_2047_bf16_i32
+BLOCKED                  T_clear_boundary_2047_bf16_i64
+BLOCKED                  T_clear_boundary_2048_f32_i32
+BLOCKED                  T_clear_boundary_2048_f32_i64
+BLOCKED                  T_clear_boundary_2048_f16_i32
+BLOCKED                  T_clear_boundary_2048_f16_i64
+BLOCKED                  T_clear_boundary_2048_bf16_i32
+BLOCKED                  T_clear_boundary_2048_bf16_i64
+BLOCKED                  T_clear_boundary_2049_f32_i32
+BLOCKED                  T_clear_boundary_2049_f32_i64
+BLOCKED                  T_clear_boundary_2049_f16_i32
+BLOCKED                  T_clear_boundary_2049_f16_i64
+BLOCKED                  T_clear_boundary_2049_bf16_i32
+BLOCKED                  T_clear_boundary_2049_bf16_i64
+BLOCKED                  F_dense_000
+BLOCKED                  F_dense_001
+BLOCKED                  F_dense_002
+BLOCKED                  F_dense_003
+BLOCKED                  F_dense_004
+BLOCKED                  F_dense_005
+BLOCKED                  F_dense_006
+BLOCKED                  F_dense_007
+BLOCKED                  F_dense_008
+BLOCKED                  F_dense_009
+BLOCKED                  F_dense_010
+BLOCKED                  F_dense_011
+SUMMARY {"mode": "REAL_TENSOR_ACLNN", "total": 138, "counts": {"RUNTIME_ERROR": 6, "BLOCKED": 132}, "oracle": "numpy_raw_index", "precision_passed": false}
+NPU matrix did not pass; profile is blocked.
+EVIDENCE_ARCHIVE=/tmp/ssg2331_G002c_live.tar.gz
+PIPELINE_RETURNCODE=1
+developer@dfdd97f8c4e84acbaa54982714e4d993:.../StridedSliceGrad_2331/workdir/code$ 

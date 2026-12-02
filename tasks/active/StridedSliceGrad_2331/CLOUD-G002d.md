@@ -16,13 +16,14 @@ SSG_DIAG_ROOT="$(mktemp -d /tmp/ssg2331_G002d_XXXXXX)"
 git show origin/main:people/yuhongming-2026/StridedSliceGrad_2331/workdir/code/tests/ssg_diagnose_host.py > "$SSG_DIAG_ROOT/ssg_diagnose_host.py"
 python3 -u "$SSG_DIAG_ROOT/ssg_diagnose_host.py" \
   --evidence /tmp/ssg2331_G002c_live \
-  --code /mnt/workspace/ssg2331_g002c_20261202_150300/people/yuhongming-2026/StridedSliceGrad_2331/workdir/code \
   --output "$SSG_DIAG_ROOT/evidence" --device 0 \
   2>&1 | tee "$SSG_DIAG_ROOT/console.log"
 )
 ```
 
-命令从远端读取新脚本，复用 HEAD=6aa8678 时成功构建的 vendor 和 runner；无需切换旧工作目录，也不需要云机 push。旧目录及 `/tmp/ssg2331_G002c_live` 必须仍存在，不要删除原失败证据。
+命令从远端读取新脚本，从 `/tmp/ssg2331_G002c_live/runner_build/CMakeCache.txt` 的 OPP_ROOT 自动找到该 runner 对应的 vendor 和代码目录，不按时间戳猜目录。开始会打印 `RESOLVED_CODE`；第二次已知 G002c 的目录为 `ssg2331_g002c_20261202_152154`。无需切换旧工作目录，也不需要云机 push。对应构建目录及 `/tmp/ssg2331_G002c_live` 必须仍存在，不要删除原失败证据。
+
+若构建记录缺失，脚本明确报错；只在核实后传 `--code <对应的 workdir/code>`。显式目录若与 runner 构建记录冲突，脚本会拒绝重放。CMakeCache 和链接命令一并归档。
 
 控制台会直接显示六例的原始 returncode、最后阶段、完整 stderr，生成的 Tensor 接口头，首例重放阶段、实际 loader 绑定以及 gdb 栈。每次子进程至多 45 秒。全部原始文件保存在新目录，旧 case 只复制、不覆盖。原 runner、custom 库、生成源也归档，便于后续按具体地址定位。
 
@@ -46,4 +47,4 @@ DIAGNOSTIC_RETURNCODE=...
 - `autogen/`、生成头、custom 库 SHA256 与源快照：核对 API 形态、生成代码和运行库是否一致。
 - gdb 会记录 C++ throw 时的栈，继续到最终信号/退出；单个内部 throw 不能直接认定为故障根因。
 
-本地 9 项工具测试通过，包含原证据字节不变、超时/错误码保留、缺 gdb、归档与真实本机合成 C++ SIGSEGV 的 gdb 命令验证；均不属于 CANN/NPU 精度验证。
+本地 13 项工具测试通过，包含自动配对、冲突/缺记录/未知目录处理、原证据字节不变、超时/错误码保留、缺 gdb、归档与真实本机合成 C++ SIGSEGV 的 gdb 命令验证；均不属于 CANN/NPU 精度验证。

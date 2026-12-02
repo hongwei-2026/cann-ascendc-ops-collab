@@ -28,6 +28,7 @@ class HostDiagnosticTests(unittest.TestCase):
         vendor = self.code / "build/packages/vendors/strided_slice_grad_custom"
         (vendor / "op_api/lib").mkdir(parents=True)
         (vendor / "op_api/lib/libcust_opapi.so").write_bytes(b"synthetic library")
+        (runner.parent / "CMakeCache.txt").write_text("OPP_ROOT:PATH=" + vendor.as_posix() + "\n")
         rows = []
         for ordinal, suffix in enumerate(("f32_i32", "f32_i64", "f16_i32", "f16_i64", "bf16_i32", "bf16_i64")):
             name = "P_public_" + suffix
@@ -167,6 +168,38 @@ class HostDiagnosticTests(unittest.TestCase):
                                           self.output, os.environ.copy(), 1)
         self.assertEqual(result["status"], "UNAVAILABLE")
         self.assertIsNone(result["returncode"])
+
+    def test_automatic_code_resolution_from_runner_cache(self):
+        original = self.snapshots()
+        argv = self.arguments()
+        del argv[3:5]  # No --code: follow the runner build record.
+        with patch("sys.argv", argv), patch.object(diagnose, "run_command", side_effect=self.fake_command), \
+             patch.object(diagnose.shutil, "which", return_value=None), redirect_stdout(io.StringIO()) as stdout:
+            self.assertEqual(diagnose.main(), 0)
+        self.assertEqual(original, self.snapshots())
+        self.assertIn("RESOLVED_CODE", stdout.getvalue())
+        environment = json.loads((self.output / "environment.json").read_text())
+        self.assertEqual(environment["code"], str(self.code.resolve()))
+        self.assertEqual(environment["code_resolution"]["source"], "runner_CMakeCache")
+        self.assertFalse(environment["code_resolution"]["explicit_code"])
+        self.assertTrue((self.output / "original/runner_build/CMakeCache.txt").is_file())
+
+    def test_explicit_code_must_match_recorded_runner_vendor(self):
+        with self.assertRaisesRegex(ValueError, "conflicts with runner CMakeCache"):
+            diagnose.resolve_code(self.evidence, self.root / "different_old_worktree")
+
+    def test_missing_cache_requires_verified_explicit_code(self):
+        (self.evidence / "runner_build/CMakeCache.txt").unlink()
+        with self.assertRaisesRegex(ValueError, "supply --code"):
+            diagnose.resolve_code(self.evidence, None)
+        code, record = diagnose.resolve_code(self.evidence, self.code)
+        self.assertEqual(code, self.code.resolve())
+        self.assertEqual(record["source"], "explicit_code_without_cache")
+
+    def test_unknown_vendor_layout_is_rejected_without_replay(self):
+        (self.evidence / "runner_build/CMakeCache.txt").write_text("OPP_ROOT:PATH=/unrelated/vendor\n")
+        with self.assertRaisesRegex(ValueError, "unrecognized runner OPP_ROOT"):
+            diagnose.resolve_code(self.evidence, None)
 
     def test_gdb_commands_capture_a_real_synthetic_cpp_crash(self):
         compiler, gdb = shutil.which("g++"), shutil.which("gdb")

@@ -30,6 +30,31 @@ def sha256(path):
     return digest.hexdigest()
 
 
+def resolve_code(evidence, explicit):
+    """Pair the runner with its recorded vendor; never guess by worktree timestamp."""
+    cache = evidence / "runner_build/CMakeCache.txt"
+    matches = re.findall(r"^OPP_ROOT:(?:PATH|UNINITIALIZED)=(.+)$", read_text(cache), re.M) if cache.is_file() else []
+    if len(matches) > 1:
+        raise ValueError("ambiguous OPP_ROOT entries in " + str(cache))
+    cached_code = None
+    if matches:
+        vendor = Path(matches[0].strip())
+        expected = ("build", "packages", "vendors", "strided_slice_grad_custom")
+        if not vendor.is_absolute() or vendor.parts[-4:] != expected:
+            raise ValueError("unrecognized runner OPP_ROOT layout: " + str(vendor))
+        cached_code = vendor.parents[3].resolve()
+    if explicit is not None:
+        code = explicit.resolve()
+        if cached_code is not None and code != cached_code:
+            raise ValueError("--code conflicts with runner CMakeCache; recorded code=" + str(cached_code))
+    elif cached_code is not None:
+        code = cached_code
+    else:
+        raise ValueError("runner CMakeCache has no OPP_ROOT; supply --code only after verifying its built vendor")
+    return code, dict(source="runner_CMakeCache" if cached_code is not None else "explicit_code_without_cache",
+                      cache=str(cache), code=str(code), explicit_code=explicit is not None)
+
+
 def run_command(label, argv, output, env, timeout):
     """Separate command success from the crashed inferior; kill its group on timeout."""
     record = dict(command=[str(part) for part in argv], timeout_s=timeout)
@@ -76,7 +101,8 @@ def copy_file(source, target, records):
 def collect_existing(evidence, output, records):
     for name in ("environment.log", "build_e.log", "runner_configure.log", "runner_build.log",
                  "npu_matrix.log", "pipeline_returncode.log", "generated_aclnn_strided_slice_grad.h",
-                 "matrix/manifest.json", "matrix/summary.json", "matrix/results.json"):
+                 "matrix/manifest.json", "matrix/summary.json", "matrix/results.json",
+                 "runner_build/CMakeCache.txt", "runner_build/CMakeFiles/ssg_npu_runner.dir/link.txt"):
         copy_file(evidence / name, output / "original" / name, records)
     results_file = evidence / "matrix/results.json"
     rows = json.loads(read_text(results_file)) if results_file.is_file() else []
@@ -158,7 +184,8 @@ def collect(args, output):
     write_json(output / "environment.json", dict(inherited=inherited,
         reconstructed={key: env.get(key) for key in inherited}, device=args.device,
         note="Current shell plus G002c vendor prepend; original complete environment was not saved.",
-        evidence=str(evidence), code=str(code), python=sys.version, platform=sys.platform))
+        evidence=str(evidence), code=str(code), code_resolution=args.code_resolution,
+        python=sys.version, platform=sys.platform))
     observations = collect_existing(evidence, output, records)
     for name in ("op_host", "op_kernel", "tests/npu_runner"):
         source = evidence / "source" / name
@@ -234,13 +261,17 @@ def collect(args, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--evidence", type=Path, required=True, help="existing G002c evidence directory")
-    parser.add_argument("--code", type=Path, required=True, help="old workdir/code with the built vendor")
+    parser.add_argument("--code", type=Path, help="verified old workdir/code; defaults to runner CMakeCache OPP_ROOT")
     parser.add_argument("--output", type=Path, required=True, help="new diagnostic directory")
     parser.add_argument("--device", type=int, default=0)
     parser.add_argument("--timeout", type=float, default=45)
     args = parser.parse_args()
     if not 0 < args.timeout <= 60:
         parser.error("timeout must be >0 and <=60 seconds")
+    try:
+        args.code, args.code_resolution = resolve_code(args.evidence.resolve(), args.code)
+    except ValueError as error:
+        parser.error(str(error))
     output = args.output.resolve()
     archive = output.with_name(output.name + ".tar.gz")
     if output.exists() or archive.exists():
@@ -248,6 +279,7 @@ def main():
     for original in (args.evidence.resolve(), args.code.resolve()):
         if output == original or original in output.parents or output in original.parents:
             parser.error("output must be separate from the old evidence and code")
+    print("RESOLVED_CODE " + json.dumps(args.code_resolution, ensure_ascii=False), flush=True)
     output.mkdir(parents=True)
     status = 0
     try:

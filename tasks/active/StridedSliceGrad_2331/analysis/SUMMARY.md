@@ -5,6 +5,7 @@
 - 6aa8678：CANN 9.1.0 正式构建和真实 Tensor runner 编译成功；旧样例 GetWorkspaceSize SIGSEGV；6 个公开 dtype/index 入口 RUNTIME_ERROR，132 BLOCKED。后者未执行，不能作语义通过或失败判断。
 - G001e 在该云构建未打通 Tensor 路径；平台重传结果仍待归档。六例具体信号/阶段、库绑定和栈尚未回传，不能凭汇总推根因。
 - 下一闸 CLOUD-G002d 复用原失败现场取证；不修改正式 Host/Kernel，不恢复 ValueDepend，不开性能。仍无本实现真实核 μs。
+- 后续附件是相同 6aa8678 的第二次 G002c 重跑（目录 152154），汇总相同，没有诊断栈。G002d 改从 runner 构建记录自动配对 vendor，避免使用首轮固定目录；本地工具测试扩为 13/13，仍不代表设备通过。
 
 ## 2026-12-02 证据补充（G002b）
 

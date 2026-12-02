@@ -16,3 +16,11 @@
 6. **回滚条件**：不修改生产实现；取证工具异常则保留新输出和原失败，修工具后再取证。拒绝覆盖证据目录、归档和原始 case；每次重放使用独立副本。
 
 时限：本会话交付代码、适当本地工具验证和最短云命令；设备栈待用户实际云跑后归档。
+
+## 修改前补登记：第二次 G002c 重跑后的现场配对
+
+- 新附件 `e632e591-7d90-4ec9-91f6-2868b067ae01/Pasted text.txt` 仍为 HEAD=6aa8678 的 G002c 重跑；实际 worktree 为 `ssg2331_g002c_20261202_152154`。结果仍为 6 RUNTIME_ERROR / 132 BLOCKED，没有 ORIGINAL_GATE/LOADER_BINDINGS/GDB_BACKTRACE/DIAGNOSTIC_ARCHIVE。
+- 假设与证据：前条命令固定 150300，而 `/tmp/ssg2331_G002c_live/runner_build` 已由 152154 构建重建。手选旧目录可能使 runner 与 vendor 不配套；不能据此判断算子根因。
+- 动作：让 --code 可选，默认读取原 runner 的 CMakeCache 中 OPP_ROOT，严格验证 vendor 目录结构；显式 --code 若与该记录冲突则拒绝执行。输出并归档解析来源和 CMakeCache，命令删除固定时间戳路径。
+- 验证与成败：本地测试自动解析、错误格式/缺记录、显式目录冲突及不提供 --code 的完整合成取证；必须保留原证据字节，且不允许误写精度 PASS。云端必须出现 RESOLVED_CODE 并与当前 runner 构建记录一致，才继续重放。
+- 回滚：配对记录缺失时明确报错，可用核实后的 --code；不扫描猜选“最新目录”，不修改生产实现或旧失败现场。
